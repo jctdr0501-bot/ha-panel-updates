@@ -1,9 +1,9 @@
 {
-  "version": "1.2.2",
-  "file": "panel-v1.2.2.enc",
-  "sha256": "710ab6201d2f292ef326c084903debc31031b44eff1e16afdb7f8b2356617d35",
-  "iv": "h37GXGGpURg9JQB7",
-  "signature": "OQtgpwtqtuhWTql7xNjzFP1xtSFuqPYcbusUR+OKCCm4pqJDkREsJqUX8+i9NWQplf+nnyxrQbzFaKzl+cW56w==",
-  "notes": "房間溫濕度標籤改自由拖動：編輯模式可拖到平面圖任何位置，不再鎖在上半部，位置照樣記住",
+  "version": "1.2.3",
+  "file": "panel-v1.2.3.enc",
+  "sha256": "e4a893e5f4a2b974d548d3d1cd699d67cf02ba21cb96aa62d93085c3c207712f",
+  "iv": "/Vvwwj4hzO8LwWtB",
+  "signature": "tAEqViKMvAhcFidD7of2ZGIzLhxF0q9zJBttGolqFLPoB4+khqeckt6oP6Si3jzxXQhr4wlauuWxstC89ZUpvw==",
+  "notes": "編輯面板移到平面圖下方，不再擋客廳；溫濕度、燈、窗簾不顯示朝向控制",
   "build": "2026-12-31"
 }
