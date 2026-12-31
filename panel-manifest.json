@@ -1,9 +1,9 @@
 {
-  "version": "1.2.8",
-  "file": "panel-v1.2.8.enc",
-  "sha256": "105561de83c63b78b5dc55f6ff7d86dfb68bbd01c350bc58a4d91024876f33c3",
-  "iv": "+Vp/2NzEMOq3gseV",
-  "signature": "rBEtL8q7Qai4yie9LH3ustOealL3RDy7BGnUcblu7Wf/cC/ZKNpYjOf2M5Mu0dy1A8XIvwnrkaEx4Aaa7XCfDg==",
-  "notes": "掃地機器人、乾衣機、除濕機改封閉實體模型：側面、背面、頂底完整封邊，掃地機圓周側牆完整，轉視角不再破圖露空殼",
+  "version": "1.2.9",
+  "file": "panel-v1.2.9.enc",
+  "sha256": "408625427cc60c2a36f72c0bbd11fcd5512b92ff7ef69d9300e498e1a545a85c",
+  "iv": "iP5rB63IFwsePrn6",
+  "signature": "eaFpEHYlNP4ZxFWjSH99tKILokbZMT3MfE5r2eeHzweU49UKyfxFdQh8HuK7SsJw8EuIm7p754sRJhULoBO9xg==",
+  "notes": "手機平面圖壓扁修復、網頁版更新留不住修復：平面圖恢復完整高度，網頁版更新後重新整理不再退回舊版",
   "build": "2026-12-31"
 }

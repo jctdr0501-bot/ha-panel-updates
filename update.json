@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.2.8",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.8.apk",
-  "sha256": "50ac11f3a2112846f5f478a031929289404ee8eaac9c788d328a5314f04c7abe",
-  "notes": "家裡管家 v1.2.8：掃地機器人、乾衣機、除濕機改封閉實體模型，側面、背面、頂底完整封邊，轉視角不再破圖露空殼"
+  "versionCode": 23,
+  "versionName": "1.2.9",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.9.apk",
+  "sha256": "686dfdcf4a269576df90497f7bcca284633138bc9fc566630f3a2d7f7d68b685",
+  "notes": "家裡管家 v1.2.9：手機平面圖壓扁修復、網頁版更新留不住修復，平面圖恢復完整高度，網頁版更新後重新整理不再退回舊版"
 }
