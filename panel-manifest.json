@@ -1,9 +1,9 @@
 {
-  "version": "1.2.55",
-  "file": "panel-v1.2.55.enc",
-  "sha256": "0315ada50622fb46b3e4f00feb2d81547ab0a42770d8b7870af150315ab3d0c7",
-  "iv": "TCmoMPOoFJiB8pVM",
-  "signature": "h65rWmaEIJa17sUzrB9b3lfPjKIuAuga7PzjtB7SpdkI381NDwLVddsrSdmQnOUyfvYiLvFhKlYzPs99ochFfg==",
-  "notes": "地面光圈縮小淡化；四區 H1M 燈泡與燈光頁；掃地校準上下滑桿；窗簾上下高度滑桿",
+  "version": "1.2.56",
+  "file": "panel-v1.2.56.enc",
+  "sha256": "ce741245ff6cff311e81481975722f54cad256056ec55d66a65558ae04001291",
+  "iv": "ENel0L38HUZHdiaa",
+  "signature": "8ODagiKvu+oPnmSDV29xB+Czj+hKZ3VX07av5kYVc2IROAwF3Lo/eq2LWI+zeQ+FYHNrA0unkNVnIFByG8BoaQ==",
+  "notes": "家電卡整理：不可用隱藏、去重複、中文化、齊高不跳，寬版手機版分開排版",
   "build": "2026-12-31"
 }

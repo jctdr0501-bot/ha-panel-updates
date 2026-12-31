@@ -1,7 +1,7 @@
 {
-  "versionCode": 69,
-  "versionName": "1.2.55",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.55.apk",
-  "sha256": "4f5509844b6a8a5122e80d835cf31402d1698ba73edbb7d9296fd7298829115f",
-  "notes": "地面光圈縮小淡化；四區 H1M 燈泡與燈光頁；掃地校準上下滑桿；窗簾上下高度滑桿"
+  "versionCode": 70,
+  "versionName": "1.2.56",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.56.apk",
+  "sha256": "8df55fae3dae3857eb0488dc35085bacc9b0ecfbcdbda3e96a6fd605c7d1709f",
+  "notes": "家電卡整理：不可用隱藏、去重複、中文化、齊高不跳，寬版手機版分開排版"
 }
