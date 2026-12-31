@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "1.2.13",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.13.apk",
-  "sha256": "d9cb1e2b69fd4f09bac62f9b6999123e393c584bfd66bfd6df3b489a0feac941",
-  "notes": "家裡管家 v1.2.13：平面圖新增三台冷氣（製冷藍字/製熱紅字、點按開關、可拖同步）、場景執行逐項回讀驗證不假報成功、LG與掃地移位不擋房間字、家電標籤縮小、底部快捷手機不裁切、修網頁版更新卡舊版與座標跑出平面圖、冷氣以AC-Controller後綴對應、主燈涵蓋不跳警告"
+  "versionCode": 28,
+  "versionName": "1.2.14",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.14.apk",
+  "sha256": "cae3318c4730c44dd08b65458d513c71eae868cdb319aeaadf33da39f65b2413",
+  "notes": "家裡管家 v1.2.14：連線自癒：心跳偵測半死自動重連、回前景立刻驗證、指令失敗自動重連重試一次，不用重開 App。位置永不自動搬移：拿掉一次性校正、同步逐項合併防舊裝置覆寫、拖完自動備份、設定頁可還原上次位置。更新橫幅拿掉，背景下載下次開啟自動套用，更新日誌在設定頁。手機底部快捷兩列標籤完整。客廳字放桌上、標籤貼著模型。點冷氣跳選單選製冷／製熱／送風／關閉＋溫度，場景冷氣可選模式。JJPRO 拿掉顯示，除濕機控制只在溫濕度頁。"
 }

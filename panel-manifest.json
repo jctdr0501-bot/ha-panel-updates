@@ -1,9 +1,9 @@
 {
-  "version": "1.2.13",
-  "file": "panel-v1.2.13.enc",
-  "sha256": "18a446640e4017876dd435490e5140230d7e73c9dadfe0acb69e109e8b1e678d",
-  "iv": "J0MBNoAMDp39R0FX",
-  "signature": "jeNa9bw2x930e1pWSxrGSKUvjrGk7Y97UU1fbPRLWZXuu2cNLSXYPG99ZrJyNVlfCFT84VuQw2z3pxOba/Ex6A==",
-  "notes": "平面圖新增三台冷氣（製冷藍字/製熱紅字、點按開關、可拖同步）、場景執行逐項回讀驗證不假報成功、LG與掃地移位不擋房間字、家電標籤縮小、底部快捷手機不裁切、修網頁版更新卡舊版與座標跑出平面圖、冷氣以AC-Controller後綴對應、主燈涵蓋不跳警告",
+  "version": "1.2.14",
+  "file": "panel-v1.2.14.enc",
+  "sha256": "36c21c871ba5bef644039cacaee9e4ed8f8be9cf53c2b33e2781824f4248cebb",
+  "iv": "ylcxhpRYv0lcF/a9",
+  "signature": "6GTf8WqKbJIZUH24o09OHXASNICZVyKmcx9xE+cmfZDrjQIZ8G0L9OIispJ7uDs4JhYfacsQZWJU9gpwo/uCeQ==",
+  "notes": "連線自癒：心跳偵測半死自動重連、回前景立刻驗證、指令失敗自動重連重試一次，不用重開 App。位置永不自動搬移：拿掉一次性校正、同步逐項合併防舊裝置覆寫、拖完自動備份、設定頁可還原上次位置。更新橫幅拿掉，背景下載下次開啟自動套用，更新日誌在設定頁。手機底部快捷兩列標籤完整。客廳字放桌上、標籤貼著模型。點冷氣跳選單選製冷／製熱／送風／關閉＋溫度，場景冷氣可選模式。JJPRO 拿掉顯示，除濕機控制只在溫濕度頁。",
   "build": "2026-12-31"
 }
