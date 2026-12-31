@@ -1,9 +1,9 @@
 {
-  "version": "1.2.64",
-  "file": "panel-v1.2.64.enc",
-  "sha256": "59ed97b6b0a14ba5c188a87ce5bf9c63ae0070ffd5f1bfe35a8e67b14618a984",
-  "iv": "awCm8p35N1UTf34J",
-  "signature": "s2VBh00Fsv/BD69eTRDM9not8KxLTwjqgRMke2JeBOFqsk4vKNMg0Lkr9lmjT2IKpgj39rRy0eAQwhrBXjA12w==",
-  "notes": "手機點圖標修復、排序只按按鈕、場景拖動順刪除能刪、手機逐頁不重疊不裁切、掃地卡抽拉收合",
+  "version": "1.2.65",
+  "file": "panel-v1.2.65.enc",
+  "sha256": "4bcad70e95d2b568604373b61b5d166c58271176a65093fd386e90f43e3313c6",
+  "iv": "r6YNALqg+9dxlKrq",
+  "signature": "FAFNZ9Xd/s3+R0iIYKh/eTEX5JSNDSaLUUmb+i5KP0paECyie/tZ9M9OvY4f7BWjeQ3DMgrvrrZEvQ8a15wWeQ==",
+  "notes": "Tesla登入鈕沒反應修復、日立-1耗電拿掉、網頁版連線來源優先",
   "build": "2026-12-31"
 }
