@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "1.2.42",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.42.apk",
-  "sha256": "97b632fdc8a5d2ed4713815a608e75396fe151cc45ad2b0b1cd4e0ea28bf7d44",
-  "notes": "狀態卡最上層＋標籤自動避讓；既有位置不動"
+  "versionCode": 57,
+  "versionName": "1.2.43",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.43.apk",
+  "sha256": "dd81d93a602bec0930fc2a8198bf5cb6195ceab99bef4875b41e85c95dc49c76",
+  "notes": "修狀態卡擠左上角＋預設視角模型填滿；既有位置不動"
 }

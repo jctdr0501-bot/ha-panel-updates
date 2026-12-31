@@ -1,9 +1,9 @@
 {
-  "version": "1.2.42",
-  "file": "panel-v1.2.42.enc",
-  "sha256": "9f8b2068a221170c900e0894cc79ee411e4907dd1d0852d66b36b68b5e0be2cc",
-  "iv": "q53JsTOttu7eRT0G",
-  "signature": "JI5kYTumb/fO2QhGWNVxMIhZevKafnR3zA0uFQeprhFoteqUvaGWq7ks3yBhkzB+1NUOaqyib18b+isr3Ri4Pg==",
-  "notes": "設備狀態卡永遠最上層：除濕機、淨水器、冷氣、溫濕度與門鎖標籤搬到平面圖頂層，不再被房間字與模型擋住；標籤自動避讓同區上下錯開不重疊，名稱與狀態完整可見不裁切；手勢與縮放按鈕保留，既有設備位置不動。",
+  "version": "1.2.43",
+  "file": "panel-v1.2.43.enc",
+  "sha256": "06e96d7ea04a3dbc56269e22ead2faaf465c245b02eea0c8cf25b0cb94c71758",
+  "iv": "O5UsPqtIgABp6ykh",
+  "signature": "OEO5xwFU+g0LnPVaiLInQGNTasKQL0Cikn92JtEXjCuDUZqxBsefalmG35MpN9BdKbgWLxz+VNolz6wE2m3K9Q==",
+  "notes": "修狀態卡擠左上角：標籤投影座標改 stage 正確換算、卡片貼各自設備並維持最上層，舊排版不再把標籤座標寫回干擾；預設視角照畫面尺寸算填滿距離，模型填滿畫面不縮小，存下來的異常縮小視角自動回復；標籤避讓不把卡推到角落，手勢與縮放按鈕保留，既有設備位置不動。",
   "build": "2026-12-31"
 }
