@@ -1,9 +1,9 @@
 {
-  "version": "1.2.59",
-  "file": "panel-v1.2.59.enc",
-  "sha256": "42d312c6613e02ca455616511f59548f655c2f175c97fe0086ed229caa23693f",
-  "iv": "oP8QlByAPgxVh0gX",
-  "signature": "dbs3+60k3Bs3cIm894+jbt1iSpm8fRO56fLIzelahRC4fK+uJp3iTzgbF9dHRTkAzP3nX5i5ypcntUoJi91Bvg==",
-  "notes": "窗簾編輯上下滑桿修復：點窗簾立刻選取、滑桿一動存住並強制重繪真的移動高度、顯示數值、同步不被舊版蓋掉高度",
+  "version": "1.2.60",
+  "file": "panel-v1.2.60.enc",
+  "sha256": "e9de4814e6f7a6bccc933d42dacd9b67b6db261b37e1122ff5fe9987d7627ef2",
+  "iv": "lUF2/UYoMnqh5lab",
+  "signature": "9MV4fAptf5h6g6QWlhvPISHVLx8GFiuY4Wpb5P5fgRix46b0ViyA3XxtD9qKlFrFUDzhGbC5+ceTm73WY6ehAg==",
+  "notes": "女兒房衛浴改名客用廁所（平面圖燈泡／燈光頁），舊位置與排序遷移不跳",
   "build": "2026-12-31"
 }
