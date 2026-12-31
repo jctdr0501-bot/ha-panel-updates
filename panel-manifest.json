@@ -1,9 +1,9 @@
 {
-  "version": "1.2.44",
-  "file": "panel-v1.2.44.enc",
-  "sha256": "c80eda60dc2e2849945bd85c56d15235c700bbe4087d61ce9c79ceb2bb1534bd",
-  "iv": "h7s5CoIr5p3QmgTF",
-  "signature": "N75C3yuWrixoZOfTTZhBl+6YUqbWAMdUnaSHkhUwI6Io706thnDH0BVxSC+Qw2i4/lbQl5oCZ1LtblDmTW77mQ==",
-  "notes": "修設備狀態卡消失：全部卡片（設備/溫濕度/門鎖）可見貼設備、最上層不再被擋、不再擠左上角；預設視角模型填滿不偏小；標籤避讓、手勢與縮放按鈕保留，既有設備位置不動。",
+  "version": "1.2.45",
+  "file": "panel-v1.2.45.enc",
+  "sha256": "c268c8e91afe21e29ad20e6f719afd3449b5756c8c3280fb53e0c3ff6927a6b5",
+  "iv": "8CxTDvI0jRgamqSW",
+  "signature": "LbApxoXVtqWXkZyzrFKAsXQZVu5fGPlRxdoZyTIS7BsTGBtDZRs+P8vCHu88pBGczUfFg6mMUkPAtd1sHs453Q==",
+  "notes": "選單新增空調頁（三台冷氣大卡片：開關、溫度加減、模式、風速、室溫，控制沿用現有實體）與耗電頁（有功率/電量感測器的設備顯示真值，沒有的明說無數據）；狀態卡最上層避讓、不擠左上角、預設視角填滿、手勢與縮放按鈕保留，既有設備位置不動。",
   "build": "2026-12-31"
 }

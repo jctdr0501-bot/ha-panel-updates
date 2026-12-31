@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "1.2.44",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.44.apk",
-  "sha256": "fd5ab961c77e4a9eccdb3aee22b231873775410babed56f6323ac7eb7df9179b",
-  "notes": "修設備狀態卡消失＋預設視角模型填滿；既有位置不動"
+  "versionCode": 59,
+  "versionName": "1.2.45",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.45.apk",
+  "sha256": "d1b24978c1c51ffb48eac57569bc189b4b36b6a5287cde701d60570d1f3ef6eb",
+  "notes": "選單新增空調頁＋耗電頁；家電卡不留大空白、掃地只留重點；既有位置不動"
 }
