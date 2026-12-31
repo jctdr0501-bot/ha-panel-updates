@@ -1,9 +1,9 @@
 {
-  "version": "1.2.62",
-  "file": "panel-v1.2.62.enc",
-  "sha256": "fde38217505248eccbd405046fab0c21f538192096edc1dcd3a2432c265c03e7",
-  "iv": "krJYsN0HLUrNU0nK",
-  "signature": "O5RpPV6YH+E2znbHBuX4ffAIv0Yw0wapZ8Hf8hgLsi9/+uOqnNXeX2yVwhGCo429ZktPQs6Ng4MmOqnu3SAH0Q==",
-  "notes": "空調編輯拖曳改地板平面：前後左右都能移，高度用上下滑桿，位置與高度存住三台同步",
+  "version": "1.2.63",
+  "file": "panel-v1.2.63.enc",
+  "sha256": "238c297d441d52e2849252a29cbc119772e5e5e9f47254f6ef011360f4eaacec",
+  "iv": "3Iu+ztvniO9S/oOQ",
+  "signature": "OgbSBsnm3qLnICqfQ/jR8q8zAXoz1XtwuIZmxtb1rEH4XYEx0iE81qZPiYaOwf5Lazf5+rw8Enfm+CLNIjZZow==",
+  "notes": "網頁版更新立刻跳新版不卡死；Tesla 登入原生持久化更新不掉；車庫大登入鈕",
   "build": "2026-12-31"
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 76,
-  "versionName": "1.2.62",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.62.apk",
-  "sha256": "945d592cae713bffb5816d7f4d2039fe65c8aa4bbbf731d4169cd1582d9c6d6e",
-  "notes": "空調編輯拖曳改地板平面：前後左右都能移，高度用上下滑桿，位置與高度存住三台同步"
+  "versionCode": 77,
+  "versionName": "1.2.63",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.63.apk",
+  "sha256": "a063a05e19c2b412cb2aae3e5d6b607ea794b57d9fc91ae6571b03a51390ce0d",
+  "notes": "網頁版更新立刻跳新版不卡死；Tesla 登入原生持久化更新不掉；車庫大登入鈕"
 }
