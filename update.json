@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "1.2.20",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.20.apk",
-  "sha256": "4b4fd7a7eb290c661a4b1e808e0f54c96b68de882cf8995e15ea3149f96a7239",
-  "notes": "家裡管家 v1.2.20：Tesla 改每 5 分鐘更新一次，進車庫頁或回到前景立刻讀一次、背景不讀。平面圖左下車庫圖拿掉小框邊框、融入平面圖並跟著平面圖縮放，功率與電量改上方小字、不擋車；平面圖本體往右上移一些、左下留給車庫，標籤不裁切。設備位置不動。"
+  "versionCode": 35,
+  "versionName": "1.2.21",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.21.apk",
+  "sha256": "657e1f885d8ddd19faeba8e385053e7a1c59ab5404f6f5a9b79e1fa5c942e7fc",
+  "notes": "掃地方向校準"
 }

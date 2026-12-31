@@ -1,9 +1,9 @@
 {
-  "version": "1.2.20",
-  "file": "panel-v1.2.20.enc",
-  "sha256": "63b7fb920d584518ef8b01db0503f67cae498599e8f62936ed4773bb866de0f4",
-  "iv": "gocj7eYRVocCEaN5",
-  "signature": "YxwJUy+03bO3/tZte99rh8Ddi/lD5Vry6Mr8WbCI1Vo9Sxdiay7XswGO2zm1bx/x557vTagZq9s3OcxWipsosw==",
-  "notes": "Tesla 改每 5 分鐘更新一次，進車庫頁或回到前景立刻讀一次、背景不讀。平面圖左下車庫圖拿掉小框邊框、融入平面圖並跟著平面圖縮放，功率與電量改上方小字、不擋車；平面圖本體往右上移一些、左下留給車庫，標籤不裁切。設備位置不動。",
+  "version": "1.2.21",
+  "file": "panel-v1.2.21.enc",
+  "sha256": "d6cc7e4c52ab072754a7450ff94d7c8a28b190873525bf15abea12449ac9866d",
+  "iv": "+IvPHAO7+8vMXuMD",
+  "signature": "zrinmhP9inTQJjnMgL4flu8Ztb0J0zuKZOhLYjDbIyTXge4NZMLNJtr0Skt/BKDvQHn8S65Wgf09pMSpLSfpZA==",
+  "notes": "掃地座標修正方向：米家地圖是直式（客廳到主臥沿直向）、平面圖是橫式等角，座標轉換改為直式轉橫式，客廳→女兒房→主臥路線沿平面圖右下軸走，不再一開始就走錯方向。舊校準的預設旋轉自動換新，充電座錨點、縮放與設備位置不動。",
   "build": "2026-12-31"
 }
