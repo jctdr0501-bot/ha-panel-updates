@@ -1,9 +1,9 @@
 {
-  "version": "1.2.45",
-  "file": "panel-v1.2.45.enc",
-  "sha256": "c268c8e91afe21e29ad20e6f719afd3449b5756c8c3280fb53e0c3ff6927a6b5",
-  "iv": "8CxTDvI0jRgamqSW",
-  "signature": "LbApxoXVtqWXkZyzrFKAsXQZVu5fGPlRxdoZyTIS7BsTGBtDZRs+P8vCHu88pBGczUfFg6mMUkPAtd1sHs453Q==",
-  "notes": "選單新增空調頁（三台冷氣大卡片：開關、溫度加減、模式、風速、室溫，控制沿用現有實體）與耗電頁（有功率/電量感測器的設備顯示真值，沒有的明說無數據）；狀態卡最上層避讓、不擠左上角、預設視角填滿、手勢與縮放按鈕保留，既有設備位置不動。",
+  "version": "1.2.46",
+  "file": "panel-v1.2.46.enc",
+  "sha256": "d3dff4a800f18330d6403bffea58e5d7e182f09080fc31aab449e159a944fceb",
+  "iv": "Mc3dNFUSaygD0rS1",
+  "signature": "hxix9ZlJblEDyuxxmVRHKpGspXwAenvFGj5gLvQWrAQGtzOj2s+yP/WwbqoNDo7TcKPkCOWnZ8VCoQavnQcICw==",
+  "notes": "狀態卡貼設備＋引導線＋擁擠縮字；旋轉中卡片不跳位、停下平滑微調；既有位置不動",
   "build": "2026-12-31"
 }
