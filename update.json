@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "1.2.18",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.18.apk",
-  "sha256": "20c4cd48ec679d84ee0541978ecdd3fcbb4fdf6ce946cfb90456b4d6bb3535bb",
-  "notes": "家裡管家 v1.2.18：各頁卡片放大填滿：溫濕度／家電／車庫／場景／燈光／窗簾字體與數值放大、卡片拉伸填滿整頁不留大空白，手機雙欄一頁盡量看完、少滾動、不裁切；燈光頁不再整頁縮小字體。家電頁新增淨水器卡，顯示水質 TDS、濾芯1／2壽命與進水溫度，點卡看細項。設備位置不動。"
+  "versionCode": 33,
+  "versionName": "1.2.19",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.19.apk",
+  "sha256": "e864b4b966f496d33533867ab3ca4c7956af2c0d0832be935133aa3fb859c9fa",
+  "notes": "家裡管家 v1.2.19：車庫圖移到平面圖卡左下空白處：充電有車、未充電空車庫，疊即時電量與充電功率，點一下進車庫頁；右欄車庫卡拿掉不重複。平面圖本體放大填滿、少空白，標籤不重疊，設備位置不動。手機頂欄設定鈕與選單不再重疊。掃地開始清掃後平面圖圖示跟 Glow 座標移動＋軌跡、標籤即時改清掃中。"
 }
