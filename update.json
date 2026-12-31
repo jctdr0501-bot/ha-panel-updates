@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "1.2.36",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.36.apk",
-  "sha256": "38957eb90a7c41b814c4abfeea86cf34e4768e001ea1b6b5dedaeb57faa6db40",
-  "notes": "設備真 3D 模型做細，不再白色方塊；既有位置不動"
+  "versionCode": 51,
+  "versionName": "1.2.37",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.37.apk",
+  "sha256": "3e8ab9f366d574b4b911a821e31939d26114fb2d094af9c665fd06ba84a0397d",
+  "notes": "編輯模式所有標記都能拖：燈泡、家電模型、門鎖、窗簾、溫濕度標籤拖完存回同步；既有設備位置不動"
 }

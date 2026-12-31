@@ -1,9 +1,9 @@
 {
-  "version": "1.2.36",
-  "file": "panel-v1.2.36.enc",
-  "sha256": "3af84ca1e38e5170eb84c2285ee006a104315200f20412c03f20e8b85ec50950",
-  "iv": "8chjYhnqFctqQPG9",
-  "signature": "j+R+aMG0EDLht6LOvfjBjg7cOyFW1J7F+NFWhzPFgO/gEFoOkvCmxFF/9z9vYkeeWFRXh1enW2L7hHY/eLxSug==",
-  "notes": "設備真 3D 模型做細，不再白色方塊；既有設備位置不動",
+  "version": "1.2.37",
+  "file": "panel-v1.2.37.enc",
+  "sha256": "45a5a32abec83b500c4734e9b79188ece9afb6bc91842a9f02d8c0fb82cd5cc4",
+  "iv": "5xWyLwsxNtNWBe6C",
+  "signature": "9yS46l56CGNBPp4zRxNYdRHxtPiNE2dD7uMYC0OsAAIYWiWF748mG+VcE+hmnjTA+d4x+57cciDo8Mr5+tAiAQ==",
+  "notes": "編輯模式所有標記都能拖：燈泡、家電模型、門鎖、窗簾、溫濕度標籤拖完存回同步；既有設備位置不動。",
   "build": "2026-12-31"
 }
