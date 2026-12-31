@@ -1,9 +1,9 @@
 {
-  "version": "1.2.26",
-  "file": "panel-v1.2.26.enc",
-  "sha256": "6d6a808c86bee160a50c46980d59b07192dcf659835e8f5cb8927efe1a23d53a",
-  "iv": "jfPbLFASaRkRNu4k",
-  "signature": "I/5ALW4uXi3HPuiSrD2ChATTCa/Vf1hI0DkitisQhzr/T+YpljrW6Q1Xl+D3pv59AFpnHvfyquxU5c79WPOPWw==",
-  "notes": "掃地清掃中且頁面可見時，位置每 1 秒更新（背景不更新）；其餘狀態維持即時推播，10 秒備援輪詢不變；設備位置不動。",
+  "version": "1.2.27",
+  "file": "panel-v1.2.27.enc",
+  "sha256": "5b739a9e9988371b2d747ffd6a37aa1f0858d98bf81030dbbeadee7f0d00549e",
+  "iv": "/s3Fk3MhxusMhuZ/",
+  "signature": "LjV49TD+ncs6NwRIS5mFR7zE/Ve322wIBi5iNu1fJT4pYUjPUayTwJ19A4fpidwG0DgsklRjV6mI8jJuJTFVQg==",
+  "notes": "設備開關提示拿掉括號說明，只顯示開關結果；控制邏輯與設備位置不動。",
   "build": "2026-12-31"
 }

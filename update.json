@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "1.2.26",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.26.apk",
-  "sha256": "8e4eba7e609bcb7e92312b9dd483d3c367301acdb08d80a74c71839c563fcf71",
-  "notes": "掃地清掃中且頁面可見時位置每1秒更新，背景不更新；其餘狀態即時推播、10秒備援不變"
+  "versionCode": 41,
+  "versionName": "1.2.27",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.27.apk",
+  "sha256": "01e2f53c60a2674889f97fcd15f50dc116385b41fc1e4268eba0e6cd295edee9",
+  "notes": "設備開關提示拿掉括號說明，只顯示開關結果；邏輯與位置不動"
 }
