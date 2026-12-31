@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "1.2.28",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.28.apk",
-  "sha256": "d783f4ea958d3f30d5bd754c7a5f87adcf48d33193ab8c75c6ea5762aa3f3fd4",
-  "notes": "掃地充電座標記跟充電座一致；指定房間清掃；修掃地地圖讀不到；位置不動"
+  "versionCode": 43,
+  "versionName": "1.2.29",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.29.apk",
+  "sha256": "6e10443c048c823020f31c456ed53c9adbf3b0096ec80b34e31cdbbdc4120967",
+  "notes": "掃地細項改指定房間清掃（吸力只留家電頁）；地圖照 Glow image 正確讀法重修；位置不動"
 }

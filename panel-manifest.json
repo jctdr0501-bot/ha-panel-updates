@@ -1,9 +1,9 @@
 {
-  "version": "1.2.28",
-  "file": "panel-v1.2.28.enc",
-  "sha256": "c44083ab0ce2e53400bdaeed1fdd88a52a0833091a2e1e2f62dacde3a3d95a4b",
-  "iv": "a8HdNbEyD+BFh8hM",
-  "signature": "ExBt9N0gDOPKYu6SoroTp5MvmQfxGjaIdrnIiDcHP8mESOLO+SJwDkfWjbX+0js3amVtSZ8jJno0ROtk0NS+wg==",
-  "notes": "掃地充電座標記跟充電座位置一致不跑掉；掃地細項加指定房間清掃（照 HA 房間清單，找不到明說不假造）；修掃地地圖讀不到（重新抓地圖與新權杖、多路備援、逾時重試）。設備位置不動。",
+  "version": "1.2.29",
+  "file": "panel-v1.2.29.enc",
+  "sha256": "59772d8a2e7dbb074ce50711a0d502f1621616c4a176e193011bd8a7cd29b65e",
+  "iv": "ON7G7es9gClZw8ph",
+  "signature": "oY4wSoXnJddQBdkG1leutWEMx16XsyKcwSI2snw6STwI4gXYVuR2Gwn4L8UDJbCcngMGWYQ6J6EKQVnojDVYmQ==",
+  "notes": "掃地細項吸力區改指定房間清掃按鈕（吸力只留在家電頁）；地圖照 Glow image 實體 entity_picture 正確讀法重修（原樣優先、APK 原生讀取備援、失敗明說診斷）。設備位置不動。",
   "build": "2026-12-31"
 }
