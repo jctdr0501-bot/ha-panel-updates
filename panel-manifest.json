@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "file": "panel-v1.0.0.enc",
+  "sha256": "1deff0d487d45b7821e524c64cdc8fbce508dfd37e4dbba78455187af2db0c9c",
+  "iv": "mukoih5P1Wf+6uz9",
+  "signature": "Ygxg1QPntivXk/euz9zyD2o2PgenwnAO17J09OlRirUeFQu6Je/FzEshj77ivV0SZbz3wH4U7Sw/1/+AHospMA==",
+  "notes": "正式版：接 HA 即時狀態與控制、天氣自動、線上更新",
+  "build": "2026-12-30"
+}
