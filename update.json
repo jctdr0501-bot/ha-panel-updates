@@ -1,7 +1,7 @@
 {
-  "versionCode": 79,
-  "versionName": "1.2.65",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.65.apk",
-  "sha256": "0adcd1ad066343a18a4f23496d35f67137a47b32e9a1415fc40ec9d60b8f263e",
-  "notes": "Tesla登入鈕沒反應修復、日立-1耗電拿掉、網頁版連線來源優先"
+  "versionCode": 80,
+  "versionName": "1.2.66",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.66.apk",
+  "sha256": "21d8f2c7b17e0423130b351119b416d32c27f12fe93ce8ee40bf87e35327eccb",
+  "notes": "除濕機不超出圖卡、家電卡不留空白、掃地清掃/指定房間/吸力各做抽拉、手機平面圖點圖標能開關、場景卡直接移除、Tesla登入按了跳登入頁"
 }

@@ -1,9 +1,9 @@
 {
-  "version": "1.2.65",
-  "file": "panel-v1.2.65.enc",
-  "sha256": "4bcad70e95d2b568604373b61b5d166c58271176a65093fd386e90f43e3313c6",
-  "iv": "r6YNALqg+9dxlKrq",
-  "signature": "FAFNZ9Xd/s3+R0iIYKh/eTEX5JSNDSaLUUmb+i5KP0paECyie/tZ9M9OvY4f7BWjeQ3DMgrvrrZEvQ8a15wWeQ==",
-  "notes": "Tesla登入鈕沒反應修復、日立-1耗電拿掉、網頁版連線來源優先",
+  "version": "1.2.66",
+  "file": "panel-v1.2.66.enc",
+  "sha256": "39e5a21f3e36602168810cd1ccff6eae2b43972f78c146538cc3b8cb0dfcb2ea",
+  "iv": "nhwRoXezJHOTB0t2",
+  "signature": "mwQetLXDZXP/h7abcvsf+Pm9A28u79oe1QRcBwbbc/qAVuHOuJ47s+2DtAYEOmuxSl4SBzS74HQAIn/Cb+zk5A==",
+  "notes": "除濕機不超出圖卡、家電卡不留空白、掃地三區抽拉、平面圖點圖標能開關、場景卡直接移除、Tesla登入按了跳登入頁",
   "build": "2026-12-31"
 }
