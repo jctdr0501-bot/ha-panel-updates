@@ -1,9 +1,9 @@
 {
-  "version": "1.1.7",
-  "file": "panel-v1.1.7.enc",
-  "sha256": "fc0194dd2de49eaac41cfb25675985efac704f986e291e7305a0e220a5288e71",
-  "iv": "KY/SL7WXkvi8bgz5",
-  "signature": "VlwG08KLU01jwOm9VtHLfiIzCNf5K7I72yN8PJetBpclraxBlEzOZSb8pFMGTXb0E57miF5MU9NOW1njP7hmTA==",
-  "notes": "底部快捷自由新增移除自選場景與設備、點一下直接執行或開關、狀態即時顯示",
+  "version": "1.1.8",
+  "file": "panel-v1.1.8.enc",
+  "sha256": "564950b091ab38e0c20f61baa1e76f3189ff0e2d2aab30075cd777648c4e554b",
+  "iv": "4HXGv2Or5r7YKJKD",
+  "signature": "V6kNmtaB5+ZCa6ReGpnu2BZhQOshqruE2WED2hj3hgL1W7k4pV3gxpsU4/+uLKdd9Go2xtHvm22+W7tvnlJXaA==",
+  "notes": "手機版家電改單欄不擠、模式中文、設定移到右上角；修 http 區網線上更新",
   "build": "2026-12-31"
 }
