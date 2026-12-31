@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "1.2.35",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.35.apk",
-  "sha256": "1eb2335ef24f4f750ad7afacedd11b7bd7941824e57c0f5da5f60dde1f7a86a9",
-  "notes": "真 3D 平面圖整圈旋轉，設備真 3D 模型，標籤面向鏡頭；既有位置不動"
+  "versionCode": 50,
+  "versionName": "1.2.36",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.36.apk",
+  "sha256": "38957eb90a7c41b814c4abfeea86cf34e4768e001ea1b6b5dedaeb57faa6db40",
+  "notes": "設備真 3D 模型做細，不再白色方塊；既有位置不動"
 }

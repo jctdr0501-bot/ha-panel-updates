@@ -1,9 +1,9 @@
 {
-  "version": "1.2.35",
-  "file": "panel-v1.2.35.enc",
-  "sha256": "7adf280f4147886c71721371ac78b7e711eaccf0a8a56ca05af913775c99f401",
-  "iv": "/Xrd2w2vAOlAq1eM",
-  "signature": "kxeb5d1dPjTLGJarcMfAnFJy116wASgiWrP18qCB3PX0/ufq1yzJhvcOCK0KyM9oMI9E8KwtqeM9KrTVttQ/jQ==",
-  "notes": "真 3D 平面圖整圈旋轉，設備真 3D 模型，標籤面向鏡頭；既有設備位置不動",
+  "version": "1.2.36",
+  "file": "panel-v1.2.36.enc",
+  "sha256": "3af84ca1e38e5170eb84c2285ee006a104315200f20412c03f20e8b85ec50950",
+  "iv": "8chjYhnqFctqQPG9",
+  "signature": "j+R+aMG0EDLht6LOvfjBjg7cOyFW1J7F+NFWhzPFgO/gEFoOkvCmxFF/9z9vYkeeWFRXh1enW2L7hHY/eLxSug==",
+  "notes": "設備真 3D 模型做細，不再白色方塊；既有設備位置不動",
   "build": "2026-12-31"
 }
