@@ -1,9 +1,9 @@
 {
-  "version": "1.2.49",
-  "file": "panel-v1.2.49.enc",
-  "sha256": "e80a29aded3035adc7bce38a67775f5874a906f55d4c93cef6b243962c09de54",
-  "iv": "1Ss/2jIGgdaEuGX5",
-  "signature": "QadYYH54LOfJ0vNnWD7mH65d06vqxk2WSmpPGexE2ZEPmIDAez23voB/D7TpJmGOgUAjlL5Tky18gdQvWHHD1A==",
-  "notes": "平面圖冷氣卡運轉中一律顯示目前運轉 kWh（含 0.0 kWh、耗電數值一位小數，手機版不被藏），關閉不顯示；空調頁卡室溫旁加室外溫度與目前運轉 kWh；耗電頁只列有數據設備（空調置頂、乾衣累積當主數值、目前運轉與總計、無數據摺疊一行），加日／月／年高低柱狀圖（每柱標數值、最高最低一眼看出，空調三台＋乾衣可選，沒資料不假造）。冷氣維持 WF-RAC 原廠直連；編輯模式拖曳修復、狀態卡最上層避讓不擠左上角＋引導線、預設視角填滿、旋轉手勢不跳位、縮放按鈕保留，既有設備位置不動。",
+  "version": "1.2.50",
+  "file": "panel-v1.2.50.enc",
+  "sha256": "c1b1a2ad65095733896cc7884ab261725ba36759d57045691b160348341e587f",
+  "iv": "F9POlhNApz4iYyz2",
+  "signature": "MYxVQB6fJSLAQUG1WV7+IdFPqks1CngWmRd0q9ESh2I+OgIWpZHf6rzdAllHRhEKKGIMjTVZRdXpq+Yicbc3Bg==",
+  "notes": "三菱 WF-RAC 本地能耗一直回報 0，顯示全改空調（客廳空調、空調全關），拿掉平面圖／空調卡／耗電頁三台空調 kWh；室外溫度保留。耗電頁只留乾衣機真數據：今日／昨日／本月／上月 kWh 一位小數＋日／月／年高低柱狀圖（每柱標數值、沒資料不假造），日立不可用不列。空調維持 WF-RAC 原廠直連，空調頁室外溫度保留；編輯模式拖曳修復、狀態卡最上層避讓不擠左上角＋引導線、預設視角填滿、旋轉手勢不跳位、縮放按鈕保留，既有設備位置不動。",
   "build": "2026-12-31"
 }
