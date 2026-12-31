@@ -1,9 +1,9 @@
 {
-  "version": "1.2.40",
-  "file": "panel-v1.2.40.enc",
-  "sha256": "edf5225cd28b9d744fa9bb364d589886b1584af17947abca42b341418b611917",
-  "iv": "NjNF61IUanfa8JHs",
-  "signature": "FZq1FYyY6fZ0q51CSRCRXBpZLGolF3NH/2xDkivaRZtcYZhkLHIlKSk1MtsziaOkuM7O+coR70PIyCPCuT8MsQ==",
-  "notes": "除濕機標籤卡補上名稱狀態濕度目標，全面稽核設備標籤齊全層級不被房間字蓋；既有位置不動",
+  "version": "1.2.41",
+  "file": "panel-v1.2.41.enc",
+  "sha256": "06a405775154d4ea7c8fe9fb045bf8b7c1cd3e42dbdb1575c8b2f0d6ca9180dc",
+  "iv": "c5ulO+ghL6bpLj28",
+  "signature": "x3o7MA02n3Yy7rJScT7/S7klr1KPC/e9cS0vA5HL8KmLjEX3LDDwzWMbcbzWeqvIQeuBFxGb1hJ5VuVGb5k81w==",
+  "notes": "手勢不衝突平移不卡＋右上角縮放按鈕；既有位置不動",
   "build": "2026-12-31"
 }

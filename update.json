@@ -1,7 +1,7 @@
 {
-  "versionCode": 54,
-  "versionName": "1.2.40",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.40.apk",
-  "sha256": "8b93439144f6b2ade934fb7e7f2d0d5dc6731e3aaef9fcba859110fd78a60344",
-  "notes": "除濕機標籤卡補上名稱狀態濕度目標，全面稽核設備標籤齊全；既有位置不動"
+  "versionCode": 55,
+  "versionName": "1.2.41",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.41.apk",
+  "sha256": "dbbdeadb1bea4bafb61a33a73a627a58a092a4e05fc68845aaaa11bf94bc0d56",
+  "notes": "手勢不衝突平移不卡＋右上角縮放按鈕；既有位置不動"
 }
