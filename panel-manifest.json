@@ -1,9 +1,9 @@
 {
-  "version": "1.2.31",
-  "file": "panel-v1.2.31.enc",
-  "sha256": "f86cbf9390ba3d463921d679da047a4b74b332b7f8d46bf273ad2cbeaf120a1b",
-  "iv": "lGi5XSrphM2aR/bD",
-  "signature": "0XwxhXtIKwksj6GGZJnenvwBhljkBSrpkUwOiEEHEp1h1KxEuljGMUawf6yf4473eB8+iixlu99kEZnGEnj70A==",
-  "notes": "乾衣機顯示目前狀態與剩餘時間倒數，總時間標明分鐘；既有設備位置不動",
+  "version": "1.2.32",
+  "file": "panel-v1.2.32.enc",
+  "sha256": "d82d14438dd49c2a6505f4e7edeac327cef23d9d97490c4034907c92ad291049",
+  "iv": "lchsgcNsdX5jXhK6",
+  "signature": "2PBCxq+aba1P4VADz1FZcvoJGF+36K/H2rKULTW+kfqtZJ748YDCzm7b0VvsdKjmmQhVYA7LfBGngXEmtUJ70g==",
+  "notes": "洗衣機（藍色水滴＋洗衣字樣）、乾衣機（橘色熱氣＋乾衣字樣）、抽油煙機（梯形罩＋煙管）圖示改到一眼分得出來，平面圖標籤顯示名稱＋狀態；既有設備位置不動。",
   "build": "2026-12-31"
 }

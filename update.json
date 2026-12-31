@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "1.2.31",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.31.apk",
-  "sha256": "06a509519b54dfa2c7a7fa2fa58a6c5d63493a791f69bde5c28925095392764b",
-  "notes": "乾衣機顯示目前狀態與剩餘時間倒數，總時間標明分鐘；既有位置不動"
+  "versionCode": 46,
+  "versionName": "1.2.32",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.32.apk",
+  "sha256": "9ac500eae75fdda0026ed4e10c57d301caa6dd273e6ce5fbec1a65fe717cd693",
+  "notes": "洗衣/乾衣/抽油煙機圖示一眼分得出來，標籤顯示名稱＋狀態；既有位置不動"
 }
