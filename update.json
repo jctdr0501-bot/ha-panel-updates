@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.2.4",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.4.apk",
-  "sha256": "29e65c6d2a347ac79ec5e5028d03f54df0d30042309e2db89087a7f2d22ae032",
-  "notes": "家裡管家 v1.2.4：主臥窗簾改回與客廳、女兒房同一面；窗簾可轉朝向，角度記住"
+  "versionCode": 22,
+  "versionName": "1.2.8",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.8.apk",
+  "sha256": "50ac11f3a2112846f5f478a031929289404ee8eaac9c788d328a5314f04c7abe",
+  "notes": "家裡管家 v1.2.8：掃地機器人、乾衣機、除濕機改封閉實體模型，側面、背面、頂底完整封邊，轉視角不再破圖露空殼"
 }

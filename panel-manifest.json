@@ -1,9 +1,9 @@
 {
-  "version": "1.2.4",
-  "file": "panel-v1.2.4.enc",
-  "sha256": "5daedc50a3fa8449c1bcb5539a3a283c6469843dd1d03910498297e7529f36c2",
-  "iv": "lSONT2AjIEFnMFfo",
-  "signature": "RgFfnwBoDdi5FmR7aNm9UPT2CST4UEkLRBYy+pkFFTIwkmcw9vil8SZvgyQbq/+gmWBE3H0nnrafaauVcKIjyA==",
-  "notes": "主臥窗簾改回與客廳、女兒房同一面；窗簾可轉朝向，角度記住",
+  "version": "1.2.8",
+  "file": "panel-v1.2.8.enc",
+  "sha256": "105561de83c63b78b5dc55f6ff7d86dfb68bbd01c350bc58a4d91024876f33c3",
+  "iv": "+Vp/2NzEMOq3gseV",
+  "signature": "rBEtL8q7Qai4yie9LH3ustOealL3RDy7BGnUcblu7Wf/cC/ZKNpYjOf2M5Mu0dy1A8XIvwnrkaEx4Aaa7XCfDg==",
+  "notes": "掃地機器人、乾衣機、除濕機改封閉實體模型：側面、背面、頂底完整封邊，掃地機圓周側牆完整，轉視角不再破圖露空殼",
   "build": "2026-12-31"
 }
