@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "1.2.32",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.32.apk",
-  "sha256": "9ac500eae75fdda0026ed4e10c57d301caa6dd273e6ce5fbec1a65fe717cd693",
-  "notes": "洗衣/乾衣/抽油煙機圖示一眼分得出來，標籤顯示名稱＋狀態；既有位置不動"
+  "versionCode": 47,
+  "versionName": "1.2.33",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.33.apk",
+  "sha256": "5f7f38b09361e3d41869f9e4901c099e20f1ab71a8b59b3544ffa98a80a061de",
+  "notes": "修 iPad 網頁版兩份介面擠壓，iPad 橫直向卡片不壓直條；既有位置不動"
 }

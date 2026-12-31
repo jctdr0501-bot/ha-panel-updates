@@ -1,9 +1,9 @@
 {
-  "version": "1.2.32",
-  "file": "panel-v1.2.32.enc",
-  "sha256": "d82d14438dd49c2a6505f4e7edeac327cef23d9d97490c4034907c92ad291049",
-  "iv": "lchsgcNsdX5jXhK6",
-  "signature": "2PBCxq+aba1P4VADz1FZcvoJGF+36K/H2rKULTW+kfqtZJ748YDCzm7b0VvsdKjmmQhVYA7LfBGngXEmtUJ70g==",
-  "notes": "洗衣機（藍色水滴＋洗衣字樣）、乾衣機（橘色熱氣＋乾衣字樣）、抽油煙機（梯形罩＋煙管）圖示改到一眼分得出來，平面圖標籤顯示名稱＋狀態；既有設備位置不動。",
+  "version": "1.2.33",
+  "file": "panel-v1.2.33.enc",
+  "sha256": "df3902874570466704523019f113e25edda8c0017629fd88323fdc94f7757104",
+  "iv": "9nAMJ9I9haWSzHsu",
+  "signature": "Zv13iD5l8jvVBf9RFN28ZAByx5z7ZxrEr3H40AeL0gTJW8EUnOj0eBka7gMyN/beWAqfPp/9XYlHRUrLF/NZxw==",
+  "notes": "修 iPad 網頁版兩份介面擠壓，iPad 橫直向卡片不壓直條；既有位置不動",
   "build": "2026-12-31"
 }
