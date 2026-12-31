@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "1.2.25",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.25.apk",
-  "sha256": "70dbd085fde5127e81484b5b6b696012a29e7d9235205fe3f2b1887735f650c3",
-  "notes": "門鎖開鎖：點門鎖輸本機密碼（只存雜湊），二次確認才送 lock.unlock 並回讀；LINE管家不開鎖"
+  "versionCode": 40,
+  "versionName": "1.2.26",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.26.apk",
+  "sha256": "8e4eba7e609bcb7e92312b9dd483d3c367301acdb08d80a74c71839c563fcf71",
+  "notes": "掃地清掃中且頁面可見時位置每1秒更新，背景不更新；其餘狀態即時推播、10秒備援不變"
 }

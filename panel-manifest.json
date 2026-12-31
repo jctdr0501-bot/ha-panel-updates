@@ -1,9 +1,9 @@
 {
-  "version": "1.2.25",
-  "file": "panel-v1.2.25.enc",
-  "sha256": "c0f6ed4c298767a029647f2964009329ffa0522deba8a68c83258a7aa32c491a",
-  "iv": "5vHocd1D/r6w2wAT",
-  "signature": "PtswlHGboLrEZQLBSbduFcgSFVFnrW3NflNAvPQPTOQdXhoWjvlpvHczhdlXa1YmpvRkBWVFvs7P+E+BXzI+0g==",
-  "notes": "門鎖開鎖：點門鎖先設定／輸入本機密碼（只存雜湊、不上傳不同步），正確再二次確認才送 lock.unlock 並回讀狀態；LINE 管家不開鎖；設備位置不動。",
+  "version": "1.2.26",
+  "file": "panel-v1.2.26.enc",
+  "sha256": "6d6a808c86bee160a50c46980d59b07192dcf659835e8f5cb8927efe1a23d53a",
+  "iv": "jfPbLFASaRkRNu4k",
+  "signature": "I/5ALW4uXi3HPuiSrD2ChATTCa/Vf1hI0DkitisQhzr/T+YpljrW6Q1Xl+D3pv59AFpnHvfyquxU5c79WPOPWw==",
+  "notes": "掃地清掃中且頁面可見時，位置每 1 秒更新（背景不更新）；其餘狀態維持即時推播，10 秒備援輪詢不變；設備位置不動。",
   "build": "2026-12-31"
 }
