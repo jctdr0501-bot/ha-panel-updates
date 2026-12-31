@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "1.2.39",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.39.apk",
-  "sha256": "813f771b90cdf6b3fb9c5a95baef8ba396aa55a99979818dfe82b7d15879bef7",
-  "notes": "牆上設備牆面二維拖移：沿牆左右＋上下調高度；地板設備貼地；拿掉點選跳位；既有位置不動"
+  "versionCode": 54,
+  "versionName": "1.2.40",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.40.apk",
+  "sha256": "8b93439144f6b2ade934fb7e7f2d0d5dc6731e3aaef9fcba859110fd78a60344",
+  "notes": "除濕機標籤卡補上名稱狀態濕度目標，全面稽核設備標籤齊全；既有位置不動"
 }

@@ -1,9 +1,9 @@
 {
-  "version": "1.2.39",
-  "file": "panel-v1.2.39.enc",
-  "sha256": "37672d94c7941128ad92e2dcf35875a3fb90dde03eb6d2ca948848849e97d491",
-  "iv": "depu+pKWgZBt2lU6",
-  "signature": "NbloiTj+fQSw7Bem3uNMfp3oCXlbKzkq4YTyWUk1Msq8AJwseHC/GN8O+Fvz2YTmyMXsfnX0UcJyzqNYMyoilQ==",
-  "notes": "編輯模式牆上設備牆面平面二維拖移：沿牆左右＋上下調高度存回同步；地板設備貼地；拿掉點選跳位只留拖移；既有位置不動",
+  "version": "1.2.40",
+  "file": "panel-v1.2.40.enc",
+  "sha256": "edf5225cd28b9d744fa9bb364d589886b1584af17947abca42b341418b611917",
+  "iv": "NjNF61IUanfa8JHs",
+  "signature": "FZq1FYyY6fZ0q51CSRCRXBpZLGolF3NH/2xDkivaRZtcYZhkLHIlKSk1MtsziaOkuM7O+coR70PIyCPCuT8MsQ==",
+  "notes": "除濕機標籤卡補上名稱狀態濕度目標，全面稽核設備標籤齊全層級不被房間字蓋；既有位置不動",
   "build": "2026-12-31"
 }
