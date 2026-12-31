@@ -1,9 +1,9 @@
 {
-  "version": "1.2.27",
-  "file": "panel-v1.2.27.enc",
-  "sha256": "5b739a9e9988371b2d747ffd6a37aa1f0858d98bf81030dbbeadee7f0d00549e",
-  "iv": "/s3Fk3MhxusMhuZ/",
-  "signature": "LjV49TD+ncs6NwRIS5mFR7zE/Ve322wIBi5iNu1fJT4pYUjPUayTwJ19A4fpidwG0DgsklRjV6mI8jJuJTFVQg==",
-  "notes": "設備開關提示拿掉括號說明，只顯示開關結果；控制邏輯與設備位置不動。",
+  "version": "1.2.28",
+  "file": "panel-v1.2.28.enc",
+  "sha256": "c44083ab0ce2e53400bdaeed1fdd88a52a0833091a2e1e2f62dacde3a3d95a4b",
+  "iv": "a8HdNbEyD+BFh8hM",
+  "signature": "ExBt9N0gDOPKYu6SoroTp5MvmQfxGjaIdrnIiDcHP8mESOLO+SJwDkfWjbX+0js3amVtSZ8jJno0ROtk0NS+wg==",
+  "notes": "掃地充電座標記跟充電座位置一致不跑掉；掃地細項加指定房間清掃（照 HA 房間清單，找不到明說不假造）；修掃地地圖讀不到（重新抓地圖與新權杖、多路備援、逾時重試）。設備位置不動。",
   "build": "2026-12-31"
 }
