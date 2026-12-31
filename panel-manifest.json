@@ -1,9 +1,9 @@
 {
-  "version": "1.2.60",
-  "file": "panel-v1.2.60.enc",
-  "sha256": "e9de4814e6f7a6bccc933d42dacd9b67b6db261b37e1122ff5fe9987d7627ef2",
-  "iv": "lUF2/UYoMnqh5lab",
-  "signature": "9MV4fAptf5h6g6QWlhvPISHVLx8GFiuY4Wpb5P5fgRix46b0ViyA3XxtD9qKlFrFUDzhGbC5+ceTm73WY6ehAg==",
-  "notes": "女兒房衛浴改名客用廁所（平面圖燈泡／燈光頁），舊位置與排序遷移不跳",
+  "version": "1.2.61",
+  "file": "panel-v1.2.61.enc",
+  "sha256": "386aa85167982a48fdbbf6190ecb30ac0f0629164695aca35c0c6938289c84c7",
+  "iv": "AYKZbfIj0CtVv8w8",
+  "signature": "uiZn+QoEA0WrOlU+A8n9JQPM1yJKH5K0nXcda+6BChN85p2yLn7JaSWPnNvz9iMKR78EPgMjLD0KSqYXZeI0xA==",
+  "notes": "連線自癒：80/8123埠失敗自動輪換、逾時看門狗重建、重連退避；圖卡對比清晰不加大、避讓不重疊；空調編輯上下滑桿存住同步",
   "build": "2026-12-31"
 }

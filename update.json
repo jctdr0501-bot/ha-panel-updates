@@ -1,7 +1,7 @@
 {
-  "versionCode": 74,
-  "versionName": "1.2.60",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.60.apk",
-  "sha256": "1fe42f0583399f21a7f981964d9c14217b00356d5b9a9f7e745c2e04f9284353",
-  "notes": "女兒房衛浴改名客用廁所（平面圖燈泡／燈光頁），舊位置與排序遷移不跳"
+  "versionCode": 75,
+  "versionName": "1.2.61",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.61.apk",
+  "sha256": "869a67e6f70928b9c27084f610661755af8abd6a9e8008e91f55c9e63a8afbb8",
+  "notes": "連線自癒：80/8123埠失敗自動輪換、逾時看門狗重建、重連退避；圖卡對比清晰不加大、避讓不重疊；空調編輯上下滑桿存住同步"
 }
