@@ -1,9 +1,9 @@
 {
-  "version": "1.1.8",
-  "file": "panel-v1.1.8.enc",
-  "sha256": "564950b091ab38e0c20f61baa1e76f3189ff0e2d2aab30075cd777648c4e554b",
-  "iv": "4HXGv2Or5r7YKJKD",
-  "signature": "V6kNmtaB5+ZCa6ReGpnu2BZhQOshqruE2WED2hj3hgL1W7k4pV3gxpsU4/+uLKdd9Go2xtHvm22+W7tvnlJXaA==",
-  "notes": "手機版家電改單欄不擠、模式中文、設定移到右上角；修 http 區網線上更新",
+  "version": "1.1.9",
+  "file": "panel-v1.1.9.enc",
+  "sha256": "c6d7d1b481f43e6a687cc6512c1819931309b1e8b2d1faf6ecaac85b60a8e8be",
+  "iv": "fN4mhqXJN6CFs5OM",
+  "signature": "ow6614GDB1pougBh2MFSGpz++H8rePAa3OL9tKW2LW6/YYzmu3HTRtx70Dabljl0KDvZwcJ90IcszI3q01+SPQ==",
+  "notes": "平面圖標籤縮小錯開不遮擋、手機標籤精簡只留圖示狀態、溫濕度上方三間並排小字；家電按編輯才能拖；拖空白旋轉視角",
   "build": "2026-12-31"
 }

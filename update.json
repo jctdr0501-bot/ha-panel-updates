@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.1.8",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.1.8.apk",
-  "sha256": "d8f68ce74181e2384e54169842280865c356fb535f329de559ae8f9a2c71b098",
-  "notes": "家裡管家 v1.1.8：手機版家電改單欄不擠、模式中文、設定移到右上角；修 http 區網線上更新"
+  "versionCode": 13,
+  "versionName": "1.1.9",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.1.9.apk",
+  "sha256": "da634870503f30224cba546c53b63fe81f81ddb8b82196f13d9e567470855490",
+  "notes": "家裡管家 v1.1.9：平面圖標籤縮小錯開不遮擋、手機標籤精簡、溫濕度上方三間並排；家電按編輯才能拖；拖空白旋轉視角"
 }
