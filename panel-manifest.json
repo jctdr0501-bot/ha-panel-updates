@@ -1,9 +1,9 @@
 {
-  "version": "1.2.57",
-  "file": "panel-v1.2.57.enc",
-  "sha256": "0702689f17d06f1fa16821e285b212e330ce68adcd816308b2897c420758988a",
-  "iv": "CJsy5lI+2MAfgu1k",
-  "signature": "24RszT/P+p4RPGOS1n0thEhz4UsP0YhRNIGUtgU2YT3PropoKjBrDLQGEs+TGaqr/G20UBaaCsbiFmUh+uVJ3g==",
-  "notes": "Tesla休眠顯示最後狀態；溫濕度緊湊小卡；除濕模式下拉",
+  "version": "1.2.58",
+  "file": "panel-v1.2.58.enc",
+  "sha256": "1ea5f177bb07b155fb19382e798a8d4d8152d219c38ef9e4e8c09af68ddd582d",
+  "iv": "VnwLXfLsKiFzZMbb",
+  "signature": "lktQDSntB2Uj/SqS7zMkO1+Y6CRuH8e7cR8uq/Gzn0uVw5A+UQN5/oW9m2Sh6nfTtKwb5hUcCN8UyYwhC9sJSg==",
+  "notes": "圖卡拖曳排序三台同步；場景新增移除改名；網頁版拿掉車庫；滑桿填色對齊圓鈕；窗簾卡縮小；縮放鈕不擋圖例；家電卡不亂跳",
   "build": "2026-12-31"
 }

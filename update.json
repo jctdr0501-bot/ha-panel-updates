@@ -1,7 +1,7 @@
 {
-  "versionCode": 71,
-  "versionName": "1.2.57",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.57.apk",
-  "sha256": "0317e719c7ea89b50ee65eaf0bc4f33d6aa62009e38bc32f9744ed3dfb30aa91",
-  "notes": "Tesla休眠顯示最後狀態；溫濕度緊湊小卡；除濕模式下拉"
+  "versionCode": 72,
+  "versionName": "1.2.58",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.58.apk",
+  "sha256": "29002025a3543d97e95e685b71e8c7c43ce69f4ac7cfaf50d2bc41f86fb7023c",
+  "notes": "圖卡拖曳排序三台同步；場景新增移除改名；網頁版拿掉車庫；滑桿填色對齊圓鈕；窗簾卡縮小；縮放鈕不擋圖例；家電卡不亂跳"
 }
