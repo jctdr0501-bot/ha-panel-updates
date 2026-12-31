@@ -1,9 +1,9 @@
 {
-  "version": "1.2.63",
-  "file": "panel-v1.2.63.enc",
-  "sha256": "238c297d441d52e2849252a29cbc119772e5e5e9f47254f6ef011360f4eaacec",
-  "iv": "3Iu+ztvniO9S/oOQ",
-  "signature": "OgbSBsnm3qLnICqfQ/jR8q8zAXoz1XtwuIZmxtb1rEH4XYEx0iE81qZPiYaOwf5Lazf5+rw8Enfm+CLNIjZZow==",
-  "notes": "網頁版更新立刻跳新版不卡死；Tesla 登入原生持久化更新不掉；車庫大登入鈕",
+  "version": "1.2.64",
+  "file": "panel-v1.2.64.enc",
+  "sha256": "59ed97b6b0a14ba5c188a87ce5bf9c63ae0070ffd5f1bfe35a8e67b14618a984",
+  "iv": "awCm8p35N1UTf34J",
+  "signature": "s2VBh00Fsv/BD69eTRDM9not8KxLTwjqgRMke2JeBOFqsk4vKNMg0Lkr9lmjT2IKpgj39rRy0eAQwhrBXjA12w==",
+  "notes": "手機點圖標修復、排序只按按鈕、場景拖動順刪除能刪、手機逐頁不重疊不裁切、掃地卡抽拉收合",
   "build": "2026-12-31"
 }

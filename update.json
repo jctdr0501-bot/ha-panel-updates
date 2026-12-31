@@ -1,7 +1,7 @@
 {
-  "versionCode": 77,
-  "versionName": "1.2.63",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.63.apk",
-  "sha256": "a063a05e19c2b412cb2aae3e5d6b607ea794b57d9fc91ae6571b03a51390ce0d",
-  "notes": "網頁版更新立刻跳新版不卡死；Tesla 登入原生持久化更新不掉；車庫大登入鈕"
+  "versionCode": 78,
+  "versionName": "1.2.64",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.64.apk",
+  "sha256": "57b3e8b435889a71afd446ac059d9849643c0f2e17a7fa0602fbdab60b96ee68",
+  "notes": "手機點圖標修復、排序只按按鈕、場景拖動順刪除能刪、手機逐頁不重疊不裁切、掃地卡抽拉收合"
 }
