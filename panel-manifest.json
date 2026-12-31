@@ -1,9 +1,9 @@
 {
-  "version": "1.2.21",
-  "file": "panel-v1.2.21.enc",
-  "sha256": "d6cc7e4c52ab072754a7450ff94d7c8a28b190873525bf15abea12449ac9866d",
-  "iv": "+IvPHAO7+8vMXuMD",
-  "signature": "zrinmhP9inTQJjnMgL4flu8Ztb0J0zuKZOhLYjDbIyTXge4NZMLNJtr0Skt/BKDvQHn8S65Wgf09pMSpLSfpZA==",
-  "notes": "掃地座標修正方向：米家地圖是直式（客廳到主臥沿直向）、平面圖是橫式等角，座標轉換改為直式轉橫式，客廳→女兒房→主臥路線沿平面圖右下軸走，不再一開始就走錯方向。舊校準的預設旋轉自動換新，充電座錨點、縮放與設備位置不動。",
+  "version": "1.2.22",
+  "file": "panel-v1.2.22.enc",
+  "sha256": "376542fd23b0cdce8f3172aa652652ff9450542aab1bcea4a64beb0a3a48f957",
+  "iv": "Mq0DbzS0Ch+nSRA8",
+  "signature": "Sf6PaSzR6iLDG7zIJpnUvnJk2lSp53bVlpsrSAb/Ro+TGYuMtWAG1/UdyjBGG+UY6KWHsWKtcmFLHMm4m4i+UQ==",
+  "notes": "修網頁寬版面：整頁單份限寬置中、背景不重複、平面圖卡填滿可用區、平面圖等比填滿；車庫圖固定左下小圖（寬版面 160px、手機 104px），不跟平面圖縮放旋轉、不再隨地圖放大蓋住底部。手機平面圖整組明顯往右上移，左下車庫不擋標籤；設備相對位置不變。拿掉平面圖轉動，只留拖曳平移與雙指／滾輪縮放，舊存轉角自動歸零。",
   "build": "2026-12-31"
 }
