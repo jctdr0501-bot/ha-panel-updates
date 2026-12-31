@@ -1,9 +1,9 @@
 {
-  "version": "1.2.33",
-  "file": "panel-v1.2.33.enc",
-  "sha256": "df3902874570466704523019f113e25edda8c0017629fd88323fdc94f7757104",
-  "iv": "9nAMJ9I9haWSzHsu",
-  "signature": "Zv13iD5l8jvVBf9RFN28ZAByx5z7ZxrEr3H40AeL0gTJW8EUnOj0eBka7gMyN/beWAqfPp/9XYlHRUrLF/NZxw==",
-  "notes": "修 iPad 網頁版兩份介面擠壓，iPad 橫直向卡片不壓直條；既有位置不動",
+  "version": "1.2.34",
+  "file": "panel-v1.2.34.enc",
+  "sha256": "bb0d1403a662d71e3ce010ccd7aed1208995d9082f3a06c7ce14a6c4b1c2c751",
+  "iv": "b6S11SGtigu8sKyA",
+  "signature": "BXeoWw5QQOHO6WxvCnWqJVvgNuQnaNR2Oi0emmRUbgr1d8crHhyw4wPxKTfStpBylj35ZkCeBiRECMJ0BTkhUQ==",
+  "notes": "修 iPad 網頁版兩份介面仍殘留第二份舊介面（持續監看自動清掉，不用進 HA 手動換檔，重新整理只留一份）；洗衣機／乾衣機／抽油煙機圖示保留，既有設備位置不動。",
   "build": "2026-12-31"
 }

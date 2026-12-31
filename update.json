@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "1.2.33",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.33.apk",
-  "sha256": "5f7f38b09361e3d41869f9e4901c099e20f1ab71a8b59b3544ffa98a80a061de",
-  "notes": "修 iPad 網頁版兩份介面擠壓，iPad 橫直向卡片不壓直條；既有位置不動"
+  "versionCode": 48,
+  "versionName": "1.2.34",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.34.apk",
+  "sha256": "15bf53eee895ee1697f59840fcf6df7d7165bd80968b3f32b606aa15901fca66",
+  "notes": "修 iPad 網頁版兩份介面殘留第二份（持續監看自動清掉，不用手動換檔）；既有位置不動"
 }
