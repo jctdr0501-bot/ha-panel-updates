@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "1.2.37",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.37.apk",
-  "sha256": "3e8ab9f366d574b4b911a821e31939d26114fb2d094af9c665fd06ba84a0397d",
-  "notes": "編輯模式所有標記都能拖：燈泡、家電模型、門鎖、窗簾、溫濕度標籤拖完存回同步；既有設備位置不動"
+  "versionCode": 52,
+  "versionName": "1.2.38",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.38.apk",
+  "sha256": "39e0d4cc327943e66ae6eade82271ac6b1440a6a23ede3d9afedb14baf96eda2",
+  "notes": "編輯拖移好用化：鎖地板平面滑動不升降、冷氣抽油煙機窗簾沿牆移動、點選設備點目的地；既有設備位置不動"
 }

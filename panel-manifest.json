@@ -1,9 +1,9 @@
 {
-  "version": "1.2.37",
-  "file": "panel-v1.2.37.enc",
-  "sha256": "45a5a32abec83b500c4734e9b79188ece9afb6bc91842a9f02d8c0fb82cd5cc4",
-  "iv": "5xWyLwsxNtNWBe6C",
-  "signature": "9yS46l56CGNBPp4zRxNYdRHxtPiNE2dD7uMYC0OsAAIYWiWF748mG+VcE+hmnjTA+d4x+57cciDo8Mr5+tAiAQ==",
-  "notes": "編輯模式所有標記都能拖：燈泡、家電模型、門鎖、窗簾、溫濕度標籤拖完存回同步；既有設備位置不動。",
+  "version": "1.2.38",
+  "file": "panel-v1.2.38.enc",
+  "sha256": "3207c9510c09744c071f0c7b45b059527624cc5a9b0545ebe9147559a34ae21a",
+  "iv": "WQXieJn/FIsQbcM5",
+  "signature": "kY/3NtJt8rJuCg7UKDdgba9ToCJ1t0D0mC/v9AAE9hNukBbzqL+FZDldSM8m9usueAW35TXcyAhOWbH+MojrPA==",
+  "notes": "編輯拖移好用化：鎖地板平面滑動不升降、沿牆移動、點選點目的地；既有設備位置不動",
   "build": "2026-12-31"
 }
