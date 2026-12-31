@@ -1,9 +1,9 @@
 {
-  "version": "1.2.30",
-  "file": "panel-v1.2.30.enc",
-  "sha256": "ef4c76dca5646c4eee9da0e70fa1741daa46b76f2cea805a58c39e88f58711e5",
-  "iv": "Rs2szqJiQ3PSlllu",
-  "signature": "k2Vu+gKsGxccqbnlsDnwUAB8GGh+BkiCDzj1LNexQoC+BtSxZzXSIBFhQWqhqYDgzRfb2RarLpUKwYQ4ODgCew==",
-  "notes": "平面圖與家電頁新增洗衣機（洗衣中／洗好了／待機）與抽油煙機（使用中／關閉，點按開關）；掃地校準新增長軸／短軸比例微調。既有設備位置不動，新增兩台可拖。",
+  "version": "1.2.31",
+  "file": "panel-v1.2.31.enc",
+  "sha256": "f86cbf9390ba3d463921d679da047a4b74b332b7f8d46bf273ad2cbeaf120a1b",
+  "iv": "lGi5XSrphM2aR/bD",
+  "signature": "0XwxhXtIKwksj6GGZJnenvwBhljkBSrpkUwOiEEHEp1h1KxEuljGMUawf6yf4473eB8+iixlu99kEZnGEnj70A==",
+  "notes": "乾衣機顯示目前狀態與剩餘時間倒數，總時間標明分鐘；既有設備位置不動",
   "build": "2026-12-31"
 }
