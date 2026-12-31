@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.2.9",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.9.apk",
-  "sha256": "686dfdcf4a269576df90497f7bcca284633138bc9fc566630f3a2d7f7d68b685",
-  "notes": "家裡管家 v1.2.9：手機平面圖壓扁修復、網頁版更新留不住修復，平面圖恢復完整高度，網頁版更新後重新整理不再退回舊版"
+  "versionCode": 26,
+  "versionName": "1.2.12",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.12.apk",
+  "sha256": "174e0f0306a2a19bd9be17b93bb1267350bca1140b3313d25c0cd118d5c81dcf",
+  "notes": "家裡管家 v1.2.12：新增 Aqara 四個場景：全室關燈、全室冷氣關閉、客廳休閒、客廳間照，可編輯設備、改名稱，底部快捷可勾選，三台同步"
 }

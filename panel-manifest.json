@@ -1,9 +1,9 @@
 {
-  "version": "1.2.9",
-  "file": "panel-v1.2.9.enc",
-  "sha256": "408625427cc60c2a36f72c0bbd11fcd5512b92ff7ef69d9300e498e1a545a85c",
-  "iv": "iP5rB63IFwsePrn6",
-  "signature": "eaFpEHYlNP4ZxFWjSH99tKILokbZMT3MfE5r2eeHzweU49UKyfxFdQh8HuK7SsJw8EuIm7p754sRJhULoBO9xg==",
-  "notes": "手機平面圖壓扁修復、網頁版更新留不住修復：平面圖恢復完整高度，網頁版更新後重新整理不再退回舊版",
+  "version": "1.2.12",
+  "file": "panel-v1.2.12.enc",
+  "sha256": "0c4e7b5db72e80bea545f33c2cfecfb0eddec340177450cba8cf87408ee52e7e",
+  "iv": "alPz6uZt8Hy8QVtM",
+  "signature": "pPIEQLconpnuZrWTFDrI8Avso65MoZVYZGuR6kE6N5f4ryjo3IBkPspmkx8tWllLZ985eaYN0wpJiYxb9lYLWw==",
+  "notes": "新增 Aqara 四個場景：全室關燈、全室冷氣關閉、客廳休閒、客廳間照，可編輯設備、改名稱，底部快捷可勾選，三台同步",
   "build": "2026-12-31"
 }
