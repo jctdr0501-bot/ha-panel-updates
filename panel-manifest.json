@@ -1,9 +1,9 @@
 {
-  "version": "1.2.41",
-  "file": "panel-v1.2.41.enc",
-  "sha256": "06a405775154d4ea7c8fe9fb045bf8b7c1cd3e42dbdb1575c8b2f0d6ca9180dc",
-  "iv": "c5ulO+ghL6bpLj28",
-  "signature": "x3o7MA02n3Yy7rJScT7/S7klr1KPC/e9cS0vA5HL8KmLjEX3LDDwzWMbcbzWeqvIQeuBFxGb1hJ5VuVGb5k81w==",
-  "notes": "手勢不衝突平移不卡＋右上角縮放按鈕；既有位置不動",
+  "version": "1.2.42",
+  "file": "panel-v1.2.42.enc",
+  "sha256": "9f8b2068a221170c900e0894cc79ee411e4907dd1d0852d66b36b68b5e0be2cc",
+  "iv": "q53JsTOttu7eRT0G",
+  "signature": "JI5kYTumb/fO2QhGWNVxMIhZevKafnR3zA0uFQeprhFoteqUvaGWq7ks3yBhkzB+1NUOaqyib18b+isr3Ri4Pg==",
+  "notes": "設備狀態卡永遠最上層：除濕機、淨水器、冷氣、溫濕度與門鎖標籤搬到平面圖頂層，不再被房間字與模型擋住；標籤自動避讓同區上下錯開不重疊，名稱與狀態完整可見不裁切；手勢與縮放按鈕保留，既有設備位置不動。",
   "build": "2026-12-31"
 }
