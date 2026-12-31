@@ -1,9 +1,9 @@
 {
-  "version": "1.2.16",
-  "file": "panel-v1.2.16.enc",
-  "sha256": "e95256c543708cb42cefc80b7dac1bcb5b579770fc5123bf9746f13f66208c5c",
-  "iv": "78RWJEE6u2PhyH3r",
-  "signature": "Gxb7RLxD9/WsU2Po7BNmYAJogONb4dx695/6G7YdJdYL1rIVjRwz6NfRi4r0jp34cJZeuk3dEIn65Roh8v90Lg==",
-  "notes": "平面圖修復：預設視角整圖剛好 fit 不裁切，舊存的放大/平移異常視角開頁自動重置回整圖，標籤反向縮放錨定不重疊，設備位置資料不動。掃地疊加圖示縮小正常尺寸，充電待命落在充電座位置（不再丟平面圖中央），落點異常不顯示；校準預設改以充電座為錨點。平面圖旁新增 Tesla 車庫卡：充電有車/沒充電空車庫，疊電量與充電狀態，點一下到 Tesla 頁。Tesla 手機版不裁切：房子充電圖正常顯示、右側充電資訊與車輛狀態完整，位置改大字在家/狀態＋小字座標。廚房新增淨水器模型與標籤，點開看濾芯/水質（HA 找不到淨水器實體時明說未串入）。網頁版（iPad/電腦）自動更新修復：背景檢查GitHub Pages 清單、下載解密存好（IndexedDB＋localStorage 鏡像，http 區網也套用得了），下次開啟自動更新，不用手動換檔；回前景/連上網路也會再檢查。",
+  "version": "1.2.17",
+  "file": "panel-v1.2.17.enc",
+  "sha256": "bade64a5120fa869f191ff0d319b5467a9bac8e658a5252dbe53f3ba606e937a",
+  "iv": "PF4Ss/FJnufPEI+d",
+  "signature": "qrd3W8FhRk6i9rRN26bV+psKM/FPW5MJsnDX7Pwd9fm7+ctCP+c8C2OuJ2OeFN/HOjmm76Tx+Cr5my46vu1Oig==",
+  "notes": "平面圖右欄最上方 Tesla 車庫卡修復：未登入也顯示空車庫圖＋尚未登入，圖片不再塌陷、文字不再重疊，平面圖頁直接看得到不用捲。淨水器標籤只顯示 TDS 與雙濾芯壽命百分比，不再串濾芯流量等數字；淨水器細項卡修復空白關不掉，列水質 TDS、濾芯1/2、進水溫度。所有細項卡（冷氣／除濕／掃地／淨水器與編輯卡）關閉鈕、點卡片外面、返回鍵／Esc 都能關，切頁自動關。底部快捷列只在平面圖頁顯示，車庫等其他頁不顯示。選單叫「車庫」、車庫頁大標題改「Model 3」，車庫圖整張房子完整顯示不裁切；P檔充電位置顯示在家充電。設備位置不動。",
   "build": "2026-12-31"
 }
