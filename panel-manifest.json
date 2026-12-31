@@ -1,9 +1,9 @@
 {
-  "version": "1.2.52",
-  "file": "panel-v1.2.52.enc",
-  "sha256": "c3e915f3ffd3a283a182c9e2c65cd0c948f061ba98e33f88ac9aa3a63f37c3bd",
-  "iv": "LHJNg1TdSyIQ9ILw",
-  "signature": "yo6PtFHSEJ7JOeDkhqEO1pFimpwnJ1vnqMnsQZBNx001FIBPCz+ryWchh4/MSpM+J5Ff4DCK9nSXKDeRvh0mmQ==",
-  "notes": "洗衣機／乾衣機字卡錨點貼模型、引導線落模型頂部，其他家電卡同修；空調風速一行排完不換行＋彈窗風速一併送出；空調 kWh 恢復（模組慢速跳躍更新，平面圖／空調卡目前運轉一位小數，耗電圖表三台空調＋乾衣可選）。WF-RAC 原廠直連、室外溫度保留，狀態卡最上層避讓不擠左上角＋引導線、預設視角填滿、旋轉手勢不跳位、縮放按鈕、編輯拖曳修復、空調頁／耗電頁／空調卡保留，拿掉假數據不假造。既有設備位置不動。",
+  "version": "1.2.53",
+  "file": "panel-v1.2.53.enc",
+  "sha256": "93fcd3b3aa89633a22be5ff1ac9c64ed44ade5ebeff4223d73d66286b4e435e1",
+  "iv": "4YACPPJWZF95Dp0V",
+  "signature": "y0Zj1l4yLhxmRs9QM0BHhax9PffYa9odGzZUsnIWcZw73ETIYhds4QTlM2QYvzz1uQ4wy8dWFAScsqoZrR580A==",
+  "notes": "燈泡加大開燈強光暈地面光圈、窗簾前後拖曳",
   "build": "2026-12-31"
 }
