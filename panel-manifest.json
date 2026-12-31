@@ -1,9 +1,9 @@
 {
-  "version": "1.1.9",
-  "file": "panel-v1.1.9.enc",
-  "sha256": "c6d7d1b481f43e6a687cc6512c1819931309b1e8b2d1faf6ecaac85b60a8e8be",
-  "iv": "fN4mhqXJN6CFs5OM",
-  "signature": "ow6614GDB1pougBh2MFSGpz++H8rePAa3OL9tKW2LW6/YYzmu3HTRtx70Dabljl0KDvZwcJ90IcszI3q01+SPQ==",
-  "notes": "平面圖標籤縮小錯開不遮擋、手機標籤精簡只留圖示狀態、溫濕度上方三間並排小字；家電按編輯才能拖；拖空白旋轉視角",
+  "version": "1.2.0",
+  "file": "panel-v1.2.0.enc",
+  "sha256": "af8c7fcda6468ef7d8cfaf760490575af0a2dab1a8b879ec28ca86fb525abc4e",
+  "iv": "TZkWY2uaqZnYM7kL",
+  "signature": "IIs7YRhjRP1mwvzn6Wx0l/RtFZyO8pt/3xdL7EuHT6cW8numQAs8NM7krQR+F4Y/YBEdTTtgBh9ACNDutGMfvQ==",
+  "notes": "燈泡、窗簾、溫濕度編輯模式可拖；標籤貼圖標、門鎖貼大門、家電不跑出平面圖且全角度不破圖；燈光頁卡片不重疊",
   "build": "2026-12-31"
 }
