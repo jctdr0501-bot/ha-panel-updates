@@ -1,9 +1,9 @@
 {
-  "version": "1.2.61",
-  "file": "panel-v1.2.61.enc",
-  "sha256": "386aa85167982a48fdbbf6190ecb30ac0f0629164695aca35c0c6938289c84c7",
-  "iv": "AYKZbfIj0CtVv8w8",
-  "signature": "uiZn+QoEA0WrOlU+A8n9JQPM1yJKH5K0nXcda+6BChN85p2yLn7JaSWPnNvz9iMKR78EPgMjLD0KSqYXZeI0xA==",
-  "notes": "連線自癒：80/8123埠失敗自動輪換、逾時看門狗重建、重連退避；圖卡對比清晰不加大、避讓不重疊；空調編輯上下滑桿存住同步",
+  "version": "1.2.62",
+  "file": "panel-v1.2.62.enc",
+  "sha256": "fde38217505248eccbd405046fab0c21f538192096edc1dcd3a2432c265c03e7",
+  "iv": "krJYsN0HLUrNU0nK",
+  "signature": "O5RpPV6YH+E2znbHBuX4ffAIv0Yw0wapZ8Hf8hgLsi9/+uOqnNXeX2yVwhGCo429ZktPQs6Ng4MmOqnu3SAH0Q==",
+  "notes": "空調編輯拖曳改地板平面：前後左右都能移，高度用上下滑桿，位置與高度存住三台同步",
   "build": "2026-12-31"
 }

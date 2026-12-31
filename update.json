@@ -1,7 +1,7 @@
 {
-  "versionCode": 75,
-  "versionName": "1.2.61",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.61.apk",
-  "sha256": "869a67e6f70928b9c27084f610661755af8abd6a9e8008e91f55c9e63a8afbb8",
-  "notes": "連線自癒：80/8123埠失敗自動輪換、逾時看門狗重建、重連退避；圖卡對比清晰不加大、避讓不重疊；空調編輯上下滑桿存住同步"
+  "versionCode": 76,
+  "versionName": "1.2.62",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.62.apk",
+  "sha256": "945d592cae713bffb5816d7f4d2039fe65c8aa4bbbf731d4169cd1582d9c6d6e",
+  "notes": "空調編輯拖曳改地板平面：前後左右都能移，高度用上下滑桿，位置與高度存住三台同步"
 }
