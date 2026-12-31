@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "1.2.38",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.38.apk",
-  "sha256": "39e0d4cc327943e66ae6eade82271ac6b1440a6a23ede3d9afedb14baf96eda2",
-  "notes": "編輯拖移好用化：鎖地板平面滑動不升降、冷氣抽油煙機窗簾沿牆移動、點選設備點目的地；既有設備位置不動"
+  "versionCode": 53,
+  "versionName": "1.2.39",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.39.apk",
+  "sha256": "813f771b90cdf6b3fb9c5a95baef8ba396aa55a99979818dfe82b7d15879bef7",
+  "notes": "牆上設備牆面二維拖移：沿牆左右＋上下調高度；地板設備貼地；拿掉點選跳位；既有位置不動"
 }

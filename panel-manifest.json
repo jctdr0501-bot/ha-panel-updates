@@ -1,9 +1,9 @@
 {
-  "version": "1.2.38",
-  "file": "panel-v1.2.38.enc",
-  "sha256": "3207c9510c09744c071f0c7b45b059527624cc5a9b0545ebe9147559a34ae21a",
-  "iv": "WQXieJn/FIsQbcM5",
-  "signature": "kY/3NtJt8rJuCg7UKDdgba9ToCJ1t0D0mC/v9AAE9hNukBbzqL+FZDldSM8m9usueAW35TXcyAhOWbH+MojrPA==",
-  "notes": "編輯拖移好用化：鎖地板平面滑動不升降、沿牆移動、點選點目的地；既有設備位置不動",
+  "version": "1.2.39",
+  "file": "panel-v1.2.39.enc",
+  "sha256": "37672d94c7941128ad92e2dcf35875a3fb90dde03eb6d2ca948848849e97d491",
+  "iv": "depu+pKWgZBt2lU6",
+  "signature": "NbloiTj+fQSw7Bem3uNMfp3oCXlbKzkq4YTyWUk1Msq8AJwseHC/GN8O+Fvz2YTmyMXsfnX0UcJyzqNYMyoilQ==",
+  "notes": "編輯模式牆上設備牆面平面二維拖移：沿牆左右＋上下調高度存回同步；地板設備貼地；拿掉點選跳位只留拖移；既有位置不動",
   "build": "2026-12-31"
 }
