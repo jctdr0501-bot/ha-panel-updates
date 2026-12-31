@@ -1,9 +1,9 @@
 {
-  "version": "1.2.48",
-  "file": "panel-v1.2.48.enc",
-  "sha256": "43a73a7ec390bb75e8938e8efc999504fdbb2002a6b47edf78ddf4efba9d9731",
-  "iv": "xu0kVDL5pk6Pvv9s",
-  "signature": "4Zmo6EKK7lMNwUvgHXfY1E71qzy3P/cdwPl8YoHh14tLAT9iEUkZ6Wt17NXMyQzhT5BcKGXFjGImwxVqCMGPig==",
-  "notes": "冷氣改三菱重工 WF-RAC 原廠模組直連：空調頁、平面圖卡、場景冷氣全關與快捷冷氣都控原廠實體，P3 不再是控制來源，找不到原廠實體就明說不假裝；耗電頁三台冷氣顯示目前運轉與總計 kWh，平面圖冷氣運轉中卡片也顯示目前運轉 kWh、關閉只顯示關閉。編輯模式拖曳修復保留，狀態卡貼設備＋引導線、最上層避讓不擠左上角、預設視角填滿，旋轉手勢中卡片不跳位、縮放按鈕保留；空調頁與耗電頁保留，既有設備位置不動。",
+  "version": "1.2.49",
+  "file": "panel-v1.2.49.enc",
+  "sha256": "e80a29aded3035adc7bce38a67775f5874a906f55d4c93cef6b243962c09de54",
+  "iv": "1Ss/2jIGgdaEuGX5",
+  "signature": "QadYYH54LOfJ0vNnWD7mH65d06vqxk2WSmpPGexE2ZEPmIDAez23voB/D7TpJmGOgUAjlL5Tky18gdQvWHHD1A==",
+  "notes": "平面圖冷氣卡運轉中一律顯示目前運轉 kWh（含 0.0 kWh、耗電數值一位小數，手機版不被藏），關閉不顯示；空調頁卡室溫旁加室外溫度與目前運轉 kWh；耗電頁只列有數據設備（空調置頂、乾衣累積當主數值、目前運轉與總計、無數據摺疊一行），加日／月／年高低柱狀圖（每柱標數值、最高最低一眼看出，空調三台＋乾衣可選，沒資料不假造）。冷氣維持 WF-RAC 原廠直連；編輯模式拖曳修復、狀態卡最上層避讓不擠左上角＋引導線、預設視角填滿、旋轉手勢不跳位、縮放按鈕保留，既有設備位置不動。",
   "build": "2026-12-31"
 }
