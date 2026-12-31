@@ -1,9 +1,9 @@
 {
-  "version": "1.2.29",
-  "file": "panel-v1.2.29.enc",
-  "sha256": "59772d8a2e7dbb074ce50711a0d502f1621616c4a176e193011bd8a7cd29b65e",
-  "iv": "ON7G7es9gClZw8ph",
-  "signature": "oY4wSoXnJddQBdkG1leutWEMx16XsyKcwSI2snw6STwI4gXYVuR2Gwn4L8UDJbCcngMGWYQ6J6EKQVnojDVYmQ==",
-  "notes": "掃地細項吸力區改指定房間清掃按鈕（吸力只留在家電頁）；地圖照 Glow image 實體 entity_picture 正確讀法重修（原樣優先、APK 原生讀取備援、失敗明說診斷）。設備位置不動。",
+  "version": "1.2.30",
+  "file": "panel-v1.2.30.enc",
+  "sha256": "ef4c76dca5646c4eee9da0e70fa1741daa46b76f2cea805a58c39e88f58711e5",
+  "iv": "Rs2szqJiQ3PSlllu",
+  "signature": "k2Vu+gKsGxccqbnlsDnwUAB8GGh+BkiCDzj1LNexQoC+BtSxZzXSIBFhQWqhqYDgzRfb2RarLpUKwYQ4ODgCew==",
+  "notes": "平面圖與家電頁新增洗衣機（洗衣中／洗好了／待機）與抽油煙機（使用中／關閉，點按開關）；掃地校準新增長軸／短軸比例微調。既有設備位置不動，新增兩台可拖。",
   "build": "2026-12-31"
 }

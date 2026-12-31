@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "1.2.29",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.29.apk",
-  "sha256": "6e10443c048c823020f31c456ed53c9adbf3b0096ec80b34e31cdbbdc4120967",
-  "notes": "掃地細項改指定房間清掃（吸力只留家電頁）；地圖照 Glow image 正確讀法重修；位置不動"
+  "versionCode": 44,
+  "versionName": "1.2.30",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.30.apk",
+  "sha256": "51e9e77f418711be30547700ef9b3b849357601f1f2f0ca4b7f523d2e6bdb941",
+  "notes": "新增洗衣機狀態與抽油煙機開關（平面圖＋家電頁）；掃地校準長短軸比例；既有位置不動"
 }
