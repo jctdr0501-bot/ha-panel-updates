@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "1.2.22",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.22.apk",
-  "sha256": "d01300a9029f8fc9dc75fb8d79907d773e3e1ede6cee85e27a21701053f13d50",
-  "notes": "寬版面單份填滿、車庫固定左下小圖、手機平面圖右上移、拿掉轉動只留縮放平移"
+  "versionCode": 38,
+  "versionName": "1.2.24",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.24.apk",
+  "sha256": "64c43c705732c9419251774c317ee9af8ca9c1834dbf1825cccbb41a96cf19d3",
+  "notes": "拿掉平面圖卡內標題；燈光關閉顯示記住的亮度與色溫，不跳80%/4000K"
 }

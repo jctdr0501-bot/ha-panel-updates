@@ -1,9 +1,9 @@
 {
-  "version": "1.2.22",
-  "file": "panel-v1.2.22.enc",
-  "sha256": "376542fd23b0cdce8f3172aa652652ff9450542aab1bcea4a64beb0a3a48f957",
-  "iv": "Mq0DbzS0Ch+nSRA8",
-  "signature": "Sf6PaSzR6iLDG7zIJpnUvnJk2lSp53bVlpsrSAb/Ro+TGYuMtWAG1/UdyjBGG+UY6KWHsWKtcmFLHMm4m4i+UQ==",
-  "notes": "修網頁寬版面：整頁單份限寬置中、背景不重複、平面圖卡填滿可用區、平面圖等比填滿；車庫圖固定左下小圖（寬版面 160px、手機 104px），不跟平面圖縮放旋轉、不再隨地圖放大蓋住底部。手機平面圖整組明顯往右上移，左下車庫不擋標籤；設備相對位置不變。拿掉平面圖轉動，只留拖曳平移與雙指／滾輪縮放，舊存轉角自動歸零。",
+  "version": "1.2.24",
+  "file": "panel-v1.2.24.enc",
+  "sha256": "7cddfe2ab3307a3579f79efac5372dfd83c578048dc349233305f4819e361194",
+  "iv": "T/wnGgoRbihkZRTR",
+  "signature": "/mhX/9uWlAhyj/BPlY5irDDbngVGjLtBrnEzHf/m4QQWFEu9F6mmJNwCtz+nyNhZJOtA6siRBz8kDuV+ZiTMqA==",
+  "notes": "拿掉平面圖卡內標題，保留天氣說明小字；燈光關閉時顯示記住的亮度%與色溫，不跳80%/4000K；設備位置不動。",
   "build": "2026-12-31"
 }
