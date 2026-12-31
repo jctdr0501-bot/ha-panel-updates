@@ -1,9 +1,9 @@
 {
-  "version": "1.2.54",
-  "file": "panel-v1.2.54.enc",
-  "sha256": "e425a0c128818ce6e491f91e52311c085195936882a4f07023261595e49290a8",
-  "iv": "hXRKtSTxZ9P6RCVr",
-  "signature": "1enRl2UhyjkZjp6ap4m2mWqzLiIQ7kAaW+j4KE6EzlnAbKGB5wHKP+XtVbapnuiFL9SXzmXNxYxpKewd0b/sbQ==",
-  "notes": "標題改智能管家、版本號永遠目前版；LG/日立字卡貼模型；大門依門狀態開關",
+  "version": "1.2.55",
+  "file": "panel-v1.2.55.enc",
+  "sha256": "0315ada50622fb46b3e4f00feb2d81547ab0a42770d8b7870af150315ab3d0c7",
+  "iv": "TCmoMPOoFJiB8pVM",
+  "signature": "h65rWmaEIJa17sUzrB9b3lfPjKIuAuga7PzjtB7SpdkI381NDwLVddsrSdmQnOUyfvYiLvFhKlYzPs99ochFfg==",
+  "notes": "地面光圈縮小淡化；四區 H1M 燈泡與燈光頁；掃地校準上下滑桿；窗簾上下高度滑桿",
   "build": "2026-12-31"
 }
