@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.1.0",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.1.0.apk",
-  "sha256": "68228759d6025d5e617e0aeab7e06218c8bd392548882c3cb548e327f21628d3",
-  "notes": "家裡管家 v1.1.0：平板頁內建，不用再放進 HA；開 App 填 HA IP 與權杖即可"
+  "versionCode": 11,
+  "versionName": "1.1.7",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.1.7.apk",
+  "sha256": "1519d0ed5e868d2c5931be2cca8eda2b21244e48c236f0c64e1b47d2369c082a",
+  "notes": "家裡管家 v1.1.7：底部快捷自由新增移除自選場景與設備、點一下直接執行或開關、狀態即時顯示"
 }

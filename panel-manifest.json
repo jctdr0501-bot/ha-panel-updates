@@ -1,9 +1,9 @@
 {
-  "version": "1.1.0",
-  "file": "panel-v1.1.0.enc",
-  "sha256": "ee34cb82f686d5f90dabd7c824308eb66a8e59637009acd12d0311f0ffca21e4",
-  "iv": "MqdLcJh7qeK9wWtv",
-  "signature": "vi6O3j9G8iGtR7fZhal81sOgI/KOfTJwIFJdICqema671EaLmut1BBNJ9ks+UCPRL3kvQUKI79CS/nisQdJ2pw==",
-  "notes": "內建於 APK，不需放進 HA www；填 HA IP 與權杖，埠自動互換",
+  "version": "1.1.7",
+  "file": "panel-v1.1.7.enc",
+  "sha256": "fc0194dd2de49eaac41cfb25675985efac704f986e291e7305a0e220a5288e71",
+  "iv": "KY/SL7WXkvi8bgz5",
+  "signature": "VlwG08KLU01jwOm9VtHLfiIzCNf5K7I72yN8PJetBpclraxBlEzOZSb8pFMGTXb0E57miF5MU9NOW1njP7hmTA==",
+  "notes": "底部快捷自由新增移除自選場景與設備、點一下直接執行或開關、狀態即時顯示",
   "build": "2026-12-31"
 }
