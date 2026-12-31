@@ -1,9 +1,9 @@
 {
-  "version": "1.2.56",
-  "file": "panel-v1.2.56.enc",
-  "sha256": "ce741245ff6cff311e81481975722f54cad256056ec55d66a65558ae04001291",
-  "iv": "ENel0L38HUZHdiaa",
-  "signature": "8ODagiKvu+oPnmSDV29xB+Czj+hKZ3VX07av5kYVc2IROAwF3Lo/eq2LWI+zeQ+FYHNrA0unkNVnIFByG8BoaQ==",
-  "notes": "家電卡整理：不可用隱藏、去重複、中文化、齊高不跳，寬版手機版分開排版",
+  "version": "1.2.57",
+  "file": "panel-v1.2.57.enc",
+  "sha256": "0702689f17d06f1fa16821e285b212e330ce68adcd816308b2897c420758988a",
+  "iv": "CJsy5lI+2MAfgu1k",
+  "signature": "24RszT/P+p4RPGOS1n0thEhz4UsP0YhRNIGUtgU2YT3PropoKjBrDLQGEs+TGaqr/G20UBaaCsbiFmUh+uVJ3g==",
+  "notes": "Tesla休眠顯示最後狀態；溫濕度緊湊小卡；除濕模式下拉",
   "build": "2026-12-31"
 }
