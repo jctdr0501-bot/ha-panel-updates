@@ -1,7 +1,7 @@
 {
-  "versionCode": 60,
-  "versionName": "1.2.46",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.46.apk",
-  "sha256": "672906dea6c0003f7df7f032555a21858b01b25bcfcb5dcd600fd3b19283268a",
-  "notes": "狀態卡貼設備＋引導線＋擁擠縮字；旋轉中卡片不跳位、停下平滑微調；既有位置不動"
+  "versionCode": 61,
+  "versionName": "1.2.47",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.47.apk",
+  "sha256": "be888d86a2fd28e63046cf2f729961f561ea25b7a2a9dde8dd0bc509e805b371",
+  "notes": "編輯拖曳修復：設備/燈/窗簾/溫濕度/門鎖拖移跟手指存位置；既有位置不動"
 }

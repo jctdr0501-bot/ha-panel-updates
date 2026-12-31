@@ -1,9 +1,9 @@
 {
-  "version": "1.2.46",
-  "file": "panel-v1.2.46.enc",
-  "sha256": "d3dff4a800f18330d6403bffea58e5d7e182f09080fc31aab449e159a944fceb",
-  "iv": "Mc3dNFUSaygD0rS1",
-  "signature": "hxix9ZlJblEDyuxxmVRHKpGspXwAenvFGj5gLvQWrAQGtzOj2s+yP/WwbqoNDo7TcKPkCOWnZ8VCoQavnQcICw==",
-  "notes": "狀態卡貼設備＋引導線＋擁擠縮字；旋轉中卡片不跳位、停下平滑微調；既有位置不動",
+  "version": "1.2.47",
+  "file": "panel-v1.2.47.enc",
+  "sha256": "a10f22bfbb5fa57f2fe1f8916d679455f1662c94072fafc5731fae9228a38088",
+  "iv": "Rk8wDog8jjqBaz3I",
+  "signature": "8IsvkbZbT4yUK17bu9byn9UOEScHJPfRryH1D12Gcp5RU7SYFgmBP67pTsmqHdfWrNCRQHQSXwZbsEx8LPVXKw==",
+  "notes": "編輯拖曳修復：設備/燈/窗簾/溫濕度/門鎖拖移跟手指存位置；既有位置不動",
   "build": "2026-12-31"
 }
