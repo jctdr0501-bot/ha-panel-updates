@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.0.2.apk",
-  "sha256": "3a41d9934a2c40b6ae8b08fd60f8fd534ef7c47ce124af59d1c1e1db1c0db7cb",
-  "notes": "家裡管家 v1.0.2：平板頁網址自動補埠、雙埠互換、線上更新"
+  "versionCode": 4,
+  "versionName": "1.1.0",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.1.0.apk",
+  "sha256": "68228759d6025d5e617e0aeab7e06218c8bd392548882c3cb548e327f21628d3",
+  "notes": "家裡管家 v1.1.0：平板頁內建，不用再放進 HA；開 App 填 HA IP 與權杖即可"
 }
