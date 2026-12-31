@@ -1,9 +1,9 @@
 {
-  "version": "1.2.12",
-  "file": "panel-v1.2.12.enc",
-  "sha256": "0c4e7b5db72e80bea545f33c2cfecfb0eddec340177450cba8cf87408ee52e7e",
-  "iv": "alPz6uZt8Hy8QVtM",
-  "signature": "pPIEQLconpnuZrWTFDrI8Avso65MoZVYZGuR6kE6N5f4ryjo3IBkPspmkx8tWllLZ985eaYN0wpJiYxb9lYLWw==",
-  "notes": "新增 Aqara 四個場景：全室關燈、全室冷氣關閉、客廳休閒、客廳間照，可編輯設備、改名稱，底部快捷可勾選，三台同步",
+  "version": "1.2.13",
+  "file": "panel-v1.2.13.enc",
+  "sha256": "18a446640e4017876dd435490e5140230d7e73c9dadfe0acb69e109e8b1e678d",
+  "iv": "J0MBNoAMDp39R0FX",
+  "signature": "jeNa9bw2x930e1pWSxrGSKUvjrGk7Y97UU1fbPRLWZXuu2cNLSXYPG99ZrJyNVlfCFT84VuQw2z3pxOba/Ex6A==",
+  "notes": "平面圖新增三台冷氣（製冷藍字/製熱紅字、點按開關、可拖同步）、場景執行逐項回讀驗證不假報成功、LG與掃地移位不擋房間字、家電標籤縮小、底部快捷手機不裁切、修網頁版更新卡舊版與座標跑出平面圖、冷氣以AC-Controller後綴對應、主燈涵蓋不跳警告",
   "build": "2026-12-31"
 }

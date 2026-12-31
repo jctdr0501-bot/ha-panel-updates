@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "1.2.12",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.12.apk",
-  "sha256": "174e0f0306a2a19bd9be17b93bb1267350bca1140b3313d25c0cd118d5c81dcf",
-  "notes": "家裡管家 v1.2.12：新增 Aqara 四個場景：全室關燈、全室冷氣關閉、客廳休閒、客廳間照，可編輯設備、改名稱，底部快捷可勾選，三台同步"
+  "versionCode": 27,
+  "versionName": "1.2.13",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.13.apk",
+  "sha256": "d9cb1e2b69fd4f09bac62f9b6999123e393c584bfd66bfd6df3b489a0feac941",
+  "notes": "家裡管家 v1.2.13：平面圖新增三台冷氣（製冷藍字/製熱紅字、點按開關、可拖同步）、場景執行逐項回讀驗證不假報成功、LG與掃地移位不擋房間字、家電標籤縮小、底部快捷手機不裁切、修網頁版更新卡舊版與座標跑出平面圖、冷氣以AC-Controller後綴對應、主燈涵蓋不跳警告"
 }
