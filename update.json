@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.2.3",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.3.apk",
-  "sha256": "6d4f06f47b30d6eea0802569722f48aadc8f08205605485a3d665d7f353cbf22",
-  "notes": "家裡管家 v1.2.3：編輯面板移到平面圖下方，不再擋客廳；溫濕度、燈、窗簾不顯示朝向控制"
+  "versionCode": 18,
+  "versionName": "1.2.4",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.4.apk",
+  "sha256": "29e65c6d2a347ac79ec5e5028d03f54df0d30042309e2db89087a7f2d22ae032",
+  "notes": "家裡管家 v1.2.4：主臥窗簾改回與客廳、女兒房同一面；窗簾可轉朝向，角度記住"
 }

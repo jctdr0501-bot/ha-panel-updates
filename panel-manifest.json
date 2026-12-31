@@ -1,9 +1,9 @@
 {
-  "version": "1.2.3",
-  "file": "panel-v1.2.3.enc",
-  "sha256": "e4a893e5f4a2b974d548d3d1cd699d67cf02ba21cb96aa62d93085c3c207712f",
-  "iv": "/Vvwwj4hzO8LwWtB",
-  "signature": "tAEqViKMvAhcFidD7of2ZGIzLhxF0q9zJBttGolqFLPoB4+khqeckt6oP6Si3jzxXQhr4wlauuWxstC89ZUpvw==",
-  "notes": "編輯面板移到平面圖下方，不再擋客廳；溫濕度、燈、窗簾不顯示朝向控制",
+  "version": "1.2.4",
+  "file": "panel-v1.2.4.enc",
+  "sha256": "5daedc50a3fa8449c1bcb5539a3a283c6469843dd1d03910498297e7529f36c2",
+  "iv": "lSONT2AjIEFnMFfo",
+  "signature": "RgFfnwBoDdi5FmR7aNm9UPT2CST4UEkLRBYy+pkFFTIwkmcw9vil8SZvgyQbq/+gmWBE3H0nnrafaauVcKIjyA==",
+  "notes": "主臥窗簾改回與客廳、女兒房同一面；窗簾可轉朝向，角度記住",
   "build": "2026-12-31"
 }
