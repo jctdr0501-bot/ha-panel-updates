@@ -1,9 +1,9 @@
 {
-  "version": "1.2.58",
-  "file": "panel-v1.2.58.enc",
-  "sha256": "1ea5f177bb07b155fb19382e798a8d4d8152d219c38ef9e4e8c09af68ddd582d",
-  "iv": "VnwLXfLsKiFzZMbb",
-  "signature": "lktQDSntB2Uj/SqS7zMkO1+Y6CRuH8e7cR8uq/Gzn0uVw5A+UQN5/oW9m2Sh6nfTtKwb5hUcCN8UyYwhC9sJSg==",
-  "notes": "圖卡拖曳排序三台同步；場景新增移除改名；網頁版拿掉車庫；滑桿填色對齊圓鈕；窗簾卡縮小；縮放鈕不擋圖例；家電卡不亂跳",
+  "version": "1.2.59",
+  "file": "panel-v1.2.59.enc",
+  "sha256": "42d312c6613e02ca455616511f59548f655c2f175c97fe0086ed229caa23693f",
+  "iv": "oP8QlByAPgxVh0gX",
+  "signature": "dbs3+60k3Bs3cIm894+jbt1iSpm8fRO56fLIzelahRC4fK+uJp3iTzgbF9dHRTkAzP3nX5i5ypcntUoJi91Bvg==",
+  "notes": "窗簾編輯上下滑桿修復：點窗簾立刻選取、滑桿一動存住並強制重繪真的移動高度、顯示數值、同步不被舊版蓋掉高度",
   "build": "2026-12-31"
 }

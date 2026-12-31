@@ -1,7 +1,7 @@
 {
-  "versionCode": 72,
-  "versionName": "1.2.58",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.58.apk",
-  "sha256": "29002025a3543d97e95e685b71e8c7c43ce69f4ac7cfaf50d2bc41f86fb7023c",
-  "notes": "圖卡拖曳排序三台同步；場景新增移除改名；網頁版拿掉車庫；滑桿填色對齊圓鈕；窗簾卡縮小；縮放鈕不擋圖例；家電卡不亂跳"
+  "versionCode": 73,
+  "versionName": "1.2.59",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.59.apk",
+  "sha256": "ee22e43397c2a6b70d48c43e8c2e6f0f937c130b2f63d2bc2d853cbc9786e971",
+  "notes": "窗簾編輯上下滑桿修復：點窗簾立刻選取、滑桿一動存住並強制重繪真的移動高度、顯示數值、同步不被舊版蓋掉高度"
 }
