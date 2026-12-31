@@ -1,9 +1,9 @@
 {
-  "version": "1.2.19",
-  "file": "panel-v1.2.19.enc",
-  "sha256": "fbfa2e69b36466c318432c8ab55c0a809d81ac5d56cf236efae389567a08464a",
-  "iv": "iuLMng9eazcAAuzA",
-  "signature": "ZzRuXKkEHaD8AS07Kil+izF6lrKOrNbFlHbF5TaTwlzL1OlAg4QlNJDS0Cc5tSqzhDiN1d/rJ7x9KauLhwvw6w==",
-  "notes": "車庫圖移到平面圖卡左下空白處：充電有車、未充電空車庫，疊即時電量與充電功率，點一下進車庫頁；右欄車庫卡拿掉不重複。平面圖本體放大填滿、少空白，標籤不重疊，設備位置不動。手機頂欄設定鈕與選單不再重疊。掃地開始清掃後平面圖圖示跟 Glow 座標移動＋軌跡、標籤即時改清掃中。",
+  "version": "1.2.20",
+  "file": "panel-v1.2.20.enc",
+  "sha256": "63b7fb920d584518ef8b01db0503f67cae498599e8f62936ed4773bb866de0f4",
+  "iv": "gocj7eYRVocCEaN5",
+  "signature": "YxwJUy+03bO3/tZte99rh8Ddi/lD5Vry6Mr8WbCI1Vo9Sxdiay7XswGO2zm1bx/x557vTagZq9s3OcxWipsosw==",
+  "notes": "Tesla 改每 5 分鐘更新一次，進車庫頁或回到前景立刻讀一次、背景不讀。平面圖左下車庫圖拿掉小框邊框、融入平面圖並跟著平面圖縮放，功率與電量改上方小字、不擋車；平面圖本體往右上移一些、左下留給車庫，標籤不裁切。設備位置不動。",
   "build": "2026-12-31"
 }
