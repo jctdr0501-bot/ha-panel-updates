@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.2.0",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.0.apk",
-  "sha256": "82e70a3c220d9dfbaf2b837074f6458c5dd49701b18e89fe172d504e6767c51f",
-  "notes": "家裡管家 v1.2.0：燈泡、窗簾、溫濕度編輯模式可拖；標籤貼圖標、門鎖貼大門、家電不跑出平面圖且全角度不破圖；燈光頁卡片不重疊"
+  "versionCode": 16,
+  "versionName": "1.2.2",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.2.apk",
+  "sha256": "d061565e262f44e5a34a1f06c5a26fc5b707c745339689b7077bd0b2e3da2551",
+  "notes": "家裡管家 v1.2.2：房間溫濕度標籤改自由拖動：編輯模式可拖到平面圖任何位置，不再鎖在上半部，位置照樣記住"
 }
