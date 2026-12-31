@@ -1,9 +1,9 @@
 {
-  "version": "1.2.53",
-  "file": "panel-v1.2.53.enc",
-  "sha256": "93fcd3b3aa89633a22be5ff1ac9c64ed44ade5ebeff4223d73d66286b4e435e1",
-  "iv": "4YACPPJWZF95Dp0V",
-  "signature": "y0Zj1l4yLhxmRs9QM0BHhax9PffYa9odGzZUsnIWcZw73ETIYhds4QTlM2QYvzz1uQ4wy8dWFAScsqoZrR580A==",
-  "notes": "燈泡加大開燈強光暈地面光圈、窗簾前後拖曳",
+  "version": "1.2.54",
+  "file": "panel-v1.2.54.enc",
+  "sha256": "e425a0c128818ce6e491f91e52311c085195936882a4f07023261595e49290a8",
+  "iv": "hXRKtSTxZ9P6RCVr",
+  "signature": "1enRl2UhyjkZjp6ap4m2mWqzLiIQ7kAaW+j4KE6EzlnAbKGB5wHKP+XtVbapnuiFL9SXzmXNxYxpKewd0b/sbQ==",
+  "notes": "標題改智能管家、版本號永遠目前版；LG/日立字卡貼模型；大門依門狀態開關",
   "build": "2026-12-31"
 }
