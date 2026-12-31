@@ -1,7 +1,7 @@
 {
-  "versionCode": 61,
-  "versionName": "1.2.47",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.47.apk",
-  "sha256": "be888d86a2fd28e63046cf2f729961f561ea25b7a2a9dde8dd0bc509e805b371",
-  "notes": "編輯拖曳修復：設備/燈/窗簾/溫濕度/門鎖拖移跟手指存位置；既有位置不動"
+  "versionCode": 62,
+  "versionName": "1.2.48",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.48.apk",
+  "sha256": "c9b4cff946ef948b6b2f65192e0dcdad3e4159ca031df0800a773511bdd3fad8",
+  "notes": "冷氣改三菱重工 WF-RAC 原廠模組直連：空調頁、平面圖卡、場景冷氣全關與快捷冷氣都控原廠實體，P3 不再是控制來源，找不到原廠實體就明說不假裝；耗電頁三台冷氣顯示目前運轉與總計 kWh，平面圖冷氣運轉中卡片也顯示目前運轉 kWh、關閉只顯示關閉。編輯模式拖曳修復保留，狀態卡貼設備＋引導線、最上層避讓不擠左上角、預設視角填滿，旋轉手勢中卡片不跳位、縮放按鈕保留；空調頁與耗電頁保留，既有設備位置不動。"
 }
