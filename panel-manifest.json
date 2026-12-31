@@ -1,9 +1,9 @@
 {
-  "version": "1.2.24",
-  "file": "panel-v1.2.24.enc",
-  "sha256": "7cddfe2ab3307a3579f79efac5372dfd83c578048dc349233305f4819e361194",
-  "iv": "T/wnGgoRbihkZRTR",
-  "signature": "/mhX/9uWlAhyj/BPlY5irDDbngVGjLtBrnEzHf/m4QQWFEu9F6mmJNwCtz+nyNhZJOtA6siRBz8kDuV+ZiTMqA==",
-  "notes": "拿掉平面圖卡內標題，保留天氣說明小字；燈光關閉時顯示記住的亮度%與色溫，不跳80%/4000K；設備位置不動。",
+  "version": "1.2.25",
+  "file": "panel-v1.2.25.enc",
+  "sha256": "c0f6ed4c298767a029647f2964009329ffa0522deba8a68c83258a7aa32c491a",
+  "iv": "5vHocd1D/r6w2wAT",
+  "signature": "PtswlHGboLrEZQLBSbduFcgSFVFnrW3NflNAvPQPTOQdXhoWjvlpvHczhdlXa1YmpvRkBWVFvs7P+E+BXzI+0g==",
+  "notes": "門鎖開鎖：點門鎖先設定／輸入本機密碼（只存雜湊、不上傳不同步），正確再二次確認才送 lock.unlock 並回讀狀態；LINE 管家不開鎖；設備位置不動。",
   "build": "2026-12-31"
 }

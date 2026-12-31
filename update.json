@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "1.2.24",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.24.apk",
-  "sha256": "64c43c705732c9419251774c317ee9af8ca9c1834dbf1825cccbb41a96cf19d3",
-  "notes": "拿掉平面圖卡內標題；燈光關閉顯示記住的亮度與色溫，不跳80%/4000K"
+  "versionCode": 39,
+  "versionName": "1.2.25",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.25.apk",
+  "sha256": "70dbd085fde5127e81484b5b6b696012a29e7d9235205fe3f2b1887735f650c3",
+  "notes": "門鎖開鎖：點門鎖輸本機密碼（只存雜湊），二次確認才送 lock.unlock 並回讀；LINE管家不開鎖"
 }
