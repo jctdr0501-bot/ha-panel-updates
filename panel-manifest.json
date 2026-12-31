@@ -1,9 +1,9 @@
 {
-  "version": "1.2.34",
-  "file": "panel-v1.2.34.enc",
-  "sha256": "bb0d1403a662d71e3ce010ccd7aed1208995d9082f3a06c7ce14a6c4b1c2c751",
-  "iv": "b6S11SGtigu8sKyA",
-  "signature": "BXeoWw5QQOHO6WxvCnWqJVvgNuQnaNR2Oi0emmRUbgr1d8crHhyw4wPxKTfStpBylj35ZkCeBiRECMJ0BTkhUQ==",
-  "notes": "修 iPad 網頁版兩份介面仍殘留第二份舊介面（持續監看自動清掉，不用進 HA 手動換檔，重新整理只留一份）；洗衣機／乾衣機／抽油煙機圖示保留，既有設備位置不動。",
+  "version": "1.2.35",
+  "file": "panel-v1.2.35.enc",
+  "sha256": "7adf280f4147886c71721371ac78b7e711eaccf0a8a56ca05af913775c99f401",
+  "iv": "/Xrd2w2vAOlAq1eM",
+  "signature": "kxeb5d1dPjTLGJarcMfAnFJy116wASgiWrP18qCB3PX0/ufq1yzJhvcOCK0KyM9oMI9E8KwtqeM9KrTVttQ/jQ==",
+  "notes": "真 3D 平面圖整圈旋轉，設備真 3D 模型，標籤面向鏡頭；既有設備位置不動",
   "build": "2026-12-31"
 }
