@@ -1,9 +1,9 @@
 {
-  "version": "1.2.17",
-  "file": "panel-v1.2.17.enc",
-  "sha256": "bade64a5120fa869f191ff0d319b5467a9bac8e658a5252dbe53f3ba606e937a",
-  "iv": "PF4Ss/FJnufPEI+d",
-  "signature": "qrd3W8FhRk6i9rRN26bV+psKM/FPW5MJsnDX7Pwd9fm7+ctCP+c8C2OuJ2OeFN/HOjmm76Tx+Cr5my46vu1Oig==",
-  "notes": "平面圖右欄最上方 Tesla 車庫卡修復：未登入也顯示空車庫圖＋尚未登入，圖片不再塌陷、文字不再重疊，平面圖頁直接看得到不用捲。淨水器標籤只顯示 TDS 與雙濾芯壽命百分比，不再串濾芯流量等數字；淨水器細項卡修復空白關不掉，列水質 TDS、濾芯1/2、進水溫度。所有細項卡（冷氣／除濕／掃地／淨水器與編輯卡）關閉鈕、點卡片外面、返回鍵／Esc 都能關，切頁自動關。底部快捷列只在平面圖頁顯示，車庫等其他頁不顯示。選單叫「車庫」、車庫頁大標題改「Model 3」，車庫圖整張房子完整顯示不裁切；P檔充電位置顯示在家充電。設備位置不動。",
+  "version": "1.2.18",
+  "file": "panel-v1.2.18.enc",
+  "sha256": "d125cb864ee8e67e72b728df49146c838cfc7c42b616ce79529f891eb89c3b65",
+  "iv": "vafYThSr+gBocEyV",
+  "signature": "GwzPZI12PVz5TLQ5XREVvTwYk8II8jDHzen6HY7iWzumYoveeborEpKFVffS37SU8SF8afs5G0SnLByLwkgEfQ==",
+  "notes": "各頁卡片放大填滿：溫濕度／家電／車庫／場景／燈光／窗簾字體與數值放大、卡片拉伸填滿整頁不留大空白，手機雙欄一頁盡量看完、少滾動、不裁切；燈光頁不再整頁縮小字體。家電頁新增淨水器卡，顯示水質 TDS、濾芯1／2壽命與進水溫度，點卡看細項。設備位置不動。",
   "build": "2026-12-31"
 }
