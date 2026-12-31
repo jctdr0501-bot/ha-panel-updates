@@ -1,9 +1,9 @@
 {
-  "version": "1.2.43",
-  "file": "panel-v1.2.43.enc",
-  "sha256": "06e96d7ea04a3dbc56269e22ead2faaf465c245b02eea0c8cf25b0cb94c71758",
-  "iv": "O5UsPqtIgABp6ykh",
-  "signature": "OEO5xwFU+g0LnPVaiLInQGNTasKQL0Cikn92JtEXjCuDUZqxBsefalmG35MpN9BdKbgWLxz+VNolz6wE2m3K9Q==",
-  "notes": "修狀態卡擠左上角：標籤投影座標改 stage 正確換算、卡片貼各自設備並維持最上層，舊排版不再把標籤座標寫回干擾；預設視角照畫面尺寸算填滿距離，模型填滿畫面不縮小，存下來的異常縮小視角自動回復；標籤避讓不把卡推到角落，手勢與縮放按鈕保留，既有設備位置不動。",
+  "version": "1.2.44",
+  "file": "panel-v1.2.44.enc",
+  "sha256": "c80eda60dc2e2849945bd85c56d15235c700bbe4087d61ce9c79ceb2bb1534bd",
+  "iv": "h7s5CoIr5p3QmgTF",
+  "signature": "N75C3yuWrixoZOfTTZhBl+6YUqbWAMdUnaSHkhUwI6Io706thnDH0BVxSC+Qw2i4/lbQl5oCZ1LtblDmTW77mQ==",
+  "notes": "修設備狀態卡消失：全部卡片（設備/溫濕度/門鎖）可見貼設備、最上層不再被擋、不再擠左上角；預設視角模型填滿不偏小；標籤避讓、手勢與縮放按鈕保留，既有設備位置不動。",
   "build": "2026-12-31"
 }
