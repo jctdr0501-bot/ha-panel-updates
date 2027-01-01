@@ -1,9 +1,9 @@
 {
-  "version": "1.4.4",
-  "file": "panel-v1.4.4.enc",
-  "sha256": "25194ba2ebfb785a88ddf432b806f126f7a3a3d4af5baa9c6a70fc16d5a070ac",
-  "iv": "4leSbWo8wSMlSWxD",
-  "signature": "FrMbr+D9Wo90E+ASkjfrW2H7kPJ2BIeBr8RM+3enxEuY1hO/7OgEFspGgkmU847kwh4UmnJ1phM7IPP2FnJ5PQ==",
-  "notes": "v1.4.4 燈帶改名：展示櫃燈帶 燈光 (12) 改電視櫃下燈帶、(11) 改展示櫃燈帶。",
+  "version": "1.4.5",
+  "file": "panel-v1.4.5.enc",
+  "sha256": "c5b29bca8c9d3ee0207117c6014ca89a3d3f28d9f2eee07f9efd0d80d59ba0d5",
+  "iv": "3iM2Smg+FqpaMu1v",
+  "signature": "MYAPCu7KCzBNYrQcScvfL/1Xq5Q85BOXJvnnu/FdPTLaRxBpKa4hjY6NtxgGoA6MZwnzFk8D9VDH7maPNbECEA==",
+  "notes": "v1.4.5 掃地指定房間拿掉命名說明與改名鈕，房間真名自動從 HA／Glow 對照抓，不用手打；只給編號時顯示房間1／房間2…",
   "build": "2027-01-01"
 }
