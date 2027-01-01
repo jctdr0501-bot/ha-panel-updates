@@ -1,9 +1,9 @@
 {
-  "version": "1.4.2",
-  "file": "panel-v1.4.2.enc",
-  "sha256": "c9a85945b492c6df2db83a4f377e930b952fbaac5c2f73f92f9de2030f49f306",
-  "iv": "+Fg5nvWXh+hBPNEF",
-  "signature": "pqaxTEaG4/K2ieZ2TTWpjHXiHbKJeBlo2K/I0xNX2L1BgBL/sW3ygis5hLXMGx7edtP4MqZ9w7b79mIF1lYOiA==",
-  "notes": "v1.4.2 窗簾圖重做成窗框＋窗簾桿＋垂墜布簾（紗簾半透明、遮光簾布紋摺皺），窗簾卡平均拉高填滿下方空白、按鍵不擋不裁字，拿掉像可拖的圓鈕。掃地指定房間不再顯示數字編號，顯示房間1／房間2…可自己命名三台同步。",
+  "version": "1.4.3",
+  "file": "panel-v1.4.3.enc",
+  "sha256": "7fc48cff8606eef439660305440e6ec1731e75075a0f323f9b5612aca2ea3b89",
+  "iv": "HRuNJFNjvQ1PH/dq",
+  "signature": "DiF6RsUqU2qfCjlj0W05EGTrS2SwW+TD4nz/dslHRYMUlPd9b0HmSjXp+2PN9ADp7ipBFUZHyJ+Rzgglq3RWTg==",
+  "notes": "v1.4.3 平面圖標題旁加戶外天氣；Tesla位置不再顯示座標，在家只顯示在家充電座、不在家換地址顯示",
   "build": "2027-01-01"
 }

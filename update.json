@@ -1,7 +1,7 @@
 {
-  "versionCode": 126,
-  "versionName": "1.4.2",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.2.apk",
-  "sha256": "d2430c3504a41c79ee391eb1566e71f873a3e5ac159d3ee32f27f7a8f3eabf2c",
-  "notes": "v1.4.2 窗簾圖重做成窗框＋窗簾桿＋垂墜布簾（紗簾半透明、遮光簾布紋摺皺），窗簾卡平均拉高填滿下方空白、按鍵不擋不裁字，拿掉像可拖的圓鈕。掃地指定房間不再顯示數字編號，顯示房間1／房間2…可自己命名三台同步。"
+  "versionCode": 127,
+  "versionName": "1.4.3",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.3.apk",
+  "sha256": "93513ece076c87899c636a6c0044ee744d734434b0b53638855dcb168dd1b936",
+  "notes": "v1.4.3 平面圖標題旁空白加戶外天氣（手機版新竹溫度／晴陰雨／濕度，每30分鐘更新）；Tesla位置不再顯示座標，在家只顯示在家充電座、不在家換地址顯示。"
 }
