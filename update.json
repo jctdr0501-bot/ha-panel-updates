@@ -1,7 +1,7 @@
 {
-  "versionCode": 130,
-  "versionName": "1.4.6",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.6.apk",
-  "sha256": "8dd6bcbcf923ea9db0c922f47d9b853ec76d46d731bfbc7e3492a036580bee69",
-  "notes": "v1.4.6 空調開機還原上次模式（製熱就製熱），不再自己變製冷；沒紀錄跳選單。"
+  "versionCode": 132,
+  "versionName": "1.4.8",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.8.apk",
+  "sha256": "166b290d1310e9a1fa47d194e331863b3bbf69dcbe0eeab3b9a17ce27a73f6dd",
+  "notes": "v1.4.8 修空調彈窗選中按鈕文字靠左、膠囊變橢圓，文字置中。"
 }

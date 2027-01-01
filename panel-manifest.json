@@ -1,9 +1,9 @@
 {
-  "version": "1.4.6",
-  "file": "panel-v1.4.6.enc",
-  "sha256": "20ee4ec11bb4fb84aaa6f45cac36cab01239fa1b701cee0ce9904dc3a7218e44",
-  "iv": "IsyG7OapoAMZ9poL",
-  "signature": "u2CFc5glnmw5y2pddnS8GBn3OaQRla8h3MDXxOZZg+KO7U5WNnpUHznUsHT0qHXfzx+XB+8OxRs8gtpL/7fI0g==",
-  "notes": "v1.4.6 空調開機還原上次模式，製熱關機再開還是製熱，不再自己變製冷；沒紀錄跳選單不擅自製冷。",
+  "version": "1.4.8",
+  "file": "panel-v1.4.8.enc",
+  "sha256": "42bed1be97ef66a5cbd92dfaf2de8ee87b753d0de4cc3cc009bb01abddeed84b",
+  "iv": "TNV9wmVIDhUTr0nz",
+  "signature": "3IOfhV/QQWIJdfNWfmf2Md0SA/nwQ33BkkkwjYnTF25X8cGIW5zjx5pfhVkK2rXAZJ5yLr689pwIxHJNUhpP2A==",
+  "notes": "v1.4.8 修空調彈窗選中按鈕文字靠左、膠囊變橢圓，文字置中。",
   "build": "2027-01-01"
 }
