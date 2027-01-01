@@ -1,7 +1,7 @@
 {
-  "versionCode": 117,
-  "versionName": "1.3.3",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.3.3.apk",
-  "sha256": "80bdb93e2f0c2e2fd9eb5e8a260be6bd3e377b5bfdd5b6ea6008d677ff726d4b",
-  "notes": "v1.3.3 空調卡目前運轉拆第二行：第一行室溫／機身／室外，第二行目前運轉 kWh，不再擠到第三行。"
+  "versionCode": 118,
+  "versionName": "1.3.4",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.3.4.apk",
+  "sha256": "ddb729274f59d6d5ca8a30810b5f69bd25be69cf751d18b18ddd9583aae1889b",
+  "notes": "v1.3.4 耗電圖表參考 Aqara 呈現（深色金色）：週/月/年分段切換、左上角期間下拉（週近12週/月年月/年2026-2028），能耗趨勢折線＋柱狀、最高/最低能耗、點折線或柱子看日期能耗；只看能耗。"
 }
