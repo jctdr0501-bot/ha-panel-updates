@@ -1,9 +1,9 @@
 {
-  "version": "1.2.85",
-  "file": "panel-v1.2.85.enc",
-  "sha256": "5ca30876838ba43a2b971b61733ce346dac9e3900b07db995c32c9b4049ea83b",
-  "iv": "NHdSh+9Uz4+6uHaV",
-  "signature": "rx03HmvKWq8YZQAgTWPF3i3iPI+fyvVsiIQOtlSqb/wg+tYym9xnsLO34OXE6EAxlN6wXGq0LTxVodKlRkyUjw==",
-  "notes": "v1.2.85 客廳電視進平台：家電頁新增客廳電視卡（開關／音量／播放暫停靜音），平面圖客廳電視模型可拖、字卡只顯示開啟／關閉，點跳控制彈窗。餐桌電視維持。",
+  "version": "1.2.86",
+  "file": "panel-v1.2.86.enc",
+  "sha256": "688dc90082e79a9a29f32a3e77c6c0a423adc7b7579fa071546e5f4446fbf269",
+  "iv": "hHiYalu7mWeUZVZ7",
+  "signature": "63nfbOIeMg+1mjuCsW2o69BdzTRvwYxKisW0ca4ZTcG2MNnAMX7c3BLHF0dJtSJnzHr2+W2Tb7MBJ5c5y6+IVA==",
+  "notes": "v1.2.86 平面圖補餐桌電視：餐廳電視模型可拖、字卡開啟／關閉，點跳控制彈窗。客廳電視維持。",
   "build": "2027-01-01"
 }
