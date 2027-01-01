@@ -1,9 +1,9 @@
 {
-  "version": "1.2.97",
-  "file": "panel-v1.2.97.enc",
-  "sha256": "52a00672607f731806c8b20037c09696da61d1393a913b1c172490d45df4541d",
-  "iv": "tTRDJcs/J0Ga8GlH",
-  "signature": "KxuvDiKV0Vqv/2DJbTVftI+p3bhxRprcIXAAPC8zO01K0WH0DRsrA2G/hjV0DDqrJS7xf3vqtT5MWJ3kOd83rQ==",
-  "notes": "v1.2.97 平面圖攝影機彈窗小米客廳上下黑邊修復：模糊延伸填滿不裁切、時間保留。",
+  "version": "1.2.98",
+  "file": "panel-v1.2.98.enc",
+  "sha256": "3479a62692cc63fa7f340f414a77dfc310082e156a8864c74a571520534b844b",
+  "iv": "eRd2QWZ0Fctz92Y4",
+  "signature": "HpZ0YDconVJcdkthjy8RloWCDojPirvCLaf04mlrC38FDnOrftNQQpneGJK1TbmmLF5+E09QDYuQ1IlS2QJBOQ==",
+  "notes": "v1.2.98 空調室溫改用溫濕度感測器溫度（客廳/主臥/女兒房），不用 WF-RAC 機身溫度；空調頁/平面圖字卡/彈窗一致。",
   "build": "2027-01-01"
 }
