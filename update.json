@@ -1,7 +1,7 @@
 {
-  "versionCode": 91,
-  "versionName": "1.2.77",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.77.apk",
-  "sha256": "0db2dd095e9a4109815ed2687ed080048b5d807f1bcb773687e52e6c547e4dae",
-  "notes": "v1.2.77 彈窗限高捲動、底部按鈕固定、避開設定鈕"
+  "versionCode": 92,
+  "versionName": "1.2.78",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.78.apk",
+  "sha256": "0884b0201000a08abd4f52d1e79139725eb80a7fadbf3784e90e737480a84080",
+  "notes": "v1.2.78 設定彈窗更新日誌移到最下面、按鈕先；平面圖電燈/抽油煙機確認彈窗修復"
 }

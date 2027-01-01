@@ -1,9 +1,9 @@
 {
-  "version": "1.2.77",
-  "file": "panel-v1.2.77.enc",
-  "sha256": "911932c4526bbb37c958ffb4a4d539a1a832dee18f3623c86b642476801bb8b3",
-  "iv": "O3asQLwvADQAeFDh",
-  "signature": "Lzxxxljl8GytN5NgWp3m+d8o74ElW0B/9/nljaIP+lbiNxoJvDpuBy9CRuCu18BaqPvOTXCibV3fWAd9XFq09g==",
-  "notes": "v1.2.77 彈窗限高捲動、底部按鈕固定、避開設定鈕",
+  "version": "1.2.78",
+  "file": "panel-v1.2.78.enc",
+  "sha256": "b0a6f0196bbbbfbb09eda573b9984717fd7143d22d41e1324b3509dd741234fc",
+  "iv": "xTsdaogxdE1l56uy",
+  "signature": "OeNzpMm9yrt9NLCCaLdT7v7+jfVvz4CZI49EVbxmj/0v0PonYqefxeOWKxOWkf6PQysACOPuhJnqpePsXKUCRg==",
+  "notes": "v1.2.78 設定彈窗更新日誌移到最下面、按鈕先；平面圖電燈/抽油煙機確認彈窗修復",
   "build": "2027-01-01"
 }
