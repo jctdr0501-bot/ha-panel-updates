@@ -1,7 +1,7 @@
 {
-  "versionCode": 96,
-  "versionName": "1.2.82",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.82.apk",
-  "sha256": "48ecfca5c498b06fef0eda16d0288f921a59f8c102e9c39f61c0057ea8579aa8",
-  "notes": "v1.2.82 平面圖窗簾字卡改白話：全開／全關／開X%"
+  "versionCode": 97,
+  "versionName": "1.2.83",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.83.apk",
+  "sha256": "b86f8d7ebf247929af103e542dcf52095ffc3f5e9b73b03fba20cb8c239b5c9a",
+  "notes": "v1.2.83 攝影機選單：全部即時畫面排好、高畫質、連不到明說；網頁版更新自癒"
 }

@@ -1,9 +1,9 @@
 {
-  "version": "1.2.82",
-  "file": "panel-v1.2.82.enc",
-  "sha256": "01ec72cc0cb85ea23dff7137694765ee51dd598abcc6335a27c98c53d38ddcb1",
-  "iv": "cZxKXrGvXu54tqyW",
-  "signature": "dS1YM89hX7h9pS4WMy6as6CF3Psv8/LT059aaSlPxNG1u+dZno0yTObUwsnLItWn7cdQOP70avTi408A/h5ieg==",
-  "notes": "v1.2.82 平面圖窗簾字卡改白話：全開／全關／開X%",
+  "version": "1.2.83",
+  "file": "panel-v1.2.83.enc",
+  "sha256": "b59b61c031b9417a7346c81c67ad9fe496e57b26f76190decd403fdb80a748ff",
+  "iv": "pVzUDaDBtN4VaZct",
+  "signature": "+uxQX6EbGTRXDHkhkoNhnjp2jEEjfxW6hyeCNXllkP5cwV2qmZHrrSHPjO19yxcKmIfAsK10nAlq7YVl9kXkQg==",
+  "notes": "v1.2.83 攝影機選單：全部即時畫面排好、高畫質、連不到明說；畫面放大、語音對講需安全連線、雲台/回放接不到明說。網頁版更新自癒。",
   "build": "2027-01-01"
 }
