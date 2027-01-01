@@ -1,9 +1,9 @@
 {
-  "version": "1.2.68",
-  "file": "panel-v1.2.68.enc",
-  "sha256": "a9929bd81eeae3efe3ab60d194a6f88ec10787108b1bd88a14ee9f1f0e6cd5bb",
-  "iv": "dJ4wkvbQcBp64kcY",
-  "signature": "yq1XHRM0ZPVrOKsu1a9h8yXHZYKxXwIXiAw7alK30nrcrNjfHfB4I4Vh4iiUU2PWc1VhDF13DGlXRKTcJByysw==",
-  "notes": "v1.2.68 連線穩定：心跳更勤半死更快發現重連、回前景連線正常不閃重新連線中、斷線快速重連退避上限縮短、指令逾時縮短、主動指令立刻重試。含 v1.2.67 不能控制根因修復與字卡精簡。",
+  "version": "1.2.69",
+  "file": "panel-v1.2.69.enc",
+  "sha256": "aaf9160461478c67e70818a976eeba93f1a73d8e6fca0828d0f8d1529ef5f268",
+  "iv": "d8JQ6yuy/ucwr9P7",
+  "signature": "Aih4MvvjgYEYGn6mRwazD7DydNbG1fXmQj7eppt/psaUsABVgNeIa0IwHPrEC5rXm7UNXWOj5vBykY4t0xEyTQ==",
+  "notes": "v1.2.69 模式選單風格統一：除濕機（LG／日立）彈窗與家電卡、通用選項、場景編輯器改深色金色膠囊按鈕，拿掉原生白色下拉；選好按送出才送、回讀確認不變。",
   "build": "2027-01-01"
 }

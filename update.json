@@ -1,7 +1,7 @@
 {
-  "versionCode": 82,
-  "versionName": "1.2.68",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.68.apk",
-  "sha256": "3e719490b845b7615b7447bccb4ea41c7acdd42eb55e06b62e46a37e1aa3bc09",
-  "notes": "連線穩定（心跳勤/半死快重連/回前景不閃/退避上限8秒/指令逾時6秒）＋不能控制根因修復＋字卡精簡＋Tesla登入鈕恢復"
+  "versionCode": 83,
+  "versionName": "1.2.69",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.69.apk",
+  "sha256": "e74a11f116f3e469f88862a3467e5ee231f97da4786e1e235c799545ba1eef7e",
+  "notes": "模式選單改深色金色膠囊按鈕（除濕彈窗/家電卡/通用選項/場景編輯器），拿掉原生白色下拉"
 }
