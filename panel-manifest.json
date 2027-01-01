@@ -1,9 +1,9 @@
 {
-  "version": "1.2.84",
-  "file": "panel-v1.2.84.enc",
-  "sha256": "a285651951928d54379421b0bcca2afa59a23fddd49440ea5e81fc32fc8d50b3",
-  "iv": "kZK7YWn+8qxwOxCi",
-  "signature": "qJE54ddC1LdoP0oAnDKxLuP7j/iBujUr27fcCi+Mu427BDPIFzBrmfV0J+SSzbEwn4T8Ln2qdcVD6SdKGX8WdA==",
-  "notes": "v1.2.84 場景開/關切換：客廳休閒、客廳間照按一下開再按關（只關場景開的燈），場景卡與底部快捷依實際狀態顯示開/關/部分開。家電頁小米電視改名餐桌電視（只改顯示）。",
+  "version": "1.2.85",
+  "file": "panel-v1.2.85.enc",
+  "sha256": "5ca30876838ba43a2b971b61733ce346dac9e3900b07db995c32c9b4049ea83b",
+  "iv": "NHdSh+9Uz4+6uHaV",
+  "signature": "rx03HmvKWq8YZQAgTWPF3i3iPI+fyvVsiIQOtlSqb/wg+tYym9xnsLO34OXE6EAxlN6wXGq0LTxVodKlRkyUjw==",
+  "notes": "v1.2.85 客廳電視進平台：家電頁新增客廳電視卡（開關／音量／播放暫停靜音），平面圖客廳電視模型可拖、字卡只顯示開啟／關閉，點跳控制彈窗。餐桌電視維持。",
   "build": "2027-01-01"
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 98,
-  "versionName": "1.2.84",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.84.apk",
-  "sha256": "66ca8c663f27d82f2ece442bc46d6185f5acb83eb41078c64523fa52148fa049",
-  "notes": "v1.2.84 場景開/關切換：客廳休閒、客廳間照按一下開再按關，依實際狀態顯示開/關/部分開。家電頁改名餐桌電視。"
+  "versionCode": 99,
+  "versionName": "1.2.85",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.85.apk",
+  "sha256": "576de9b305aee02e459c6f969d99edefbf33cd119e9d6fab66d4a8d3287ac96e",
+  "notes": "v1.2.85 客廳電視進平台：家電頁客廳電視卡（開關／音量／播放暫停靜音），平面圖電視模型可拖、字卡開啟／關閉，點跳控制彈窗。餐桌電視維持。"
 }
