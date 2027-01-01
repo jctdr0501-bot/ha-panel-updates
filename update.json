@@ -1,7 +1,7 @@
 {
-  "versionCode": 116,
-  "versionName": "1.3.2",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.3.2.apk",
-  "sha256": "9c0533016fcd50efcab2e7c4f73449d5e3ce94319f8b2fe1a09185d89c71348b",
-  "notes": "v1.3.2 空調頁加機身溫度小字對照：室溫主顯示溫濕度感測器，旁邊小字顯示WF-RAC機身溫度（客廳/主臥/女兒房三台都有），方便對照感測器是否異常；平面圖字卡維持只顯示室溫。"
+  "versionCode": 117,
+  "versionName": "1.3.3",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.3.3.apk",
+  "sha256": "80bdb93e2f0c2e2fd9eb5e8a260be6bd3e377b5bfdd5b6ea6008d677ff726d4b",
+  "notes": "v1.3.3 空調卡目前運轉拆第二行：第一行室溫／機身／室外，第二行目前運轉 kWh，不再擠到第三行。"
 }
