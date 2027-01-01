@@ -1,9 +1,9 @@
 {
-  "version": "1.3.9",
-  "file": "panel-v1.3.9.enc",
-  "sha256": "1f11884140423096eb5e91f538c475ee094722e24018af16fd3828dfe44143ed",
-  "iv": "pQq/FP/uufgtMBPl",
-  "signature": "h3QMv+TUK1sHDv1KIXy6V9PJUYoIGD+vgttSbss0rGeBsAuKwOGa0rIYh7q3qIzvKKIuEbF+PpMH+jxhAdNEtg==",
-  "notes": "v1.3.9 新增桌面小工具（Android）：4x2 八格自由勾選替換場景／空調／全屋關燈／各區燈／窗簾／除濕／掃地，點格直接執行不用開 App；目錄由 App 開啟時自動同步。",
+  "version": "1.4.1",
+  "file": "panel-v1.4.1.enc",
+  "sha256": "9eb1e27782384cd85dd48bf7f81391c72ec1c420016515ba374c7b6373aaa3c5",
+  "iv": "cljFFzJENBddYP6b",
+  "signature": "6RahLvv5PAuQ83dYOqG5+yYsq/iSjK+hqsBg3bBSmLF9rPwQtjFABwekkmqx3kJ7M3cAkWK4yc+qSPgnbhbzAw==",
+  "notes": "v1.4.1 小工具勾選再加：自動化開關（含群組）、放假跳過（點一下切換明天）、攝影機快照（客廳／餐廳縮圖、點格開攝影機頁）、Tesla 電量、洗衣／乾衣狀態、淨水 TDS，狀態格點一下刷新、桌面約每 30 分鐘自動更新一次。耗電週/月/年切換改整列寬、三格等分不再擠在一起。平面圖下方編輯位置／俯視／回正視角／快捷卡標題手機大字體不裁切。小工具窗簾開關用百分比判斷、移動中點一下停止。",
   "build": "2027-01-01"
 }

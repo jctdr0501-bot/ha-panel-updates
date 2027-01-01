@@ -1,7 +1,7 @@
 {
-  "versionCode": 123,
-  "versionName": "1.3.9",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.3.9.apk",
-  "sha256": "692af8779f31e396a09f749e52e2930c5765a7c650b576a125387b875c3a0b0f",
-  "notes": "v1.3.9 新增桌面小工具（Android）：長按桌面加「智能管家」小工具，4x2 八格自由勾選替換場景／空調／全屋關燈／各區燈／窗簾／除濕／掃地，點格直接執行不用開 App；目錄與 HA 連線由 App 開啟時自動同步到小工具（改場景後開一次 App 更新）。"
+  "versionCode": 125,
+  "versionName": "1.4.1",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.1.apk",
+  "sha256": "df592cb0eebb29eb060d5950ca514b8261dcb68fc9185109d278697c530bd05f",
+  "notes": "v1.4.1 小工具勾選再加：自動化開關（含群組）、放假跳過（點一下切換明天）、攝影機快照（客廳／餐廳縮圖、點格開攝影機頁）、Tesla 電量、洗衣／乾衣狀態、淨水 TDS，狀態格點一下刷新、桌面約每 30 分鐘自動更新一次。耗電週/月/年切換改整列寬、三格等分不再擠在一起。平面圖下方編輯位置／俯視／回正視角／快捷卡標題手機大字體不裁切。小工具窗簾開關用百分比判斷、移動中點一下停止。"
 }
