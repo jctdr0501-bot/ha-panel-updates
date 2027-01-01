@@ -1,9 +1,9 @@
 {
-  "version": "1.2.71",
-  "file": "panel-v1.2.71.enc",
-  "sha256": "11d277b061d78c3ddf6619e50c4dc9c8bbb1d49c69a0f2904cbc071d3d1f0163",
-  "iv": "L8QcG3yKYrPdgWXt",
-  "signature": "AWdkb+vlc6D3c1uy9Boobv0YQovYqj5NryrNeqAgypNCT+HysHmnVYjOEPGc5lIlSXH0qPqA845bemT9wf0z6w==",
-  "notes": "新增自動化頁與群組總開關、抽油煙機字卡狀態顯示、兩指平移與手勢方向照拖地圖、選單順序定案不裁切、乾衣淨水器修正、字卡避讓聚焦隱藏",
+  "version": "1.2.72",
+  "file": "panel-v1.2.72.enc",
+  "sha256": "8d577a7a3ad03740e84a83c3e3e4e376865a4e24cea7c968460cf56ce21d41e1",
+  "iv": "H22R5PmBntXsBCvc",
+  "signature": "TtT5qUg7BJSbuhkwTMxh088ax3NSvdcX9M+oHjrqLI4NCfWdhifMABRMTtgn1LhMDtK9wMWir/yEle1dXqJXhA==",
+  "notes": "v1.2.72 底部快捷編輯（勾選新增/取消勾選拿掉/拖曳排序/長按進編輯）、旋轉改回軌道式、空格瀑布流、淨水真值、吊燈未串入標明、場景全部列同步",
   "build": "2027-01-01"
 }
