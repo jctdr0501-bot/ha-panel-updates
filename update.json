@@ -1,7 +1,7 @@
 {
-  "versionCode": 120,
-  "versionName": "1.3.6",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.3.6.apk",
-  "sha256": "a789e93cae2cd409cff0d92f1a9c61154482c75a0506c70ce6eb321d6fce066f",
-  "notes": "v1.3.6 平面圖字卡完整顯示不裁切：拿掉狀態字寬度上限與省略號（空調室溫不再變「室…」），太長在卡內換行，避讓用完整寬高。"
+  "versionCode": 121,
+  "versionName": "1.3.7",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.3.7.apk",
+  "sha256": "a7fb205aaba8c386a9e16da6e9c7d879fb5a8879dd88e85e3fcaf45a768d980b",
+  "notes": "v1.3.7 平面圖除濕機字卡只顯示運轉中＋即時濕度，拿掉目標濕度；家電頁維持原樣。"
 }
