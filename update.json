@@ -1,7 +1,7 @@
 {
-  "versionCode": 103,
-  "versionName": "1.2.89",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.89.apk",
-  "sha256": "34b0605f238ffd1521a8da467943654ac28605407f0856c47cb40dbcd292fd8c",
-  "notes": "v1.2.89 攝影機滿版靠上裁切，上方時間戳不被裁、不拉伸、放大照常。"
+  "versionCode": 104,
+  "versionName": "1.2.90",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.90.apk",
+  "sha256": "fd4f6483c47e7e462eede6970e9d3cf3764e22a5c2f889f47f983ae8d7f89292",
+  "notes": "v1.2.90 每台上下微調大按鈕（長按連續、鎖定不能調、三台同步）；平面圖客廳/餐廳攝影機圖示可拖可鎖定可上下，點跳畫面彈窗關閉停串流；掃地機改圓盤＋雷達塔＋緩衝條＋直立充電座；拉A不拖到B、每台可鎖定。"
 }

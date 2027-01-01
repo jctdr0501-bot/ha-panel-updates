@@ -1,9 +1,9 @@
 {
-  "version": "1.2.89",
-  "file": "panel-v1.2.89.enc",
-  "sha256": "62d711d6232d32f3f7204766dadc283e381c5481e3674055d70257998d9d0cf3",
-  "iv": "vv+n5EVugSkxrrEb",
-  "signature": "q9hFi/Jwhnv0a9gKG+gf+d+knnR0UpXr6xfgY/pYiZGEw61rBvB77Nf9p3+Q5zmJA8if3J27XKDOyJH8RnDkjg==",
-  "notes": "v1.2.89 攝影機滿版靠上裁切，上方時間戳不被裁、不拉伸、放大照常。",
+  "version": "1.2.90",
+  "file": "panel-v1.2.90.enc",
+  "sha256": "8457b68b6523559d012c284f5970e233f64e635299109fd3c1629fd795c2afa6",
+  "iv": "dD21evgq7D7F0ixA",
+  "signature": "17JWHQ7i4uSBbHk4NututIW4o28yQ1edK6RsRgmfKgU1Pd+aumglj8zE+Y9tqpS9DoXEyYDQfVW3aqcPSE5m5Q==",
+  "notes": "v1.2.90 每台上下微調大按鈕（長按連續、鎖定不能調、三台同步）；平面圖客廳/餐廳攝影機圖示可拖可鎖定可上下，點跳畫面彈窗關閉停串流；掃地機改圓盤＋雷達塔＋緩衝條＋直立充電座；拉A不拖到B、每台可鎖定。",
   "build": "2027-01-01"
 }
