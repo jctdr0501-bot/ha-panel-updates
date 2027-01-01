@@ -1,9 +1,9 @@
 {
-  "version": "1.3.7",
-  "file": "panel-v1.3.7.enc",
-  "sha256": "9b36a2fd0cbf223d3006042274e9efce95d67f71c451ddf9be26a1b1d4aaa025",
-  "iv": "jNtSJN/1yWTfNbUx",
-  "signature": "2ZyWpTDFH+KiXpb9BjlRSG3u6yI95fCYB6uhXIIRZsa8F48/K434scctI0IbCR/u1v5X2RblJfMNZ+PeRLnPng==",
-  "notes": "v1.3.7 平面圖除濕機字卡只顯示運轉中＋即時濕度，拿掉目標濕度；家電頁維持原樣。",
+  "version": "1.3.8",
+  "file": "panel-v1.3.8.enc",
+  "sha256": "ede60670e593045761a547d3a4fabf7e16d984e9ad0d50727cae65259fb6ae81",
+  "iv": "kx+D4bJlDBUEj7hL",
+  "signature": "bUuSXvK0s4Hq7K82d9RHr0JB2Nzlx1lYIoApdzwcWlQxuIwwWuk8Iq7JhpCT5jfmgd96m2N94PEYTvUA3+6V4A==",
+  "notes": "v1.3.8 APK 名稱改「智能管家」（桌面顯示名稱與 App 內標題；套件名不變，可直接覆蓋更新）。",
   "build": "2027-01-01"
 }
