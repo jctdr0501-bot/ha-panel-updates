@@ -1,9 +1,9 @@
 {
-  "version": "1.2.98",
-  "file": "panel-v1.2.98.enc",
-  "sha256": "3479a62692cc63fa7f340f414a77dfc310082e156a8864c74a571520534b844b",
-  "iv": "eRd2QWZ0Fctz92Y4",
-  "signature": "HpZ0YDconVJcdkthjy8RloWCDojPirvCLaf04mlrC38FDnOrftNQQpneGJK1TbmmLF5+E09QDYuQ1IlS2QJBOQ==",
-  "notes": "v1.2.98 空調室溫改用溫濕度感測器溫度（客廳/主臥/女兒房），不用 WF-RAC 機身溫度；空調頁/平面圖字卡/彈窗一致。",
+  "version": "1.2.99",
+  "file": "panel-v1.2.99.enc",
+  "sha256": "ff73e5e36843e8f599519806a02a2802ddcfcf6cb8dc844519edfdc245f1fd5a",
+  "iv": "PrlP6Kefwyhgva4X",
+  "signature": "bEX89Idk+xdNsbbhyDh3DwuQE1o/NO3ttGeWfU/yhhcnlMLjp8GEn9qVCYfQ8D1jFrehrQspjAbNgxkYJd85/A==",
+  "notes": "v1.2.99 平面圖底部快捷修回一列：手機版編輯快捷＋快捷鈕同一列不換行不裁切，依字數分寬、縮小間距，客廳休閒不再掉第二列；狀態列整列在上。",
   "build": "2027-01-01"
 }
