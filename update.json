@@ -1,7 +1,7 @@
 {
-  "versionCode": 127,
-  "versionName": "1.4.3",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.3.apk",
-  "sha256": "93513ece076c87899c636a6c0044ee744d734434b0b53638855dcb168dd1b936",
-  "notes": "v1.4.3 平面圖標題旁空白加戶外天氣（手機版新竹溫度／晴陰雨／濕度，每30分鐘更新）；Tesla位置不再顯示座標，在家只顯示在家充電座、不在家換地址顯示。"
+  "versionCode": 128,
+  "versionName": "1.4.4",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.4.apk",
+  "sha256": "496fc55b7224fa5197439e5a08645eb0ec6083ed1de235848489078d7de364ce",
+  "notes": "v1.4.4 燈帶改名：展示櫃燈帶 燈光 (12) 改電視櫃下燈帶、(11) 改展示櫃燈帶。"
 }

@@ -1,9 +1,9 @@
 {
-  "version": "1.4.3",
-  "file": "panel-v1.4.3.enc",
-  "sha256": "7fc48cff8606eef439660305440e6ec1731e75075a0f323f9b5612aca2ea3b89",
-  "iv": "HRuNJFNjvQ1PH/dq",
-  "signature": "DiF6RsUqU2qfCjlj0W05EGTrS2SwW+TD4nz/dslHRYMUlPd9b0HmSjXp+2PN9ADp7ipBFUZHyJ+Rzgglq3RWTg==",
-  "notes": "v1.4.3 平面圖標題旁加戶外天氣；Tesla位置不再顯示座標，在家只顯示在家充電座、不在家換地址顯示",
+  "version": "1.4.4",
+  "file": "panel-v1.4.4.enc",
+  "sha256": "25194ba2ebfb785a88ddf432b806f126f7a3a3d4af5baa9c6a70fc16d5a070ac",
+  "iv": "4leSbWo8wSMlSWxD",
+  "signature": "FrMbr+D9Wo90E+ASkjfrW2H7kPJ2BIeBr8RM+3enxEuY1hO/7OgEFspGgkmU847kwh4UmnJ1phM7IPP2FnJ5PQ==",
+  "notes": "v1.4.4 燈帶改名：展示櫃燈帶 燈光 (12) 改電視櫃下燈帶、(11) 改展示櫃燈帶。",
   "build": "2027-01-01"
 }
