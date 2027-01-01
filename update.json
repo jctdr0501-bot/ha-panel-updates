@@ -1,7 +1,7 @@
 {
-  "versionCode": 87,
-  "versionName": "1.2.73",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.73.apk",
-  "sha256": "d56e8b0169d7adfa0e5ac9ac932ca9538c7f2ab997f6e60717eaee1fee34b3be",
-  "notes": "v1.2.73 溫濕度/家電頁捲動穩定：瀑布流捲動中不重算不跳位"
+  "versionCode": 88,
+  "versionName": "1.2.74",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.74.apk",
+  "sha256": "4a99fdc4aef8dc11a8bf2bce4f3c02d796fd1f3b3929ce9d35de260498bdeec3",
+  "notes": "v1.2.74 平面圖防誤開確認＋除濕彈窗補齊子實體＋掃地彈窗吸力"
 }
