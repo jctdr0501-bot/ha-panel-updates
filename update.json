@@ -1,7 +1,7 @@
 {
-  "versionCode": 105,
-  "versionName": "1.2.91",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.91.apk",
-  "sha256": "951dfd260fef7f5b9539c3ad7d0f3f4a1dea6029b0858517a3acd23b0e333ed5",
-  "notes": "v1.2.91 平面圖設備預設上鎖（要拖先解鎖、手動狀態存住三台同步不重置）；手機攝影機修復（APK 不拿 panel.local 當 HA 主機，客廳走 HA 主機 go2rtc 1984，餐廳 Aqara APK 先 HLS 退 MJPEG，錯誤分清連不到主機/沒出圖）。"
+  "versionCode": 106,
+  "versionName": "1.2.92",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.92.apk",
+  "sha256": "1d3cc615bb5bedfdecaee5744e3099f4e8eedd9ef14b2e3f6b29beaf8fdb7d4f",
+  "notes": "v1.2.92 手機 Aqara 攝影機修復：Android WebView 不播 HLS/MJPEG，APK 改 HA 快照連續更新（原生橋優先、舊 APK 簽名快照、80/8123 互換），網頁版不動。"
 }
