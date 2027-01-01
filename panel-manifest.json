@@ -1,9 +1,9 @@
 {
-  "version": "1.2.76",
-  "file": "panel-v1.2.76.enc",
-  "sha256": "6577d7cde19982276fe7152aa1707fbfcb4b7f215432f4ddff0b8ef1cb2904b1",
-  "iv": "Gt5rcR9QhsIrm510",
-  "signature": "8wXNt5gdtvWBJZRi1m9VCI4UFnExP8CIA+r7I2O9kZoyxMGBJRvclZOu/Vk1rrRcPDvFRDmCpJu61JbPLwV5Pw==",
-  "notes": "切頁不重疊跳動",
+  "version": "1.2.77",
+  "file": "panel-v1.2.77.enc",
+  "sha256": "911932c4526bbb37c958ffb4a4d539a1a832dee18f3623c86b642476801bb8b3",
+  "iv": "O3asQLwvADQAeFDh",
+  "signature": "Lzxxxljl8GytN5NgWp3m+d8o74ElW0B/9/nljaIP+lbiNxoJvDpuBy9CRuCu18BaqPvOTXCibV3fWAd9XFq09g==",
+  "notes": "v1.2.77 彈窗限高捲動、底部按鈕固定、避開設定鈕",
   "build": "2027-01-01"
 }

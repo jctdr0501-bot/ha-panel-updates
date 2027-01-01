@@ -1,7 +1,7 @@
 {
-  "versionCode": 90,
-  "versionName": "1.2.76",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.76.apk",
-  "sha256": "484d247f76ad81eba7f67ca6f742c8b93156fa121ee4de8bfbd377e1c3e27c53",
-  "notes": "v1.2.76 切頁不重疊跳動"
+  "versionCode": 91,
+  "versionName": "1.2.77",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.77.apk",
+  "sha256": "0db2dd095e9a4109815ed2687ed080048b5d807f1bcb773687e52e6c547e4dae",
+  "notes": "v1.2.77 彈窗限高捲動、底部按鈕固定、避開設定鈕"
 }
