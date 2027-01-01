@@ -1,7 +1,7 @@
 {
-  "versionCode": 89,
-  "versionName": "1.2.75",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.75.apk",
-  "sha256": "fabacf6b7b6d6c07d86aea9cc6386db7ff47baa59dd662bce55f97eb77591e4a",
-  "notes": "v1.2.75 放假客廳06:30與女兒房窗簾照常開，放假組3條"
+  "versionCode": 90,
+  "versionName": "1.2.76",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.76.apk",
+  "sha256": "484d247f76ad81eba7f67ca6f742c8b93156fa121ee4de8bfbd377e1c3e27c53",
+  "notes": "v1.2.76 切頁不重疊跳動"
 }
