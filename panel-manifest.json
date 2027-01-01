@@ -1,9 +1,9 @@
 {
-  "version": "1.2.83",
-  "file": "panel-v1.2.83.enc",
-  "sha256": "b59b61c031b9417a7346c81c67ad9fe496e57b26f76190decd403fdb80a748ff",
-  "iv": "pVzUDaDBtN4VaZct",
-  "signature": "+uxQX6EbGTRXDHkhkoNhnjp2jEEjfxW6hyeCNXllkP5cwV2qmZHrrSHPjO19yxcKmIfAsK10nAlq7YVl9kXkQg==",
-  "notes": "v1.2.83 攝影機選單：全部即時畫面排好、高畫質、連不到明說；畫面放大、語音對講需安全連線、雲台/回放接不到明說。網頁版更新自癒。",
+  "version": "1.2.84",
+  "file": "panel-v1.2.84.enc",
+  "sha256": "a285651951928d54379421b0bcca2afa59a23fddd49440ea5e81fc32fc8d50b3",
+  "iv": "kZK7YWn+8qxwOxCi",
+  "signature": "qJE54ddC1LdoP0oAnDKxLuP7j/iBujUr27fcCi+Mu427BDPIFzBrmfV0J+SSzbEwn4T8Ln2qdcVD6SdKGX8WdA==",
+  "notes": "v1.2.84 場景開/關切換：客廳休閒、客廳間照按一下開再按關（只關場景開的燈），場景卡與底部快捷依實際狀態顯示開/關/部分開。家電頁小米電視改名餐桌電視（只改顯示）。",
   "build": "2027-01-01"
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 97,
-  "versionName": "1.2.83",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.83.apk",
-  "sha256": "b86f8d7ebf247929af103e542dcf52095ffc3f5e9b73b03fba20cb8c239b5c9a",
-  "notes": "v1.2.83 攝影機選單：全部即時畫面排好、高畫質、連不到明說；網頁版更新自癒"
+  "versionCode": 98,
+  "versionName": "1.2.84",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.84.apk",
+  "sha256": "66ca8c663f27d82f2ece442bc46d6185f5acb83eb41078c64523fa52148fa049",
+  "notes": "v1.2.84 場景開/關切換：客廳休閒、客廳間照按一下開再按關，依實際狀態顯示開/關/部分開。家電頁改名餐桌電視。"
 }
