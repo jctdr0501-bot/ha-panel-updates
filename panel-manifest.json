@@ -1,9 +1,9 @@
 {
-  "version": "1.2.74",
-  "file": "panel-v1.2.74.enc",
-  "sha256": "ce4ff780bd6c28d9babb06c94fb3fe7c45ad6c5b21a0dc774e25715d29c57612",
-  "iv": "ahu1U9amCaL7IMqo",
-  "signature": "Xp3vD0dvftW4fMukculeBWwgAi+DUOGym/jLjrycXFjk/vcMynOFGolQ9bK4Muqyp9pqJ1QGj8t2t5STOSJvew==",
-  "notes": "v1.2.74 平面圖防誤開確認＋除濕彈窗補齊子實體＋掃地彈窗吸力；LG HA無水箱燈/負離子明說",
+  "version": "1.2.75",
+  "file": "panel-v1.2.75.enc",
+  "sha256": "4723462d0e6a9a84f648228dd30fba762f832d7e6dd6065a754b374d2d98e4c9",
+  "iv": "dfDUPEwIS9lMh3i1",
+  "signature": "EXUyMSP8pfh0RbI40WmuzoDZNt9OETRzURftEm1M2/WjSgdEpOCexi4OUByIeSzLaTSSbbqxtjWf26Yd7hUj8g==",
+  "notes": "v1.2.75 放假客廳06:30與女兒房窗簾照常開，放假組只剩主臥/關空調/掃地3條",
   "build": "2027-01-01"
 }
