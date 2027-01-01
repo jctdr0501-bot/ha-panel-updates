@@ -1,9 +1,9 @@
 {
-  "version": "1.2.87",
-  "file": "panel-v1.2.87.enc",
-  "sha256": "87afe0042277d7f81886e3150747ff5dcac440b917fea0c9f226e529e3f5a71a",
-  "iv": "pWoSSz4HqJibNGKV",
-  "signature": "SOoxt0fAUUtxEzpikLNR8La3zyFNbiuQsrcQd706OvvvTA7SkaNurYeUKP2NkIpum6zYdW/6nKMOZw3KyOM2hA==",
-  "notes": "v1.2.87 左欄可捲動、小米攝影機串流修復",
+  "version": "1.2.88",
+  "file": "panel-v1.2.88.enc",
+  "sha256": "0fe0b4998728d4c34fc82cec5d3704d9ee124fd409fbf9616d4db9a8ced4d61a",
+  "iv": "dccwuRGjxub+FWzy",
+  "signature": "VBnUqNiurxMNkAjvE+uCCQudNFbOjct0zydwwVHFYzGqlZbT5iZ+7f1hh96lUqslLRfU+o63mwiRqigXFZApAQ==",
+  "notes": "v1.2.88 平面圖旋轉雨照下；攝影機滿版無黑邊；左上只留HOME CONTROL；攝影機勾選清單三台同步預設客廳+餐廳；客廳串流非Safari先MSE、沒出圖不算成功。",
   "build": "2027-01-01"
 }

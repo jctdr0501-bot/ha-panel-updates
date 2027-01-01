@@ -1,7 +1,7 @@
 {
-  "versionCode": 101,
-  "versionName": "1.2.87",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.87.apk",
-  "sha256": "d5ce14732616ff5db28e743bd574f444709d925cb7b897f3ac745be1d4e90c47",
-  "notes": "v1.2.87 左欄選單可捲動；小米攝影機串流修復（Safari HLS先、退MSE/WebRTC、自動重試）。"
+  "versionCode": 102,
+  "versionName": "1.2.88",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.88.apk",
+  "sha256": "ee203a8c8a860afaa6ef430f8a4f9223957aef19ed82666285f3a67ac69c312b",
+  "notes": "v1.2.88 平面圖旋轉雨照下；攝影機滿版無黑邊；左上只留HOME CONTROL；攝影機勾選清單三台同步預設客廳+餐廳；客廳串流非Safari先MSE、沒出圖不算成功。"
 }
