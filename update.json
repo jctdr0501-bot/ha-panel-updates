@@ -1,7 +1,7 @@
 {
-  "versionCode": 86,
-  "versionName": "1.2.72",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.72.apk",
-  "sha256": "7b321ccd01be55baadcdd0d04c3140c4f9eb9941b9aab6c2e210588c298593cf",
-  "notes": "v1.2.72 底部快捷編輯（勾選/拖曳排序）、旋轉改回軌道式、空格瀑布流、淨水真值、吊燈未串入標明、場景全部列同步"
+  "versionCode": 87,
+  "versionName": "1.2.73",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.73.apk",
+  "sha256": "d56e8b0169d7adfa0e5ac9ac932ca9538c7f2ab997f6e60717eaee1fee34b3be",
+  "notes": "v1.2.73 溫濕度/家電頁捲動穩定：瀑布流捲動中不重算不跳位"
 }

@@ -1,9 +1,9 @@
 {
-  "version": "1.2.72",
-  "file": "panel-v1.2.72.enc",
-  "sha256": "8d577a7a3ad03740e84a83c3e3e4e376865a4e24cea7c968460cf56ce21d41e1",
-  "iv": "H22R5PmBntXsBCvc",
-  "signature": "TtT5qUg7BJSbuhkwTMxh088ax3NSvdcX9M+oHjrqLI4NCfWdhifMABRMTtgn1LhMDtK9wMWir/yEle1dXqJXhA==",
-  "notes": "v1.2.72 底部快捷編輯（勾選新增/取消勾選拿掉/拖曳排序/長按進編輯）、旋轉改回軌道式、空格瀑布流、淨水真值、吊燈未串入標明、場景全部列同步",
+  "version": "1.2.73",
+  "file": "panel-v1.2.73.enc",
+  "sha256": "f87347655ba866a7383d0a63819d7b119f7416b68a71e82d92449aa254b44028",
+  "iv": "MlVE6bXxR0usuQGS",
+  "signature": "bxvjq/b8ICQ8ZLpHXRETn5Msb0Nm6uDe8M3IAX491DdrTRNwHvADFIHRZZp1ACGpPg07LE1rQc+scY8xE4zX9Q==",
+  "notes": "v1.2.73 溫濕度/家電頁捲動穩定：瀑布流捲動中不重算不跳位、卡高真變才調整",
   "build": "2027-01-01"
 }
