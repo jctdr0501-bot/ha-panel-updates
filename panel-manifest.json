@@ -1,9 +1,9 @@
 {
-  "version": "1.2.86",
-  "file": "panel-v1.2.86.enc",
-  "sha256": "688dc90082e79a9a29f32a3e77c6c0a423adc7b7579fa071546e5f4446fbf269",
-  "iv": "hHiYalu7mWeUZVZ7",
-  "signature": "63nfbOIeMg+1mjuCsW2o69BdzTRvwYxKisW0ca4ZTcG2MNnAMX7c3BLHF0dJtSJnzHr2+W2Tb7MBJ5c5y6+IVA==",
-  "notes": "v1.2.86 平面圖補餐桌電視：餐廳電視模型可拖、字卡開啟／關閉，點跳控制彈窗。客廳電視維持。",
+  "version": "1.2.87",
+  "file": "panel-v1.2.87.enc",
+  "sha256": "87afe0042277d7f81886e3150747ff5dcac440b917fea0c9f226e529e3f5a71a",
+  "iv": "pWoSSz4HqJibNGKV",
+  "signature": "SOoxt0fAUUtxEzpikLNR8La3zyFNbiuQsrcQd706OvvvTA7SkaNurYeUKP2NkIpum6zYdW/6nKMOZw3KyOM2hA==",
+  "notes": "v1.2.87 左欄可捲動、小米攝影機串流修復",
   "build": "2027-01-01"
 }

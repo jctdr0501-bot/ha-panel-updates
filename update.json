@@ -1,7 +1,7 @@
 {
-  "versionCode": 100,
-  "versionName": "1.2.86",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.86.apk",
-  "sha256": "d1a757679936b111d8c8528cf365840c3ec4cad15cc1b7591b0d75ae73497abe",
-  "notes": "v1.2.86 平面圖補餐桌電視：餐廳電視模型可拖、字卡開啟／關閉，點跳控制彈窗。客廳電視維持。"
+  "versionCode": 101,
+  "versionName": "1.2.87",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.87.apk",
+  "sha256": "d5ce14732616ff5db28e743bd574f444709d925cb7b897f3ac745be1d4e90c47",
+  "notes": "v1.2.87 左欄選單可捲動；小米攝影機串流修復（Safari HLS先、退MSE/WebRTC、自動重試）。"
 }
