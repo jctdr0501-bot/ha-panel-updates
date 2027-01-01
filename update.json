@@ -1,7 +1,7 @@
 {
-  "versionCode": 129,
-  "versionName": "1.4.5",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.5.apk",
-  "sha256": "024c0024ba689b5d189678e53a281ba6ff5d449390fd2c879b346df90c5163a9",
-  "notes": "v1.4.5 掃地指定房間拿掉命名說明與改名鈕，房間真名自動從 HA／Glow 對照抓，不用手打。"
+  "versionCode": 130,
+  "versionName": "1.4.6",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.6.apk",
+  "sha256": "8dd6bcbcf923ea9db0c922f47d9b853ec76d46d731bfbc7e3492a036580bee69",
+  "notes": "v1.4.6 空調開機還原上次模式（製熱就製熱），不再自己變製冷；沒紀錄跳選單。"
 }

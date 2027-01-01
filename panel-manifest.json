@@ -1,9 +1,9 @@
 {
-  "version": "1.4.5",
-  "file": "panel-v1.4.5.enc",
-  "sha256": "c5b29bca8c9d3ee0207117c6014ca89a3d3f28d9f2eee07f9efd0d80d59ba0d5",
-  "iv": "3iM2Smg+FqpaMu1v",
-  "signature": "MYAPCu7KCzBNYrQcScvfL/1Xq5Q85BOXJvnnu/FdPTLaRxBpKa4hjY6NtxgGoA6MZwnzFk8D9VDH7maPNbECEA==",
-  "notes": "v1.4.5 掃地指定房間拿掉命名說明與改名鈕，房間真名自動從 HA／Glow 對照抓，不用手打；只給編號時顯示房間1／房間2…",
+  "version": "1.4.6",
+  "file": "panel-v1.4.6.enc",
+  "sha256": "20ee4ec11bb4fb84aaa6f45cac36cab01239fa1b701cee0ce9904dc3a7218e44",
+  "iv": "IsyG7OapoAMZ9poL",
+  "signature": "u2CFc5glnmw5y2pddnS8GBn3OaQRla8h3MDXxOZZg+KO7U5WNnpUHznUsHT0qHXfzx+XB+8OxRs8gtpL/7fI0g==",
+  "notes": "v1.4.6 空調開機還原上次模式，製熱關機再開還是製熱，不再自己變製冷；沒紀錄跳選單不擅自製冷。",
   "build": "2027-01-01"
 }
