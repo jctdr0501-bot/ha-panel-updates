@@ -1,7 +1,7 @@
 {
-  "versionCode": 109,
-  "versionName": "1.2.95",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.95.apk",
-  "sha256": "6b1c6a8ea90fc508e57affb4bca41103d9429a156e8fedd93be4c1f7b5df3846",
-  "notes": "v1.2.95 手機空調頁滑不動修復：空調/耗電/自動化頁固定一屏自己捲動。"
+  "versionCode": 110,
+  "versionName": "1.2.96",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.96.apk",
+  "sha256": "ecdfa94fcc93f5d11fe025a8aa1934920f90da5e1248d6d29f9c0d50d86998f6",
+  "notes": "v1.2.96 空調目前運轉歸零（累積/圖表不歸零）；字卡穩定；耗電圖表修復；攝影機彈窗contain＋模糊背景；車庫/攝影機頁滑動；客廳/餐桌電視開機雙路喚醒＋回讀明說。"
 }

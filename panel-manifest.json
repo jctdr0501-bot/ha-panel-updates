@@ -1,9 +1,9 @@
 {
-  "version": "1.2.95",
-  "file": "panel-v1.2.95.enc",
-  "sha256": "3b705622f6a18c59741ad17984f21c52d7e204d423d598ab2a0966d6db2f4e11",
-  "iv": "Ij9HFmk789Izq5gP",
-  "signature": "JqfgWG+EjQp2GxstKl+O6A78wyg/EhXMCewzJr0ci/Z/wYr+xkqtgmBS32LL2153Kg0vV15q0DBO0MthRK405g==",
-  "notes": "v1.2.95 手機空調頁滑不動修復：空調/耗電/自動化頁固定一屏自己捲動。",
+  "version": "1.2.96",
+  "file": "panel-v1.2.96.enc",
+  "sha256": "753fd2f920130f58545731abe34c5d6dfc50b743328a64d1cee660ac1c82e0e8",
+  "iv": "ltU5AV3RmFP3TmbN",
+  "signature": "0Dl86dXMTlB6/WFJ+u0Hpi2M6wFwKKRX32h+m+ybvnBJRQHBhzdTu10Ot7KEWFF/dDuBndCBLVs9X9xdYFYNCw==",
+  "notes": "v1.2.96 空調目前運轉歸零（關閉0.0、開機從0算，累積與圖表不歸零）；字卡穩定不跳位；耗電圖表修復＋拿掉重複耗電字；攝影機彈窗contain＋模糊延伸背景；車庫/攝影機頁滑動修復；客廳/餐桌電視開機雙路喚醒＋回讀明說。",
   "build": "2027-01-01"
 }
