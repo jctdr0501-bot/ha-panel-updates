@@ -1,7 +1,7 @@
 {
-  "versionCode": 110,
-  "versionName": "1.2.96",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.96.apk",
-  "sha256": "ecdfa94fcc93f5d11fe025a8aa1934920f90da5e1248d6d29f9c0d50d86998f6",
-  "notes": "v1.2.96 空調目前運轉歸零（累積/圖表不歸零）；字卡穩定；耗電圖表修復；攝影機彈窗contain＋模糊背景；車庫/攝影機頁滑動；客廳/餐桌電視開機雙路喚醒＋回讀明說。"
+  "versionCode": 111,
+  "versionName": "1.2.97",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.97.apk",
+  "sha256": "83a17fcbe4778c80ec45fbc3d0b762abfca85dc0574b1146b2c07f54a7be8395",
+  "notes": "v1.2.97 平面圖攝影機彈窗小米客廳上下黑邊修復：模糊延伸填滿不裁切、時間保留。"
 }
