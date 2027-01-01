@@ -1,9 +1,9 @@
 {
-  "version": "1.2.90",
-  "file": "panel-v1.2.90.enc",
-  "sha256": "8457b68b6523559d012c284f5970e233f64e635299109fd3c1629fd795c2afa6",
-  "iv": "dD21evgq7D7F0ixA",
-  "signature": "17JWHQ7i4uSBbHk4NututIW4o28yQ1edK6RsRgmfKgU1Pd+aumglj8zE+Y9tqpS9DoXEyYDQfVW3aqcPSE5m5Q==",
-  "notes": "v1.2.90 每台上下微調大按鈕（長按連續、鎖定不能調、三台同步）；平面圖客廳/餐廳攝影機圖示可拖可鎖定可上下，點跳畫面彈窗關閉停串流；掃地機改圓盤＋雷達塔＋緩衝條＋直立充電座；拉A不拖到B、每台可鎖定。",
+  "version": "1.2.91",
+  "file": "panel-v1.2.91.enc",
+  "sha256": "e8acdb960c6c88a95213ddbef6e82d0f24e0dad06e34c4dc916c95d5947862c1",
+  "iv": "iBq02PQajm1Pid6S",
+  "signature": "TBwzZiCjyYEVuLIYvmkC0tZ4J1pKkTiF3pqmTenhS+9+sTUP9NSK0yrfh/9GiAukSdA8byrNGtw4XKT4kiG9qA==",
+  "notes": "v1.2.91 平面圖設備預設上鎖（要拖先解鎖、手動狀態存住三台同步不重置）；手機攝影機修復（APK 不拿 panel.local 當 HA 主機，客廳走 HA 主機 go2rtc 1984，餐廳 Aqara APK 先 HLS 退 MJPEG，錯誤分清連不到主機/沒出圖）。",
   "build": "2027-01-01"
 }

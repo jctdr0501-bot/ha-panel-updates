@@ -1,7 +1,7 @@
 {
-  "versionCode": 104,
-  "versionName": "1.2.90",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.90.apk",
-  "sha256": "fd4f6483c47e7e462eede6970e9d3cf3764e22a5c2f889f47f983ae8d7f89292",
-  "notes": "v1.2.90 每台上下微調大按鈕（長按連續、鎖定不能調、三台同步）；平面圖客廳/餐廳攝影機圖示可拖可鎖定可上下，點跳畫面彈窗關閉停串流；掃地機改圓盤＋雷達塔＋緩衝條＋直立充電座；拉A不拖到B、每台可鎖定。"
+  "versionCode": 105,
+  "versionName": "1.2.91",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.91.apk",
+  "sha256": "951dfd260fef7f5b9539c3ad7d0f3f4a1dea6029b0858517a3acd23b0e333ed5",
+  "notes": "v1.2.91 平面圖設備預設上鎖（要拖先解鎖、手動狀態存住三台同步不重置）；手機攝影機修復（APK 不拿 panel.local 當 HA 主機，客廳走 HA 主機 go2rtc 1984，餐廳 Aqara APK 先 HLS 退 MJPEG，錯誤分清連不到主機/沒出圖）。"
 }
