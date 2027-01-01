@@ -1,9 +1,9 @@
 {
-  "version": "1.2.93",
-  "file": "panel-v1.2.93.enc",
-  "sha256": "cebfee134f6007a3577da30f26afcef8ce9a44cbb3c2e9b92475320025bf3a0f",
-  "iv": "kNQf6I/R1BNE6yeI",
-  "signature": "Z9eeC1nX+EuLqgNnq887Q7Bq7YzfiUOd9d5VygteyL7uHnkNGMTGXw/rjbJThTCc3Ju0YSiQmTboGCUbF9gN5A==",
-  "notes": "v1.2.93 平面圖字卡改貼自己設備正上方、拿掉虛線引線，重疊只小幅錯開不遮設備；設備鎖定改每台獨立（預設全部上鎖，點哪台只解/鎖那台，三台同步逐台），修全部連動。",
-  "build": "2027-01-01"
+  "version": "1.2.94",
+  "file": "panel-v1.2.94.enc",
+  "sha256": "11059aa9cd4fea3898112e56cdc4011152f99c954e2aa1ef9ea2475f7b7bdbba",
+  "iv": "6+eHoIL/Bzv7ncdU",
+  "signature": "quc+mBapWKE9/Y3+qR5UeIecIljhJdzDiAO+3yhRdx/W3sJunkAyRZcJZ2Qt2jrBX7GxrM0A10SKOLmsf+SJRg==",
+  "notes": "v1.2.94 溫濕度卡加更新時間：每間顯示幾分鐘前更新與時間（HA 實體 last_updated，溫濕取較新），沒新讀數也會自己走分鐘。",
+  "build": "2027-01-02"
 }
