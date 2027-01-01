@@ -1,7 +1,7 @@
 {
-  "versionCode": 115,
-  "versionName": "1.3.1",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.3.1.apk",
-  "sha256": "962253b29352071db475444431d285dfd2efac8890c2c277599dcbb716ac6d2e",
-  "notes": "v1.3.1 耗電圖表左上角期間下拉：年可選2026/2027/2028顯示該年12個月下面只月份，月可選年月顯示該月全部日期下面只日期，日左上角顯示年月日。"
+  "versionCode": 116,
+  "versionName": "1.3.2",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.3.2.apk",
+  "sha256": "9c0533016fcd50efcab2e7c4f73449d5e3ce94319f8b2fe1a09185d89c71348b",
+  "notes": "v1.3.2 空調頁加機身溫度小字對照：室溫主顯示溫濕度感測器，旁邊小字顯示WF-RAC機身溫度（客廳/主臥/女兒房三台都有），方便對照感測器是否異常；平面圖字卡維持只顯示室溫。"
 }

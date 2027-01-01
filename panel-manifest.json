@@ -1,9 +1,9 @@
 {
-  "version": "1.3.1",
-  "file": "panel-v1.3.1.enc",
-  "sha256": "8cf36679644297b5018f81a1ae79c8c5d8c5451d64d2e2d40c43dab0fa5528ba",
-  "iv": "ebpqQ8uFnj5mx5jT",
-  "signature": "wtxq1kMK6Y7hIGq7ITSCoII7W1VSZUvz/cSAHxH8F4OJWUD1OjjnWsSJrKfNfGKMj6gfA54+E9I2q05cV+Z0jw==",
-  "notes": "v1.3.1 耗電圖表左上角期間下拉：年可選2026/2027/2028顯示該年12個月下面只月份，月可選年月顯示該月全部日期下面只日期，日左上角顯示年月日。",
+  "version": "1.3.2",
+  "file": "panel-v1.3.2.enc",
+  "sha256": "3d60d479bd691770616992a7abc43ba4ea4a2b5c0074575ea807b10f372ba1c4",
+  "iv": "MYI8W/ku/JFIJQ3B",
+  "signature": "LM2R9IFVXgm34xohofkpF2q6azwMjbQbbmxYHvCiplaBQ3seg8bgdNjx9tnRUxsPuzkfzAmnI3F1XRu0KAKrsQ==",
+  "notes": "v1.3.2 空調頁加機身溫度小字對照：室溫主顯示溫濕度感測器，旁邊小字顯示WF-RAC機身溫度（客廳/主臥/女兒房三台都有），方便對照感測器是否異常；平面圖字卡維持只顯示室溫。",
   "build": "2027-01-01"
 }
