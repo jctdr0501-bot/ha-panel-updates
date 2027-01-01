@@ -1,9 +1,9 @@
 {
-  "version": "1.2.88",
-  "file": "panel-v1.2.88.enc",
-  "sha256": "0fe0b4998728d4c34fc82cec5d3704d9ee124fd409fbf9616d4db9a8ced4d61a",
-  "iv": "dccwuRGjxub+FWzy",
-  "signature": "VBnUqNiurxMNkAjvE+uCCQudNFbOjct0zydwwVHFYzGqlZbT5iZ+7f1hh96lUqslLRfU+o63mwiRqigXFZApAQ==",
-  "notes": "v1.2.88 平面圖旋轉雨照下；攝影機滿版無黑邊；左上只留HOME CONTROL；攝影機勾選清單三台同步預設客廳+餐廳；客廳串流非Safari先MSE、沒出圖不算成功。",
+  "version": "1.2.89",
+  "file": "panel-v1.2.89.enc",
+  "sha256": "62d711d6232d32f3f7204766dadc283e381c5481e3674055d70257998d9d0cf3",
+  "iv": "vv+n5EVugSkxrrEb",
+  "signature": "q9hFi/Jwhnv0a9gKG+gf+d+knnR0UpXr6xfgY/pYiZGEw61rBvB77Nf9p3+Q5zmJA8if3J27XKDOyJH8RnDkjg==",
+  "notes": "v1.2.89 攝影機滿版靠上裁切，上方時間戳不被裁、不拉伸、放大照常。",
   "build": "2027-01-01"
 }

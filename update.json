@@ -1,7 +1,7 @@
 {
-  "versionCode": 102,
-  "versionName": "1.2.88",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.88.apk",
-  "sha256": "ee203a8c8a860afaa6ef430f8a4f9223957aef19ed82666285f3a67ac69c312b",
-  "notes": "v1.2.88 平面圖旋轉雨照下；攝影機滿版無黑邊；左上只留HOME CONTROL；攝影機勾選清單三台同步預設客廳+餐廳；客廳串流非Safari先MSE、沒出圖不算成功。"
+  "versionCode": 103,
+  "versionName": "1.2.89",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.89.apk",
+  "sha256": "34b0605f238ffd1521a8da467943654ac28605407f0856c47cb40dbcd292fd8c",
+  "notes": "v1.2.89 攝影機滿版靠上裁切，上方時間戳不被裁、不拉伸、放大照常。"
 }
