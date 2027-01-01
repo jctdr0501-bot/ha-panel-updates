@@ -1,7 +1,7 @@
 {
-  "versionCode": 113,
-  "versionName": "1.2.99",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.99.apk",
-  "sha256": "7f8fe66607f4854173ee89df77e666a7e3f204bf35ef2d9211e00851d6e9d115",
-  "notes": "v1.2.99 平面圖底部快捷修回一列：手機版編輯快捷＋快捷鈕同一列不換行不裁切，客廳休閒不再掉第二列。"
+  "versionCode": 115,
+  "versionName": "1.3.1",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.3.1.apk",
+  "sha256": "962253b29352071db475444431d285dfd2efac8890c2c277599dcbb716ac6d2e",
+  "notes": "v1.3.1 耗電圖表左上角期間下拉：年可選2026/2027/2028顯示該年12個月下面只月份，月可選年月顯示該月全部日期下面只日期，日左上角顯示年月日。"
 }
