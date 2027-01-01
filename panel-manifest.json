@@ -1,9 +1,9 @@
 {
-  "version": "1.2.66",
-  "file": "panel-v1.2.66.enc",
-  "sha256": "39e5a21f3e36602168810cd1ccff6eae2b43972f78c146538cc3b8cb0dfcb2ea",
-  "iv": "nhwRoXezJHOTB0t2",
-  "signature": "mwQetLXDZXP/h7abcvsf+Pm9A28u79oe1QRcBwbbc/qAVuHOuJ47s+2DtAYEOmuxSl4SBzS74HQAIn/Cb+zk5A==",
-  "notes": "除濕機不超出圖卡、家電卡不留空白、掃地三區抽拉、平面圖點圖標能開關、場景卡直接移除、Tesla登入按了跳登入頁",
-  "build": "2026-12-31"
+  "version": "1.2.68",
+  "file": "panel-v1.2.68.enc",
+  "sha256": "a9929bd81eeae3efe3ab60d194a6f88ec10787108b1bd88a14ee9f1f0e6cd5bb",
+  "iv": "dJ4wkvbQcBp64kcY",
+  "signature": "yq1XHRM0ZPVrOKsu1a9h8yXHZYKxXwIXiAw7alK30nrcrNjfHfB4I4Vh4iiUU2PWc1VhDF13DGlXRKTcJByysw==",
+  "notes": "v1.2.68 連線穩定：心跳更勤半死更快發現重連、回前景連線正常不閃重新連線中、斷線快速重連退避上限縮短、指令逾時縮短、主動指令立刻重試。含 v1.2.67 不能控制根因修復與字卡精簡。",
+  "build": "2027-01-01"
 }

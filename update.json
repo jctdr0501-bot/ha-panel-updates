@@ -1,7 +1,7 @@
 {
-  "versionCode": 80,
-  "versionName": "1.2.66",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.66.apk",
-  "sha256": "21d8f2c7b17e0423130b351119b416d32c27f12fe93ce8ee40bf87e35327eccb",
-  "notes": "除濕機不超出圖卡、家電卡不留空白、掃地清掃/指定房間/吸力各做抽拉、手機平面圖點圖標能開關、場景卡直接移除、Tesla登入按了跳登入頁"
+  "versionCode": 82,
+  "versionName": "1.2.68",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.68.apk",
+  "sha256": "3e719490b845b7615b7447bccb4ea41c7acdd42eb55e06b62e46a37e1aa3bc09",
+  "notes": "連線穩定（心跳勤/半死快重連/回前景不閃/退避上限8秒/指令逾時6秒）＋不能控制根因修復＋字卡精簡＋Tesla登入鈕恢復"
 }
