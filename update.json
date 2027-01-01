@@ -1,7 +1,7 @@
 {
-  "versionCode": 108,
-  "versionName": "1.2.94",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.94.apk",
-  "sha256": "5ce9a25a8bba1b4a8b7a8dbe7b6b7a3299abf1977726a2b98e0a54ee357062a2",
-  "notes": "v1.2.94 溫濕度卡加更新時間：每間顯示幾分鐘前更新與時間（HA 實體 last_updated，溫濕取較新），沒新讀數也會自己走分鐘。"
+  "versionCode": 109,
+  "versionName": "1.2.95",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.95.apk",
+  "sha256": "6b1c6a8ea90fc508e57affb4bca41103d9429a156e8fedd93be4c1f7b5df3846",
+  "notes": "v1.2.95 手機空調頁滑不動修復：空調/耗電/自動化頁固定一屏自己捲動。"
 }

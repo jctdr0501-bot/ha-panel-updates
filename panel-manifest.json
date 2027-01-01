@@ -1,9 +1,9 @@
 {
-  "version": "1.2.94",
-  "file": "panel-v1.2.94.enc",
-  "sha256": "11059aa9cd4fea3898112e56cdc4011152f99c954e2aa1ef9ea2475f7b7bdbba",
-  "iv": "6+eHoIL/Bzv7ncdU",
-  "signature": "quc+mBapWKE9/Y3+qR5UeIecIljhJdzDiAO+3yhRdx/W3sJunkAyRZcJZ2Qt2jrBX7GxrM0A10SKOLmsf+SJRg==",
-  "notes": "v1.2.94 溫濕度卡加更新時間：每間顯示幾分鐘前更新與時間（HA 實體 last_updated，溫濕取較新），沒新讀數也會自己走分鐘。",
-  "build": "2027-01-02"
+  "version": "1.2.95",
+  "file": "panel-v1.2.95.enc",
+  "sha256": "3b705622f6a18c59741ad17984f21c52d7e204d423d598ab2a0966d6db2f4e11",
+  "iv": "Ij9HFmk789Izq5gP",
+  "signature": "JqfgWG+EjQp2GxstKl+O6A78wyg/EhXMCewzJr0ci/Z/wYr+xkqtgmBS32LL2153Kg0vV15q0DBO0MthRK405g==",
+  "notes": "v1.2.95 手機空調頁滑不動修復：空調/耗電/自動化頁固定一屏自己捲動。",
+  "build": "2027-01-01"
 }
