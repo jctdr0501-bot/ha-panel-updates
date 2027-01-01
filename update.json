@@ -1,7 +1,7 @@
 {
-  "versionCode": 125,
-  "versionName": "1.4.1",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.1.apk",
-  "sha256": "df592cb0eebb29eb060d5950ca514b8261dcb68fc9185109d278697c530bd05f",
-  "notes": "v1.4.1 小工具勾選再加：自動化開關（含群組）、放假跳過（點一下切換明天）、攝影機快照（客廳／餐廳縮圖、點格開攝影機頁）、Tesla 電量、洗衣／乾衣狀態、淨水 TDS，狀態格點一下刷新、桌面約每 30 分鐘自動更新一次。耗電週/月/年切換改整列寬、三格等分不再擠在一起。平面圖下方編輯位置／俯視／回正視角／快捷卡標題手機大字體不裁切。小工具窗簾開關用百分比判斷、移動中點一下停止。"
+  "versionCode": 126,
+  "versionName": "1.4.2",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.2.apk",
+  "sha256": "d2430c3504a41c79ee391eb1566e71f873a3e5ac159d3ee32f27f7a8f3eabf2c",
+  "notes": "v1.4.2 窗簾圖重做成窗框＋窗簾桿＋垂墜布簾（紗簾半透明、遮光簾布紋摺皺），窗簾卡平均拉高填滿下方空白、按鍵不擋不裁字，拿掉像可拖的圓鈕。掃地指定房間不再顯示數字編號，顯示房間1／房間2…可自己命名三台同步。"
 }
