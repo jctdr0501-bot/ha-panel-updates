@@ -1,9 +1,9 @@
 {
-  "version": "1.2.69",
-  "file": "panel-v1.2.69.enc",
-  "sha256": "aaf9160461478c67e70818a976eeba93f1a73d8e6fca0828d0f8d1529ef5f268",
-  "iv": "d8JQ6yuy/ucwr9P7",
-  "signature": "Aih4MvvjgYEYGn6mRwazD7DydNbG1fXmQj7eppt/psaUsABVgNeIa0IwHPrEC5rXm7UNXWOj5vBykY4t0xEyTQ==",
-  "notes": "v1.2.69 模式選單風格統一：除濕機（LG／日立）彈窗與家電卡、通用選項、場景編輯器改深色金色膠囊按鈕，拿掉原生白色下拉；選好按送出才送、回讀確認不變。",
+  "version": "1.2.71",
+  "file": "panel-v1.2.71.enc",
+  "sha256": "11d277b061d78c3ddf6619e50c4dc9c8bbb1d49c69a0f2904cbc071d3d1f0163",
+  "iv": "L8QcG3yKYrPdgWXt",
+  "signature": "AWdkb+vlc6D3c1uy9Boobv0YQovYqj5NryrNeqAgypNCT+HysHmnVYjOEPGc5lIlSXH0qPqA845bemT9wf0z6w==",
+  "notes": "新增自動化頁與群組總開關、抽油煙機字卡狀態顯示、兩指平移與手勢方向照拖地圖、選單順序定案不裁切、乾衣淨水器修正、字卡避讓聚焦隱藏",
   "build": "2027-01-01"
 }

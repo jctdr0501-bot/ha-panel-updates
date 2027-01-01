@@ -1,7 +1,7 @@
 {
-  "versionCode": 83,
-  "versionName": "1.2.69",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.69.apk",
-  "sha256": "e74a11f116f3e469f88862a3467e5ee231f97da4786e1e235c799545ba1eef7e",
-  "notes": "模式選單改深色金色膠囊按鈕（除濕彈窗/家電卡/通用選項/場景編輯器），拿掉原生白色下拉"
+  "versionCode": 85,
+  "versionName": "1.2.71",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.71.apk",
+  "sha256": "e5db7909b974c6c0cbf68fd18c3ca19d94953c045757814a9902a8556335da92",
+  "notes": "新增自動化頁與群組總開關、抽油煙機字卡狀態顯示、兩指平移與手勢方向照拖地圖、選單順序定案不裁切、乾衣淨水器修正、字卡避讓聚焦隱藏"
 }
