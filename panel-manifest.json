@@ -1,9 +1,9 @@
 {
-  "version": "1.3.8",
-  "file": "panel-v1.3.8.enc",
-  "sha256": "ede60670e593045761a547d3a4fabf7e16d984e9ad0d50727cae65259fb6ae81",
-  "iv": "kx+D4bJlDBUEj7hL",
-  "signature": "bUuSXvK0s4Hq7K82d9RHr0JB2Nzlx1lYIoApdzwcWlQxuIwwWuk8Iq7JhpCT5jfmgd96m2N94PEYTvUA3+6V4A==",
-  "notes": "v1.3.8 APK 名稱改「智能管家」（桌面顯示名稱與 App 內標題；套件名不變，可直接覆蓋更新）。",
+  "version": "1.3.9",
+  "file": "panel-v1.3.9.enc",
+  "sha256": "1f11884140423096eb5e91f538c475ee094722e24018af16fd3828dfe44143ed",
+  "iv": "pQq/FP/uufgtMBPl",
+  "signature": "h3QMv+TUK1sHDv1KIXy6V9PJUYoIGD+vgttSbss0rGeBsAuKwOGa0rIYh7q3qIzvKKIuEbF+PpMH+jxhAdNEtg==",
+  "notes": "v1.3.9 新增桌面小工具（Android）：4x2 八格自由勾選替換場景／空調／全屋關燈／各區燈／窗簾／除濕／掃地，點格直接執行不用開 App；目錄由 App 開啟時自動同步。",
   "build": "2027-01-01"
 }
