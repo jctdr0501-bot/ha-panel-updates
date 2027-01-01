@@ -1,9 +1,9 @@
 {
-  "version": "1.3.5",
-  "file": "panel-v1.3.5.enc",
-  "sha256": "5ca313fc738c6091932b448838b7f059044c57ebfb0932a26e5ee6a3f5e91ba9",
-  "iv": "zPcZVft5To4ob3Pj",
-  "signature": "fvWcvhAQyFzPAJBHviLVbI4FFBTDpIt9FDCPffosBnrPWdH76/D7PhoXR+y18lqreK4nmHYfVAdYCq0LM/YR1w==",
-  "notes": "v1.3.5 排序拖曳像手機App：虛線空位佔位、其他卡平滑讓位、拖到邊緣自動捲動；各頁卡片/場景/自動化/攝影機/底部快捷全部適用。",
+  "version": "1.3.6",
+  "file": "panel-v1.3.6.enc",
+  "sha256": "1949852f257f36d3206b4ab79979efcf47de7f45328759ffb53aab92babb7585",
+  "iv": "CCiLePz1aLIkhLL4",
+  "signature": "6EwaA1xkpHlIDUj6OcS3tv9ZpQ3xz33Z8k24D2yjJzhtkeCzMMzUrrjxOi6QveovxpiN54CCI08dzcBFOUfhtw==",
+  "notes": "v1.3.6 平面圖字卡完整顯示不裁切：拿掉狀態字寬度上限與省略號（空調室溫不再變「室…」），太長在卡內換行。",
   "build": "2027-01-01"
 }
