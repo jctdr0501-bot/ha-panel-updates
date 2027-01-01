@@ -1,7 +1,7 @@
 {
-  "versionCode": 92,
-  "versionName": "1.2.78",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.78.apk",
-  "sha256": "0884b0201000a08abd4f52d1e79139725eb80a7fadbf3784e90e737480a84080",
-  "notes": "v1.2.78 設定彈窗更新日誌移到最下面、按鈕先；平面圖電燈/抽油煙機確認彈窗修復"
+  "versionCode": 96,
+  "versionName": "1.2.82",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.2.82.apk",
+  "sha256": "48ecfca5c498b06fef0eda16d0288f921a59f8c102e9c39f61c0057ea8579aa8",
+  "notes": "v1.2.82 平面圖窗簾字卡改白話：全開／全關／開X%"
 }
