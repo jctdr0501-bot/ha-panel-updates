@@ -1,7 +1,7 @@
 {
-  "versionCode": 133,
-  "versionName": "1.4.9",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.9.apk",
-  "sha256": "ed1e07415e183020212f1e94e828fe2712ae4f04b493429b49fa07b84821d5cb",
-  "notes": "v1.4.9 耗電頁預設全家電耗（三台空調＋乾衣機合計），設備改下拉選單選單一設備，週/月/年趨勢最高最低跟著範圍算。"
+  "versionCode": 136,
+  "versionName": "1.4.12",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.12.apk",
+  "sha256": "fca00c136788f2865e2f0df63ac35d23cc94d059cd2a9abe397504d678be2951",
+  "notes": "v1.4.12 修檢查更新抓舊快取；平面圖天氣依日夜，白天精緻太陽、晚上月亮星星。"
 }

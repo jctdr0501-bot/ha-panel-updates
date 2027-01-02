@@ -1,9 +1,9 @@
 {
-  "version": "1.4.11",
-  "file": "panel-v1.4.11.enc",
-  "sha256": "f66f16f687d4db34d94abe0df3ad86ab04432e20dc50892971cbc8412ce6073d",
-  "iv": "nOVmbHBEr/YeAqnb",
-  "signature": "2oq1QD2Bp0odKWwxRzRsut0NVxEqhixxcJMfOejWL+c4lxPFvYQtreO/iVyiSQp5j7X8nhqz4RMxumoDmiQRdw==",
-  "notes": "v1.4.11 掃地指定房間顯示真名客廳/廚房/女兒房/主臥（HA room_mapping實讀），不再顯示房間1～4。",
+  "version": "1.4.12",
+  "file": "panel-v1.4.12.enc",
+  "sha256": "a4fd12f9df8550c476294e4430c4f06bbed9478dea735f2853e99e3a128cd9fd",
+  "iv": "GrXOVmPPGgf/deeA",
+  "signature": "HdqzMXogF254liMMBok5fOAqe+ksqf72R+YkrU9+Th5Gl2v5iK981sXHe52zkXRCRjCpT/z7yCKExdbxtbIvDA==",
+  "notes": "v1.4.12 修檢查更新抓舊快取（清單與更新包加時間參數）；平面圖天氣依日夜，白天精緻太陽、晚上月亮星星。",
   "build": "2027-01-02"
 }
