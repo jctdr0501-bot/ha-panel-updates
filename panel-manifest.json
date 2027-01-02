@@ -1,9 +1,9 @@
 {
-  "version": "1.4.9",
-  "file": "panel-v1.4.9.enc",
-  "sha256": "6648dc85a164294a74b1ca08ef3a31fb3913de48dced259b84d1fe46dca25977",
-  "iv": "mW5WLRS6DRXCEO9m",
-  "signature": "swYQ1KWOpyPAx90k0//zOCuf77fV53xy6idXCam1zS7BqulAc8pIg/ZNQ6ceItjp+9nE3X0F8idFqOOs55C4xw==",
-  "notes": "v1.4.9 耗電頁預設全家電耗（三台空調＋乾衣機合計），設備改下拉選單選單一設備，週/月/年趨勢最高最低跟著範圍算。",
+  "version": "1.4.10",
+  "file": "panel-v1.4.10.enc",
+  "sha256": "14549de0774b36ca087046334bc955922869abee600aec21795d44b4d46b229e",
+  "iv": "gVqWou54dtjIeAC0",
+  "signature": "ymWQYq19w824ugqm8lP7CVZFtetxb/qxvGiMXEk2bxFnzv7l6DLLm+/g4m8JIzu0lcevWuaSbhHhe5IYv+TABg==",
+  "notes": "v1.4.10 修掃地彈窗：地圖 unavailable/無權杖自動重抓退避重試、短訊息保留上一張；指定房間只認四真編號顯示房間1～4，英文垃圾屬性名不再變房間鈕。",
   "build": "2027-01-02"
 }
