@@ -1,9 +1,9 @@
 {
-  "version": "1.4.10",
-  "file": "panel-v1.4.10.enc",
-  "sha256": "14549de0774b36ca087046334bc955922869abee600aec21795d44b4d46b229e",
-  "iv": "gVqWou54dtjIeAC0",
-  "signature": "ymWQYq19w824ugqm8lP7CVZFtetxb/qxvGiMXEk2bxFnzv7l6DLLm+/g4m8JIzu0lcevWuaSbhHhe5IYv+TABg==",
-  "notes": "v1.4.10 修掃地彈窗：地圖 unavailable/無權杖自動重抓退避重試、短訊息保留上一張；指定房間只認四真編號顯示房間1～4，英文垃圾屬性名不再變房間鈕。",
+  "version": "1.4.11",
+  "file": "panel-v1.4.11.enc",
+  "sha256": "f66f16f687d4db34d94abe0df3ad86ab04432e20dc50892971cbc8412ce6073d",
+  "iv": "nOVmbHBEr/YeAqnb",
+  "signature": "2oq1QD2Bp0odKWwxRzRsut0NVxEqhixxcJMfOejWL+c4lxPFvYQtreO/iVyiSQp5j7X8nhqz4RMxumoDmiQRdw==",
+  "notes": "v1.4.11 掃地指定房間顯示真名客廳/廚房/女兒房/主臥（HA room_mapping實讀），不再顯示房間1～4。",
   "build": "2027-01-02"
 }
