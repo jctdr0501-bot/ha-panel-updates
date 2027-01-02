@@ -1,7 +1,7 @@
 {
-  "versionCode": 136,
-  "versionName": "1.4.12",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.12.apk",
-  "sha256": "fca00c136788f2865e2f0df63ac35d23cc94d059cd2a9abe397504d678be2951",
-  "notes": "v1.4.12 修檢查更新抓舊快取；平面圖天氣依日夜，白天精緻太陽、晚上月亮星星。"
+  "versionCode": 137,
+  "versionName": "1.4.13",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.13.apk",
+  "sha256": "97053f7264183c44f70b2c997dd0ecfa3804068048af1473183efeff851fec58",
+  "notes": "v1.4.13 月亮改弦月；設備字卡貼近設備不再飄遠。"
 }

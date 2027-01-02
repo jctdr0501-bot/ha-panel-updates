@@ -1,9 +1,9 @@
 {
-  "version": "1.4.12",
-  "file": "panel-v1.4.12.enc",
-  "sha256": "a4fd12f9df8550c476294e4430c4f06bbed9478dea735f2853e99e3a128cd9fd",
-  "iv": "GrXOVmPPGgf/deeA",
-  "signature": "HdqzMXogF254liMMBok5fOAqe+ksqf72R+YkrU9+Th5Gl2v5iK981sXHe52zkXRCRjCpT/z7yCKExdbxtbIvDA==",
-  "notes": "v1.4.12 修檢查更新抓舊快取（清單與更新包加時間參數）；平面圖天氣依日夜，白天精緻太陽、晚上月亮星星。",
+  "version": "1.4.13",
+  "file": "panel-v1.4.13.enc",
+  "sha256": "a8b36eeaced811b00a2fa456f500f98459faa095bb46f9be7ae2ecfcef019d8f",
+  "iv": "WL6q9YuMGlETUMcj",
+  "signature": "6S4oiNgck4QpV9Ar3FD9lDPhvIsnMiZxPqBt33Szl2Uon/MMCGmoF8g8/aVtcJSnWBWHj5tkreCrYlJV61LPEA==",
+  "notes": "v1.4.13 月亮改弦月；設備字卡貼近設備不再飄遠。",
   "build": "2027-01-02"
 }
