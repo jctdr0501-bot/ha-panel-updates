@@ -1,7 +1,7 @@
 {
-  "versionCode": 132,
-  "versionName": "1.4.8",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.8.apk",
-  "sha256": "166b290d1310e9a1fa47d194e331863b3bbf69dcbe0eeab3b9a17ce27a73f6dd",
-  "notes": "v1.4.8 修空調彈窗選中按鈕文字靠左、膠囊變橢圓，文字置中。"
+  "versionCode": 133,
+  "versionName": "1.4.9",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.9.apk",
+  "sha256": "ed1e07415e183020212f1e94e828fe2712ae4f04b493429b49fa07b84821d5cb",
+  "notes": "v1.4.9 耗電頁預設全家電耗（三台空調＋乾衣機合計），設備改下拉選單選單一設備，週/月/年趨勢最高最低跟著範圍算。"
 }
