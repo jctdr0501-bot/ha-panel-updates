@@ -1,9 +1,9 @@
 {
-  "version": "1.4.13",
-  "file": "panel-v1.4.13.enc",
-  "sha256": "a8b36eeaced811b00a2fa456f500f98459faa095bb46f9be7ae2ecfcef019d8f",
-  "iv": "WL6q9YuMGlETUMcj",
-  "signature": "6S4oiNgck4QpV9Ar3FD9lDPhvIsnMiZxPqBt33Szl2Uon/MMCGmoF8g8/aVtcJSnWBWHj5tkreCrYlJV61LPEA==",
-  "notes": "v1.4.13 月亮改弦月；設備字卡貼近設備不再飄遠。",
+  "version": "1.4.14",
+  "file": "panel-v1.4.14.enc",
+  "sha256": "dcb0143145748ebb9d5de52d49e9c3bd2bc114a45332ad2a26d9e811a735bccc",
+  "iv": "YuIBphwL2u8HjPDs",
+  "signature": "C3x0FHMgAHH7cQ+meTBQub5WDnKIKdu1BCB9rFUjwdB8JAqEs/CAOrX4B2MNpO3njHtNpx0GLxH0YNnFcVOjgQ==",
+  "notes": "v1.4.14 地圖暫時讀不到時指定房間用已知清單照常可用，拿掉英文說明。",
   "build": "2027-01-02"
 }

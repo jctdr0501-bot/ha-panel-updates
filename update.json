@@ -1,7 +1,7 @@
 {
-  "versionCode": 137,
-  "versionName": "1.4.13",
-  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.13.apk",
-  "sha256": "97053f7264183c44f70b2c997dd0ecfa3804068048af1473183efeff851fec58",
-  "notes": "v1.4.13 月亮改弦月；設備字卡貼近設備不再飄遠。"
+  "versionCode": 138,
+  "versionName": "1.4.14",
+  "apkUrl": "https://jctdr0501-bot.github.io/ha-panel-updates/hapanel-v1.4.14.apk",
+  "sha256": "2e4dac2bae3127da2b192806eb951dd9c31453938423fcff6916ebfc495cc362",
+  "notes": "v1.4.14 地圖暫時讀不到時指定房間用已知清單照常可用，拿掉英文說明。"
 }
